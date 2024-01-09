@@ -9,7 +9,7 @@
         * For individual phenomenon: Coverage, property, fidelity (e.g. consolidated or primitive or both), representation (e.g. single point or time series), metadata (e.g. indication of the consolidation method like 2-minute running mean).
         * For collective: Information and metadata required to convey the story.
     * The associated information service(s):
-        * The kind of information service(s) to be make available, and additional metadata an IWXXM instance is required to support their operation.
+        * The kind of information service(s) to be make available, and additional metadata an IWXXM instance is required to support their operations.
         * Anticipated way information is consumed.
 1. Any other information delivery pattern* IWXXM may want to support.
 
