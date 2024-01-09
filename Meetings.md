@@ -1,0 +1,2 @@
+This page contains draft agendas and notes of meetings for participants' comments and contributions.
+*   [2024-Jan-10](https://github.com/team-sx/iwxxm-sx/wiki/Aerodrome-MET-Observation-and-Forecast-2024-Jan-10): Aerodrome MET Observation and Forecast 2024 Jan 10 (Agenda)
