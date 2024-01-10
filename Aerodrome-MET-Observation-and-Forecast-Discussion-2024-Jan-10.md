@@ -4,6 +4,7 @@
 ## Agenda (Draft)
 1. Recap salient features of IWXXM in support of the provision of information and information services over SWIM, and the importance to have a general idea how information is being consumed in the development of IWXXM.
     * See [METP WG-MIE/11 IP/3103](https://github.com/team-sx/iwxxm-sx/files/13869911/MIE11-IP3103_NewIWXXMDesign.pdf)
+    * A "deep learning" approach will be taken to find the information consumption pattern to help shaping IWXXM.
 1. Sharing of views with regard to Aerodrome MET Observation and Forecast information and information service, which may cover:
     * The information to be delivered in an IWXXM instance:
         * For individual phenomenon: Coverage, property, fidelity (e.g. consolidated or primitive or both), representation (e.g. single point or time series), metadata (e.g. indication of the consolidation method like 2-minute running mean).
