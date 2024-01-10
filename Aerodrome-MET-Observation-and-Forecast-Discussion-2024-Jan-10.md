@@ -17,7 +17,12 @@
     Note* : It may involve specific features of an information service (e.g. filtering in OGC EDR), as well as the use of multiple information services for delivery (e.g. WMO WIS2).
 
 ## Notes
-
+1. Regarding the applications consuming aerodrome MET observation and forecast information services:
+    * DWD and FMI are providing to their clients tables of forecast parameters (rows) against time (columns) with values in the cells and colour of the cells reflecting those values exceeding thresholds.
+    * Apart from MET parameters, there are also consolidated parameters (MET x aerodrome data like head and cross winds) and probabilities (occurrence of a MET parameter exceeding a threshold like wind speed greater the 33 knots, occurrence of a set of MET parameters exceeding thresholds like the need of Low Visibility Procedures, occurrence of phenomena like CB, thunderstorm, etc.)
+    * Thresholds can come from Annex 3, regional, national and local (e.g. aerodrome) requirements.  There are also thresholds which are dependent on use cases like company policies, aircraft type/configuration/status.
+    * There may be benefits for IWXXM instances to carry information on thresholds, but further discussions will be required. [Post meeting note: This touched on the provision of data in IWXXM instances for presentation purpose.  This has exceeded the scope of "data provision" but in reality a common practice to facilitate the use of the information.]
+2. TBC
 
 ## Actions
 
