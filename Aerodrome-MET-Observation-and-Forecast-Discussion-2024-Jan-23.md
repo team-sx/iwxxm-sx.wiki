@@ -8,7 +8,14 @@
     * How can the development work align with the respective activities under WG-MRAD and WG-MIE.
 
 ## Notes
-
+1. Regarding IWXXM WxObjects:
+    * Basically a 4D bounding box characterized by properties
+    * The properties normally include a MET parameter and associated metadata.  If the WxObject intends to represent a phenomenon, it can involve more than one MET parameter and associated metadata
+    * There isn't any constraint on the representation of a MET parameter and its metadata, which can be scalar, vector, matrix, sequence, time series, etc.  While we may want to use predefined complex types (see [discussion](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Aug-17#post-meeting-notes)) for properties, we may want to be careful not to overwhelm the simplicity and flexibility of WxObject with sophisticated complex types. As a matter of fact, WxObject is practically a simplified form of OGC O&M which is an overkill in representing parameters like pressure.
+2. Regarding MET parameter representation:
+    * A sequence of primitive data Vs consolidated data
+        * 120 1-second wind data Vs a 2-minute mean wind - Primitive data probably not too useful
+        * (TBC)
 
 ## Actions
 
