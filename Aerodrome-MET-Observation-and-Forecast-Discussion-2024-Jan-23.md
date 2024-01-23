@@ -1,13 +1,13 @@
 ## Details
 2024-Jan-23, 14:45-15:45 UTC, Webex
 
-## Agenda (Draft)
+## Agenda
 1. Collaboration on developing aerodrome MET observation and forecast information services.
     * Time frame of FMI's own project
     * How can the development of IWXXM schemas fit into FMI's work plan
     * How can the development work align with the respective activities under WG-MRAD and WG-MIE.
 
-## Notes
+## Notes (Draft)
 1. Regarding IWXXM WxObjects:
     * Basically a 4D bounding box characterized by properties
     * The properties normally include a MET parameter and associated metadata.  If the WxObject intends to represent a phenomenon, it can involve more than one MET parameter and associated metadata
