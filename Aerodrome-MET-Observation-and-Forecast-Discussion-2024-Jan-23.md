@@ -27,10 +27,10 @@
         * For TAC because of the need to provide concise information in a message of limited length, data which may have spatial and temporal variation within the reporting period may need to go through additional consolidation.  Examples can be found in METAR (e.g. prevailing visibility, round-down of RVR values and "marked-discontinuity" in wind reporting) and TAF (e.g. change group criteria).  In provision of future aerodrome observation and forecast information we may want to consider to re-factor reports by providing the original MET parameters as well as contributions regarding reporting practices (e.g. time when "marked-discontinuity" occurs)
 
 ## Actions
-
+Nil.
 
 ## Next Meeting
-
+In mid to late Feb.
 
 ## Attendees
 * BL Choy
