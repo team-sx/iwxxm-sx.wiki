@@ -7,7 +7,7 @@
     * How can the development of IWXXM schemas fit into FMI's work plan
     * How can the development work align with the respective activities under WG-MRAD and WG-MIE.
 
-## Notes (Draft)
+## Notes
 1. Regarding expectation of the outcome:
 2. Regarding IWXXM WxObject:
     * Basically a 4D bounding box characterized by properties
