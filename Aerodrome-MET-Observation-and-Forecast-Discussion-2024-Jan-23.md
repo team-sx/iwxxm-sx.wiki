@@ -28,4 +28,4 @@
 * BL Choy
 * Dirk Zinkhan
 * Joonas Eklund
-* (FMI consultant)
+* Ilkka Rinne
