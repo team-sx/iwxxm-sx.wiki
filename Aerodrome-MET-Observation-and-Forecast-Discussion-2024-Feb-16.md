@@ -7,7 +7,7 @@
     * Start with a conceptual model for aerodrome weather forecast, then implement as IWXXM: [#15](https://github.com/team-sx/iwxxm-sx/issues/15)
     * Modelling observable properties in aerodrome weather forecasts: [#16](https://github.com/team-sx/iwxxm-sx/issues/16)
 
-## Notes
+## Notes (Draft)
 1. Choy recapped what had been discussed in the previous discussion, including new ideas like variable time steps in time series and the provision of probabilistic information to support downstream operations
 2. Choy presented issues in applying top level features in external schemas like AIXM and TSML, as these features are designed with specific purposes in mind and for most of the time are expected to be use in a standalone way.  Having said that, to ensure interoperability, it is still useful to use primitive types in these external schemas to define features for use in IWXXM (e.g. aixm:ValDistanceVerticalType in iwxxm:ElevatedVolume).  Whether we could do the same thing with TSML is something to be explored
 3. Ilkka provided information on the latest status of OMS Observation (previously O&M) and investments in using external schemas based on O&M like TSML may encounter issues eventually.  He further pointed out that OGC have not been making XML schemas for some time, as the community has already shifted their attention to JSON
