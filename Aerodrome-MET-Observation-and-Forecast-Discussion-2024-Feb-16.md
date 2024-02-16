@@ -17,7 +17,7 @@
 ## Actions
 1. Ilkka will see if TSML has primitive types that can be used to describe time-value pairs in iwxxm:PhenomenonProperty
 2. Choy will find out if there is any information model on probabilistic information
-3. All are invited to share existing and potential use cases on consumption of MET information, including those in other aviation domains like air traffic control, search and rescue operations, etc. on GitHub Discussion
+3. All are invited to share existing and potential use cases on consumption of MET information, including those in other aviation domains like air traffic control, search and rescue operations, etc., as well as challenges on creating mock ups, on GitHub Discussion
 
 ## Next Meeting
 14-15 UTC, 28 Feb 2024
