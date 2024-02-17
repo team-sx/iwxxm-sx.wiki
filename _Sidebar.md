@@ -1,2 +1,3 @@
 *   [Home](https://github.com/team-sx/iwxxm-sx/wiki)
-*   [Meetings](/team-sx/iwxxm-sx/wiki/Meetings)
+*   [Meetings](https://team-sx/iwxxm-sx/wiki/Meetings)
+*   [Design Thoughts](https://team-sx/iwxxm-sx/wiki/Design-Thoughts)
