@@ -6,3 +6,6 @@ This page lists out thoughts regarding the design of IWXXM-SX.  There is no guar
 
 * Regarding information model design:
     * External schemas are likely to be self-contained; direct use may bring in redundant features.  Using their primitive features to build local features may better suit our use cases and maintain interoperability (See [2024 Jan 23 discussion](https://github.com/team-sx/iwxxm-sx/wiki/Aerodrome-MET-Observation-and-Forecast-Discussion-2024-Jan-23))
+
+* Regarding information services to be supported:
+    * While the aviation community is still using (and continues to plan using) XML for information exchange, the Open Spatial Consortium (OGC) has not been creating XML schemas for their information models recently.  Considerations will have to be made in developing IWXXM-SX that facilitates implementation in different formats like JSON (See [2024 Feb 16 discussion](https://github.com/team-sx/iwxxm-sx/wiki/Aerodrome-MET-Observation-and-Forecast-Discussion-2024-Feb-16))
