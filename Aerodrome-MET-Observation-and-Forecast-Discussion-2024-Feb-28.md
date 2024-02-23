@@ -16,7 +16,7 @@
     * Apart from (i) probabilities of exceeding a threshold and (ii) percentile accumulations, one can also provide (iii) CDF/PDF to allow the consumer to do their own calculation (see example below)
     <p align="center"><img src="https://github.com/team-sx/iwxxm-sx/assets/30064374/4e776648-b23b-4fd3-b696-52bc1ddf04b8" width="75%"></p>
 
-    * For (i) and (ii), we may want to have a standard set of thresholds and percentiles for use.  User provision of these values should also be allowed.  For (iii) one may provide [the first 3 moments](https://en.wikipedia.org/wiki/Moment_(mathematics)) of the distribution, or data points describing the CDF/PDF
+    * For (i) and (ii), we may want to have a standard set of thresholds and percentiles for use.  Producer provision of these values should also be allowed.  For (iii) one may provide [the first 3 moments](https://en.wikipedia.org/wiki/Moment_(mathematics)) of the distribution, or data points describing the CDF/PDF
     * Additional CDF/PDF on climatology and/or model climatology may be able to provide extra information conducive to conclusions like confidence of prediction or occurrence of extreme?
 * Regarding use cases:
 
