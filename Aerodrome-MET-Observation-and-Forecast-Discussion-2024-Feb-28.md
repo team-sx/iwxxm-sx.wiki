@@ -18,7 +18,14 @@
 
     * For (i) and (ii), we may want to have a standard set of thresholds and percentiles for use.  Producer provision of these values should also be allowed.  For (iii) one may provide [the first 3 moments](https://en.wikipedia.org/wiki/Moment_(mathematics)) of the distribution, or data points describing the CDF/PDF
     * Additional CDF/PDF on climatology and/or model climatology may be able to provide extra information conducive to conclusions like confidence of prediction or occurrence of extreme?
-    * Checking [WMO No.306 Vol. I.2](https://library.wmo.int/records/item/35625-manual-on-codes-volume-i-2-international-codes?offset=1) there are (GRIB) templates and (BUFR) sequences on provision of probability and percentile data but not the associated CDF/PDF
+    * Available standards:
+        * Checking [WMO No.306 Vol. I.2](https://library.wmo.int/records/item/35625-manual-on-codes-volume-i-2-international-codes?offset=1) there are (GRIB) templates and (BUFR) sequences on provision of probability and percentile data but not the associated CDF/PDF
+        * The [OGC Uncertainty Markup Language (UncertML)](https://portal.ogc.org/files/?artifact_id=33234&usg=AOvVaw1mvNBCRZgYnvGFHH3MEdP6&opi=89978449) is a conceptual model and it has representations on probability distributions:
+        <p align="center"><img src="https://github.com/team-sx/iwxxm-sx/assets/30064374/166d7405-8ac3-4faa-b1a4-6c7935cd813c" width="50%"></p>
+
+        * The [OGC NetCDF Uncertainty Conventions (NetCDF-U)](https://portal.ogc.org/files/?artifact_id=46702&usg=AOvVaw1j6IEv7eQR36PxCHuWY615&opi=89978449) is based on UncertML and has provisions to encode distributions:
+        <p align="center"><img src="https://github.com/team-sx/iwxxm-sx/assets/30064374/898c4fc7-d56c-441c-acb7-dc2300f75e0d" width="50%"></p>
+
 * Regarding use cases:
 
 ## Actions
