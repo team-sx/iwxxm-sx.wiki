@@ -33,8 +33,8 @@
 
 ## Next Meeting
 * Discussion topics (Tentative):
-    1. Do we want to pull together WxObjects (i.e. iwxxm:MeteorologicalFeature), and may be addition information, to create an iwxxm:MeteorologicalFeatureCollection to tell a story (c.f. TAF)
-    2. Whether we allow distribution of WxObjects without the use of iwxxm:MeteorologicalFeatureCollection
+    1. Do we want to pull together WxObjects (i.e. iwxxm:MeteorologicalFeature), and may be addition information, to create an iwxxm:MeteorologicalFeatureCollection to tell a story (c.f. TAF) and what they are
+    2. Whether we allow distribution of WxObjects without the use of iwxxm:MeteorologicalFeatureCollection in certain information services
     3. We may need to identify typical use cases to substantiate decisions regarding the above
 
 ## Attendees
