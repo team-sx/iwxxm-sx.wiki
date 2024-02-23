@@ -34,7 +34,7 @@
 ## Next Meeting
 * Discussion topics (Tentative):
     1. Do we want to pull together WxObjects (i.e. iwxxm:MeteorologicalFeature), and may be addition information, to create an iwxxm:MeteorologicalFeatureCollection to tell a story (c.f. TAF) and what they are
-    2. Whether we allow distribution of WxObjects without the use of iwxxm:MeteorologicalFeatureCollection in certain information services
+    2. Whether we allow distribution of WxObjects without the use of iwxxm:MeteorologicalFeatureCollection in certain information services (Explanation: In the WMO Workshop on Standardization of First-mile Data Collection from Automatic Observing Stations and Platforms held from 19 to 21 Feb 2024, the Chair of HMEI had expressed his views on the first mile of future sensors (see Slide 16 of [his presentation](https://github.com/team-sx/iwxxm-sx/files/14387543/HMEI.Perspective.-.HMEI.pdf)).  In fact, recent popularity of IoT has convinced people that it is possible for a field sensor to provide well formatted and quality controlled data suitable for use by consumers without the need of centralized processing.  So in future, the aerodrome MET observation information service can provide a collection of various WxObjects as a snapshot of the weather situation at that time (c.f. METAR/SPECI), or in the form of a datastream of WxObjects of individual MET parameter (c.f. display of runway information in control tower).  In a similar way, some users may, for example, only want to get updates to the forecast temperature for takeoff preparation so a single datastream of temperature forecast may be enough)
     3. We may need to identify typical use cases to substantiate decisions regarding the above
 
 ## Attendees
