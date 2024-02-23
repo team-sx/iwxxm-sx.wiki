@@ -24,7 +24,7 @@
         <p align="center"><img src="https://github.com/team-sx/iwxxm-sx/assets/30064374/166d7405-8ac3-4faa-b1a4-6c7935cd813c" width="50%"></p>
 
         * The [OGC NetCDF Uncertainty Conventions (NetCDF-U)](https://portal.ogc.org/files/?artifact_id=46702&usg=AOvVaw1j6IEv7eQR36PxCHuWY615&opi=89978449) is based on UncertML and has provisions to encode distributions:
-        <p align="center"><img src="https://github.com/team-sx/iwxxm-sx/assets/30064374/898c4fc7-d56c-441c-acb7-dc2300f75e0d" width="50%"></p>
+        <p align="center"><img src="https://github.com/team-sx/iwxxm-sx/assets/30064374/a7084e87-576e-41c0-b89d-2ba8918c2a01" width="50%"></p>
 
 * Regarding use cases:
 
