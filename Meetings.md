@@ -1,5 +1,5 @@
 This page contains draft agendas and notes of meetings for participants' comments and contributions.
-*   [2024-Feb-28](https://github.com/team-sx/iwxxm-sx/wiki/Aerodrome-MET-Observation-and-Forecast-Discussion-2024-Feb-28): Aerodrome MET Observation and Forecast Discussion 2024 Feb 28 (Agenda)
-*   [2024-Feb-16](https://github.com/team-sx/iwxxm-sx/wiki/Aerodrome-MET-Observation-and-Forecast-Discussion-2024-Feb-16): Aerodrome MET Observation and Forecast Discussion 2024 Feb 16 (Draft notes for comment)
+*   [2024-Feb-28](https://github.com/team-sx/iwxxm-sx/wiki/Aerodrome-MET-Observation-and-Forecast-Discussion-2024-Feb-28): Aerodrome MET Observation and Forecast Discussion 2024 Feb 28 (Draft notes for comment)
+*   [2024-Feb-16](https://github.com/team-sx/iwxxm-sx/wiki/Aerodrome-MET-Observation-and-Forecast-Discussion-2024-Feb-16): Aerodrome MET Observation and Forecast Discussion 2024 Feb 16 (Notes finalized)
 *   [2024-Jan-23](https://github.com/team-sx/iwxxm-sx/wiki/Aerodrome-MET-Observation-and-Forecast-Discussion-2024-Jan-23): Aerodrome MET Observation and Forecast Discussion 2024 Jan 23 (Notes finalized)
 *   [2024-Jan-10](https://github.com/team-sx/iwxxm-sx/wiki/Aerodrome-MET-Observation-and-Forecast-Discussion-2024-Jan-10): Aerodrome MET Observation and Forecast Discussion 2024 Jan 10 (Notes finalized)
