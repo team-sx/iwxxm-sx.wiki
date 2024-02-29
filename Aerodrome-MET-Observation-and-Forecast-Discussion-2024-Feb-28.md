@@ -40,6 +40,8 @@
 
 * Regarding use cases:
     * Jens has tried to create an [airport forecast](https://github.com/team-sx/iwxxm-sx/discussions/17) and would be further explored.
+    * Joonas has raised a question on the provision of information regarding cloud
+        * Post meeting note: Choy has provided a mock up on the description of cloud over an aerodrome
 
 * Regarding views on physical implementation of information models:
     * [Ilkka to provide some input on this]
