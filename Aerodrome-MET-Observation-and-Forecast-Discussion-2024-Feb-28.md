@@ -45,7 +45,7 @@
     * [Ilkka to provide some input on this]
 
 ## Actions
-    * [ ] Ilkka will take a look at TSML TVP on the possibility to describe a time series of MET parameter with multiple values like wind
+    * Ilkka will take a look at TSML TVP on the possibility to describe a time series of MET parameter with multiple values like wind
 
 ## Next Meeting
 * Date: With the week 11-15 Mar 2024
