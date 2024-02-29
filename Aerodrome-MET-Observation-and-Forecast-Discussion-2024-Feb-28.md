@@ -32,10 +32,10 @@
 
     * While it is uncertain whether a consensus could be reached in the provision of CDF/PDF, it would be good to include representations of CDF/PDF as optional items in the information model for future use
     * There were discussions on the information provided by human against those derived directly from weather prediction models like probabilistic forecasts:
-        * Forecasts are "best guests" from human forecaster taking into account of all the information the forecaster has, including outputs from weather prediction models
+        * Forecasts are "best guess" from human forecaster taking into account of all the information the forecaster has, including outputs from weather prediction models
         * Human intervention are normally involved to ensure consistency of all information provided in a forecast
         * The inclusion of probabilistic information, however, creates a problem as it is usually derived directly from weather prediction models and it would be hard for a forecaster to manipulate if not impossible
-        * If we put forecaster's "best guests" side-by-side with information derived directly from weather prediction models like CDF/PDF with no intervention, consumers could be confused.  This could be a safety hazard
+        * If we put forecaster's "best guess" side-by-side with information derived directly from weather prediction models like CDF/PDF with no intervention, consumers could be confused.  This could be a safety hazard
         * Having said that, it is well known that users like airlines, after reading authentic forecasts from MET producers, will also check against information from unofficial sources like Windy to make decisions upon the best information they can obtain.  May be a clear indication of those parts in a forecast that are authentic and those parts that are providing additional/supplementary information can help?  We may probably need a debate on this to clarify the function of a forecast particularly within WG-MRAD.
 
 * Regarding use cases:
