@@ -43,6 +43,8 @@
 
 * Regarding views on physical implementation of information models:
     * [Ilkka to provide some input on this]
+    * Universities are no longer teaching XML and it is anticipated that works based on XML will be obsoleted/superseded in near future
+    * Choy will bring this up in the upcoming CWGP/2 on the general trend of leaving XML behind with the use of other formats like JSON, and to seek views from AIXM and FIXM teams
 
 ## Actions
 * [ ] Ilkka will take a look at TSML TVP on the possibility to describe a time series of MET parameter with multiple values like wind
