@@ -44,7 +44,12 @@
         * Post meeting note: Choy has provided a mock up on the description of cloud over an aerodrome
 
 * Regarding views on physical implementation of information models:
-    * [Ilkka to provide some input on this]
+    * Ilkka commented on the use of XML vs. JSON in OGC standardization:
+        *  Despite the fact that XML technologies and schemas are still actively used in various application domains, and that there is technically nothing wrong in XML / XML Schema based workflows, JSON has been been the weapon of choice for web developers for many years. Generally XML processing is seen too complicated and resource-heavy by software developers, especially in the context of web APIs and browser-based web applications.
+        *  In OGC there has been very little activity in developing new XML based data models or APIs standards or their revisions in the past few years. The 2nd generation of OGC geospatial web APIs, such as OGC API Features and OGC API EDR, gradually replacing 1st generation OGC Web Services (WMS, WFS, WPS, CSW) are based on JSON technology and the Open API specification. While XML payloads are still supported in these APIs, they are not used very often.
+        *  XML still has it's place in data exchange between existing information systems, especially when the data is not provided or used in web browser applications. XML Schema an Schematron technologies currently provide more standardized and stable data validation capabilities than JSON Schema, although the situation is likely to change for the better for JSON content.
+        *  Holding on to XML techonologies, without considering JSON based alternatives in parallel, is risky, because the tool support and technical skills for producing and using XML is bound to decline as XML based data exchance gradually transitions from mainstream to niche.
+        *  The OGC [Testbed-17: Aviation API Engineering Report](https://docs.ogc.org/per/21-039r1.html) contains a good discussion on the benefit of GeoJSON and JSON-FG as alternatives to the XML based data models and APIs in the aviation domain, see Chapter 13.2.3.1. "Use of Encodings. The Value of JSON-FG" in particular.
     * Universities are no longer teaching XML and it is anticipated that works based on XML will be obsoleted/superseded in near future
     * Choy will bring this up in the upcoming CWGP/2 on the general trend of leaving XML behind with the use of other formats like JSON, and to seek views from AIXM and FIXM teams
 
