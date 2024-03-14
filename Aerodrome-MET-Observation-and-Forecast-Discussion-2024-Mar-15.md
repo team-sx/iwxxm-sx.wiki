@@ -10,6 +10,10 @@
     3. We may need to identify typical use cases to substantiate decisions regarding the above
 
 ## Notes
+1. Regarding time series representation:
+
+2. Regarding the new IWXXM information model:
+<p align="center"><img src="https://github.com/team-sx/iwxxm-sx/assets/30064374/f3ca189e-2f0b-44c1-a7f7-255e801ef27a"></p>
 
 ## Actions
 
