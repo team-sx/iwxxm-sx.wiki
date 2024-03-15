@@ -11,9 +11,11 @@
 
 ## Notes
 1. Regarding time series representation:
+    * Ilkka has provided another [sketch for using TSML domain-range type timeseries in aerodrome weather forecast](https://github.com/team-sx/iwxxm-sx/issues/19)
 
 2. Regarding the new IWXXM information model:
 <p align="center"><img src="https://github.com/team-sx/iwxxm-sx/assets/30064374/f3ca189e-2f0b-44c1-a7f7-255e801ef27a"></p>
+<p align="center"><img src="https://github.com/team-sx/iwxxm-sx/assets/30064374/82550d08-7f76-4124-b89d-6bec8ea76dd0"></P>
 
 ## Actions
 
