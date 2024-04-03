@@ -9,11 +9,12 @@
     2. Whether we allow distribution of WxObjects without the use of iwxxm:MeteorologicalFeatureCollection in certain information services
     3. We may need to identify typical use cases to substantiate decisions regarding the above
 
-## Notes
+## Notes (Draft)
 1. Regarding time series representation:
-    * Ilkka has provided another [sketch for using TSML domain-range type timeseries in aerodrome weather forecast](https://github.com/team-sx/iwxxm-sx/issues/19)
+    * Ilkka provided another [sketch for using TSML domain-range type timeseries in aerodrome weather forecast](https://github.com/team-sx/iwxxm-sx/issues/19)
 
 2. Regarding the new IWXXM information model:
+    * Choy gave some suggestions on the kinds of information services supported by the WxObjects and collections, from data collection, report preparation, as well as data/report forwarding and extraction.  There will be a need to look closer at typical use cases before the new IWXXM model can be fine tuned to support their operations.  
 <p align="center"><img src="https://github.com/team-sx/iwxxm-sx/assets/30064374/82550d08-7f76-4124-b89d-6bec8ea76dd0" width="50%"></P>
 <p align="center"><img src="https://github.com/team-sx/iwxxm-sx/assets/30064374/f3ca189e-2f0b-44c1-a7f7-255e801ef27a" width="50%"></p>
 
