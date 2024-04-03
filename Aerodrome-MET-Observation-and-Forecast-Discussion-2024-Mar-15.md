@@ -15,8 +15,8 @@
 
 2. Regarding the new IWXXM information model:
     * Choy gave some suggestions on the kinds of information services supported by the WxObjects and collections, from data collection, report preparation, as well as data/report forwarding and extraction.  There will be a need to look closer at typical use cases before the new IWXXM model can be fine tuned to support their operations.  
-<p align="center"><img src="https://github.com/team-sx/iwxxm-sx/assets/30064374/82550d08-7f76-4124-b89d-6bec8ea76dd0" width="50%"></P>
-<p align="center"><img src="https://github.com/team-sx/iwxxm-sx/assets/30064374/f3ca189e-2f0b-44c1-a7f7-255e801ef27a" width="50%"></p>
+<p align="center"><img src="https://github.com/team-sx/iwxxm-sx/assets/30064374/82550d08-7f76-4124-b89d-6bec8ea76dd0" width="75%"></P>
+<p align="center"><img src="https://github.com/team-sx/iwxxm-sx/assets/30064374/f3ca189e-2f0b-44c1-a7f7-255e801ef27a" width="75%"></p>
 
 3. Scott suggested to brief the participants on EUROCONTROL Specification for SWIM Service Description in the next meeting.
 
