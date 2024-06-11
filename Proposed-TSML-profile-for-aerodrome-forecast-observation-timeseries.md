@@ -3,8 +3,8 @@
 The proposed IWXXM profile of the OGC TimeseriesML 1.3 Standard XML Schemas only includes a subset of the TSML 1.3 elements and types. It also noes not import the O&M 2.0 schemas like the official TSML 1.3 schema does.
 
 The retained TSML 1.3 schema sections include:
-* timeseriesTVP.xsd
-* timeseriesMetadata.xsd (O&M import removed)
+* timeseriesTVP.xsd (slightly modified, see below)
+* timeseriesMetadata.xsd (slightly modified, see below)
 
 The following sections are NOT included:
 * timeseriesDR.xsd
@@ -73,7 +73,7 @@ Example:
 
 ### RecordTVP extends tsml:TimeValuePair
 
-A TimeValuePair with the record-like value for each timestep. Items in the record value are separated by a whitespace and each are of type ```sx:anySimpleType```.
+A TimeValuePair with the record-like value for each time step. Items in the record value are separated by a whitespace and each are of type ```sx:anySimpleType```.
 
 Example:
 ```xml
@@ -85,7 +85,7 @@ Example:
 
 ### RangeRecordTVP extends tsml:TimeValuePair
 
-A TimeValuePair with the record-like range (minimum-maximum) for each timestep. Items in the ```minimum``` and ```maximum``` record value are separated by a whitespace and each are of type ```sx:anySimpleType```.
+A TimeValuePair with the record-like range (minimum-maximum) for each time step. Items in the ```minimum``` and ```maximum``` record value are separated by a whitespace and each are of type ```sx:anySimpleType```.
 
 ```xml
 <iwxxm:RangeRecordTVP>
@@ -94,7 +94,22 @@ A TimeValuePair with the record-like range (minimum-maximum) for each timestep. 
   <iwxxm:maximum>15.2 63 http://codes.wmo.int/49-2/CloudAmountReportedAtAerodrome/SCT</iwxxm:maximum>
 </iwxxm:RangeRecordTVP></tsml:point>
 ```
+
 ### DistributionRecordTVP extends tsml:TimeValuePair
+
+A TimeValuePair with the statistical distribution of values for each time step. The distribution of values for a described quantity is defined using a set of descriptive statistics.
+
+Example:
+```xml
+<iwxxm:DistributionRecordTVP>
+  <tsml:time>2001-01-31T00:10:00Z</tsml:time>
+  <iwxxm:mean>2.3 110 4.1</iwxxm:mean>
+  <iwxxm:predictionIntervalBoundary level=".95" type="lower">2.2 105 3.5</iwxxm:predictionIntervalBoundary>
+  <iwxxm:predictionIntervalBoundary level=".95" type="upper">2.5 113 4.5</iwxxm:predictionIntervalBoundary>
+  <iwxxm:predictionIntervalBoundary level=".90" type="lower">2.1 100 3.2</iwxxm:predictionIntervalBoundary>
+  <iwxxm:predictionIntervalBoundary level=".90" type="upper">2.6 117 4.8</iwxxm:predictionIntervalBoundary>
+<iwxxm:DistributionRecordTVP>
+```
 
 ## Extensions to SWE Common types and elements
 
