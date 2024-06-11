@@ -1,0 +1,116 @@
+# Profile of TSML 1.3 XML Schemas
+
+The proposed IWXXM profile of the OGC TimeseriesML 1.3 Standard XML Schemas only includes a subset of the TSML 1.3 elements and types. It also noes not import the O&M 2.0 schemas like the official TSML 1.3 schema does.
+
+The retained TSML 1.3 schema sections include:
+* timeseriesTVP.xsd
+* timeseriesMetadata.xsd (O&M import removed)
+
+The following sections are NOT included:
+* timeseriesDR.xsd
+* observationProcess.xsd
+* monitoringFeature.xsd
+* collection.xsd
+
+## Modifications on the TSML schema files
+### timeseriesTVP.xsd
+* ```TimeseriesTVP/defaultPointMetadata/PointMetadata``` multiplicity [Line 101](https://github.com/team-sx/iwxxm-sx/blob/6f485d4e7293a5ff8831024f47dc4afe3ec5bf94/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesTVP.xsd#L101): Laxed multiplicity from ```1``` to ```1..n``` to allow for separate default point metadata for each of the record fields
+* ```TimeValuePair/metadata/PointMetadata``` multiplicity [Line 138](https://github.com/team-sx/iwxxm-sx/blob/6f485d4e7293a5ff8831024f47dc4afe3ec5bf94/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesTVP.xsd#L139): Laxed multiplicity from ```1``` to ```1..n``` to allow for separate default point metadata for each of the record fields
+
+### timeseriesMetadata.xsd
+* Removed import on O&M Schemas [Line 22](https://github.com/team-sx/iwxxm-sx/blob/6f485d4e7293a5ff8831024f47dc4afe3ec5bf94/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L22)
+* Changed ```PointMetadata/relatedObservation``` from om:OM_ObservationPropertyType to gml:FeaturePropertyType [Line 95](https://github.com/team-sx/iwxxm-sx/blob/6f485d4e7293a5ff8831024f47dc4afe3ec5bf94/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L95)
+* Changed ```PointMetadata/qualifier``` from swe:QuantityPropertyType to swe:AbstractSimpleComponentPropertyType to accomodate QuantityRanges [Line 106](https://github.com/team-sx/iwxxm-sx/blob/6f485d4e7293a5ff8831024f47dc4afe3ec5bf94/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L106)
+* Changed the type of ```TimeseriesMetadata/parameter``` from om:NamedValuePropertyType to tsml:NamedValuePropertyType [Line 204](https://github.com/team-sx/iwxxm-sx/blob/6f485d4e7293a5ff8831024f47dc4afe3ec5bf94/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L204)
+* Borrowed the NameValue from the O&M Schema to provide the content for the ```parameter``` [Line 221](https://github.com/team-sx/iwxxm-sx/blob/6f485d4e7293a5ff8831024f47dc4afe3ec5bf94/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L221)
+
+## Extensions of the TSML types and elements
+
+These are currently in the ```iwxxm``` namespace, but some of them could be candidates for inclusion into the TSML 2.0 XML Schemas.
+
+### FieldSpecificPointMetadata extends tsml:PointMetadata
+
+Provides a mechanism to describe tsml:PointMetadata for a single quantity/observable property item within a record of values by using the optional ```field``` and ```position``` attributes.
+
+Example:
+```xml
+<iwxxm:FieldSpecificPointMetadata field="windSpeed" position="1">
+  <tsml:interpolationType xlink:href="http://www.opengis.net/def/timeseries/InterpolationCode/AveragePrec"/>
+  <tsml:aggregationDuration>PT10M</tsml:aggregationDuration>
+  <tsml:qualifier>
+    <swe:Quantity definition="http://preferred.observable-property.registry/windSpeed">
+      <swe:label>Wind speed</swe:label>
+      <swe:uom xlink:href="https://unitsofmeasure.org/ucum#m_s" code="m/s"/>
+    </swe:Quantity>
+  </tsml:qualifier>
+</iwxxm:FieldSpecificPointMetadata>
+```
+
+### LinkedTimeseriesTVP extends tsml:TimeseriesTVP
+
+Provides a mechanism to link a tsml:TimeseriesTVP instance to the previous and the next part of a longer timeseries provided in parts using the optional ```nextPart``` and the ```previousPart``` elements.
+
+Example:
+
+```xml
+<iwxxm:LinkedTimeseriesTVP gml:id="uuid.1a8e2921-1ffc-41bf-83fb-dabca8be0062">
+  <tsml:point>
+    <tsml:MeasurementTVP>
+      <tsml:time>2001-01-31T00:00:00Z</tsml:time>
+      <tsml:value uom="m">1.0</tsml:value>
+    </tsml:MeasureTVP>
+  </tsml:point>
+  <tsml:point>
+    <tsml:MeasurementTVP>
+      <tsml:time>2001-01-31T00:10:00Z</tsml:time>
+      <tsml:value uom="m">2.2</tsml:value>
+    </tsml:MeasurementTVP>
+  </tsml:point>
+...
+  <iwxxm:nextPart xlink:href="#uuid.d3681490-1791-47cc-b76c-283a58cc76d0" />
+</iwxxm:LinkedTimeseriesTVP>
+```
+
+### RecordTVP extends tsml:TimeValuePair
+
+A TimeValuePair with the record-like value for each timestep. Items in the record value are separated by a whitespace and each are of type ```sx:anySimpleType```.
+
+Example:
+```xml
+<iwxxm:RecordTVP>
+  <tsml:time>2001-01-31T00:00:00Z</tsml:time>
+  <iwxxm:value>1.0 110 1.5</iwxxm:value>
+</iwxxm:RecordTVP>
+```
+
+### RangeRecordTVP extends tsml:TimeValuePair
+
+A TimeValuePair with the record-like range (minimum-maximum) for each timestep. Items in the ```minimum``` and ```maximum``` record value are separated by a whitespace and each are of type ```sx:anySimpleType```.
+
+```xml
+<iwxxm:RangeRecordTVP>
+  <tsml:time>2023-05-31T03:00:00Z</tsml:time>
+  <iwxxm:minimum>10.2 50 http://codes.wmo.int/49-2/CloudAmountReportedAtAerodrome/FEW</iwxxm:minimum>
+  <iwxxm:maximum>15.2 63 http://codes.wmo.int/49-2/CloudAmountReportedAtAerodrome/SCT</iwxxm:maximum>
+</iwxxm:RangeRecordTVP></tsml:point>
+```
+### DistributionRecordTVP extends tsml:TimeValuePair
+
+## Extensions to SWE Common types and elements
+
+### QuantityProbabilityDistribution extends swe:AbstractSimpleComponent
+
+### QuantityValueInRangeProbability extends swe:Quantity
+
+### AggregatedQuantity extends swe:Quantity
+
+### QualifiedQuantity extends swe:Quantity
+
+### DerivedQuantity extends swe:Quantity
+
+### DerivedQuantityRange extends swe:QuantityRange
+
+### DescriptiveStatistics
+
+
+
