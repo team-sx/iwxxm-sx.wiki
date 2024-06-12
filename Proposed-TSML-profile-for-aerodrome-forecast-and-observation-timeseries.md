@@ -226,13 +226,15 @@ Example 2 (stand-alone data entry):
 </iwxxm:QuantityValueInRangeProbability>
 ```
 
-### AggregatedQuantity extends swe:Quantity
+### AggregatedQuantity extends DerivedQuantity
 
-### QualifiedQuantity extends swe:Quantity
+A quantity (observable property with an optional measure value) which has been derived from another observable property by temporal aggregation.
 
 ### DerivedQuantity extends swe:Quantity
 
-### DescriptiveStatistics
+A quantity (observable property with an optional measure value) which has been derived from one ore more other observable properties.
 
+### QualifiedQuantity extends swe:Quantity
 
+A quantity (observable property with an optional measure value) which is a result of particular qualification, such as sub-setting or spatial offsetting.
 
