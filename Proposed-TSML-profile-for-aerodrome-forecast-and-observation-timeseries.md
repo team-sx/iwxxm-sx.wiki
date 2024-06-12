@@ -97,7 +97,18 @@ A TimeValuePair with the record-like range (minimum-maximum) for each time step.
 
 ### DistributionRecordTVP extends tsml:TimeValuePair
 
-A TimeValuePair with the statistical distribution of values for each time step. The distribution of values for a described quantity is defined using a set of descriptive statistics.
+A TimeValuePair with the statistical distribution of values for each time step. The distribution of values for a described quantity is defined using a set of descriptive statistics (each one is optional):
+* mean
+* median
+* mode
+* variance
+* standardDeviation
+* count
+* minimum
+* maximum
+* prediction intervals (upper and lower boundaries for any levels 0.0 - 1.0)
+
+Only some of these make sense for probabilistic forecasts, ```mode``` and ```count``` for example may only be relevant for distributions of statistical samples.  
 
 Example:
 ```xml
