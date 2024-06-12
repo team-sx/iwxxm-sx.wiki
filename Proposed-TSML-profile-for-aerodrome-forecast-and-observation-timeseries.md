@@ -15,7 +15,7 @@ The following sections are NOT included:
 ## Modifications on the TSML schema files
 ### timeseriesTVP.xsd
 * ```TimeseriesTVP/defaultPointMetadata/PointMetadata``` multiplicity [Line 101](https://github.com/team-sx/iwxxm-sx/blob/f0a5e6adf14818dbf17ac28a4950c55c07c33391/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesTVP.xsd#L101): Laxed multiplicity from ```1``` to ```1..n``` to allow for separate default point metadata for each of the record fields
-* ```TimeValuePair/metadata/PointMetadata``` multiplicity [Line 139](https://github.com/team-sx/iwxxm-sx/blob/f0a5e6adf14818dbf17ac28a4950c55c07c33391/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesTVP.xsd#L139): Laxed multiplicity from ```1``` to ```1..n``` to allow for separate default point metadata for each of the record fields
+* ```TimeValuePair/metadata/PointMetadata``` multiplicity [Line 139](https://github.com/team-sx/iwxxm-sx/blob/f0a5e6adf14818dbf17ac28a4950c55c07c33391/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesTVP.xsd#L139): Laxed multiplicity from ```1``` to ```1..n``` to allow for separate point metadata for each of the record fields
 
 ### timeseriesMetadata.xsd
 * Removed import on O&M Schemas [Line 22](https://github.com/team-sx/iwxxm-sx/blob/f0a5e6adf14818dbf17ac28a4950c55c07c33391/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L22)
