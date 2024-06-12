@@ -128,6 +128,17 @@ Example:
 
 Defines an observable property (with an optional value) for the statistical distribution of the value of  another observable property. This is a sibling level component with SWE Common elements Count, CountRange, Category, CategoryRange, Quantity, QuantityRange, Time, TimeRange, Boolean and Text.
 
+The distribution of values for a described quantity is defined using a set of descriptive statistics (each one is optional):
+* mean (double)
+* median (anySimpleType)
+* mode (anySimpleType)
+* variance (double)
+* standardDeviation (double)
+* count (integer)
+* minimum (anySimpleType)
+* maximum (anySimpleType)
+* prediction intervals (upper and lower boundaries for any levels 0.0 - 1.0, anySimpleType)
+
 Example 1 (observable property definition, no value given):
 ```xml
 <iwxxm:QuantityProbabilityDistribution>
