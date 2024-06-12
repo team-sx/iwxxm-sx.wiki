@@ -126,6 +126,42 @@ Example:
 
 ### QuantityProbabilityDistribution extends swe:AbstractSimpleComponent
 
+Defines an observable property (with an optional value) for the statistical distribution of the value of  another observable property. This is a sibling level component with SWE Common elements Count, CountRange, Category, CategoryRange, Quantity, QuantityRange, Time, TimeRange, Boolean and Text.
+
+Example 1 (observable property definition, no value given):
+```xml
+<iwxxm:QuantityProbabilityDistribution>
+  <swe:label>Probability distribution of predicted wind speed at 10 m height from the surface</swe:label>
+    <iwxxm:quantity>
+      <swe:Quantity definition="http://preferred.observable-property.registry/wind/10mWindSpeed">
+      <swe:label>10 m wind speed</swe:label>
+      <swe:uom xlink:href="https://unitsofmeasure.org/ucum#m_s" code="m/s"/>
+    </swe:Quantity>
+  </iwxxm:quantity>
+  <iwxxm:distributionType xlink:href="http://uncertml.org/distributions/normal" xlink:title="Normal distribution"/>
+</iwxxm:QuantityProbabilityDistribution>
+```
+
+Example 2 (Stand-alone data entry):
+```xml
+<iwxxm:QuantityProbabilityDistribution>
+  <swe:label>Probability distribution of predicted wind speed at 10 m height from the surface</swe:label>
+    <iwxxm:quantity>
+      <swe:Quantity definition="http://preferred.observable-property.registry/wind/10mWindSpeed">
+      <swe:label>10 m wind speed</swe:label>
+      <swe:uom xlink:href="https://unitsofmeasure.org/ucum#m_s" code="m/s"/>
+    </swe:Quantity>
+  </iwxxm:quantity>
+  <iwxxm:distributionType xlink:href="http://uncertml.org/distributions/normal" xlink:title="Normal distribution"/>
+  <iwxxm:valueDistribution>
+    <iwxxm:DescriptiveStatistics>
+    <iwxxm:mean>1.1</iwxxm:mean>
+    <iwxxm:predictionInterval level="0.95">1.0 1.2</iwxxm:predictionInterval>
+  </iwxxm:DescriptiveStatistics>
+  </iwxxm:valueDistribution>
+</iwxxm:QuantityProbabilityDistribution>
+```
+
 ### QuantityValueInRangeProbability extends swe:Quantity
 
 ### AggregatedQuantity extends swe:Quantity
