@@ -104,10 +104,10 @@ Example:
 <iwxxm:DistributionRecordTVP>
   <tsml:time>2001-01-31T00:10:00Z</tsml:time>
   <iwxxm:mean>2.3 110 4.1</iwxxm:mean>
-  <iwxxm:predictionIntervalBoundary level=".95" type="lower">2.2 105 3.5</iwxxm:predictionIntervalBoundary>
-  <iwxxm:predictionIntervalBoundary level=".95" type="upper">2.5 113 4.5</iwxxm:predictionIntervalBoundary>
-  <iwxxm:predictionIntervalBoundary level=".90" type="lower">2.1 100 3.2</iwxxm:predictionIntervalBoundary>
-  <iwxxm:predictionIntervalBoundary level=".90" type="upper">2.6 117 4.8</iwxxm:predictionIntervalBoundary>
+  <iwxxm:predictionIntervalBoundary level="0.95" type="lower">2.2 105 3.5</iwxxm:predictionIntervalBoundary>
+  <iwxxm:predictionIntervalBoundary level="0.95" type="upper">2.5 113 4.5</iwxxm:predictionIntervalBoundary>
+  <iwxxm:predictionIntervalBoundary level="0.90" type="lower">2.1 100 3.2</iwxxm:predictionIntervalBoundary>
+  <iwxxm:predictionIntervalBoundary level="0.90" type="upper">2.6 117 4.8</iwxxm:predictionIntervalBoundary>
 <iwxxm:DistributionRecordTVP>
 ```
 
