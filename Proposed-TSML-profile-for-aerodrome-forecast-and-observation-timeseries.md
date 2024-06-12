@@ -155,9 +155,9 @@ Example 2 (Stand-alone data entry):
   <iwxxm:distributionType xlink:href="http://uncertml.org/distributions/normal" xlink:title="Normal distribution"/>
   <iwxxm:valueDistribution>
     <iwxxm:DescriptiveStatistics>
-    <iwxxm:mean>1.1</iwxxm:mean>
-    <iwxxm:predictionInterval level="0.95">1.0 1.2</iwxxm:predictionInterval>
-  </iwxxm:DescriptiveStatistics>
+      <iwxxm:mean>1.1</iwxxm:mean>
+      <iwxxm:predictionInterval level="0.95">1.0 1.2</iwxxm:predictionInterval>
+    </iwxxm:DescriptiveStatistics>
   </iwxxm:valueDistribution>
 </iwxxm:QuantityProbabilityDistribution>
 ```
