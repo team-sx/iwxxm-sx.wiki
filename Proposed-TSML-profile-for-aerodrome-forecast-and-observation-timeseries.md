@@ -153,16 +153,16 @@ Example 1 (observable property definition, no value given):
 </iwxxm:QuantityProbabilityDistribution>
 ```
 
-Example 2 (Stand-alone data entry):
+Example 2 (stand-alone data entry):
 ```xml
 <iwxxm:QuantityProbabilityDistribution>
   <swe:label>Probability distribution of predicted wind speed at 10 m height from the surface</swe:label>
     <iwxxm:quantity>
       <swe:Quantity definition="http://preferred.observable-property.registry/wind/10mWindSpeed">
-      <swe:label>10 m wind speed</swe:label>
-      <swe:uom xlink:href="https://unitsofmeasure.org/ucum#m_s" code="m/s"/>
-    </swe:Quantity>
-  </iwxxm:quantity>
+        <swe:label>10 m wind speed</swe:label>
+        <swe:uom xlink:href="https://unitsofmeasure.org/ucum#m_s" code="m/s"/>
+      </swe:Quantity>
+    </iwxxm:quantity>
   <iwxxm:distributionType xlink:href="http://uncertml.org/distributions/normal" xlink:title="Normal distribution"/>
   <iwxxm:valueDistribution>
     <iwxxm:DescriptiveStatistics>
@@ -174,6 +174,57 @@ Example 2 (Stand-alone data entry):
 ```
 
 ### QuantityValueInRangeProbability extends swe:Quantity
+
+An observable property (with an optional value) for a probability of the value of the given other observable property being falling in a given range. The range may also be given only with the lower or the upper limit, thus ranging to infinity (or to some context-dependent implicit limit, such as the absolute zero temperature -273,15 degC) on that side.
+
+The value is always a probability between 0.0 and 1.0.
+
+Example 1 (observable property definition, no value given):
+```xml
+<iwxxm:QuantityValueInRangeProbability>
+  <swe:label>Probability of 1 hour maximum wind speed exceeding 15.0 m/s</swe:label>
+  <swe:uom xlink:href="https://qudt.org/vocab/unit/UNITLESS" />
+  <iwxxm:quantity>
+    <iwxxm:AggregatedQuantity>
+      <swe:label>1h maximum wind speed</swe:label>
+      <swe:uom xlink:href="https://unitsofmeasure.org/ucum#m_s" code="m/s"/>
+      <iwxxm:baseQuantity>
+        <swe:Quantity definition="http://preferred.observable-property.registry/wind/10mWindSpeed">
+          <swe:label>10 m wind speed</swe:label>
+          <swe:uom xlink:href="https://unitsofmeasure.org/ucum#m_s" code="m/s"/>
+        </swe:Quantity>
+      </iwxxm:baseQuantity>
+      <iwxxm:aggregationFunction xlink:href="http://www.opengis.net/def/timeseries/InterpolationCode/MaxPrec"/>
+      <iwxxm:aggregationPeriod>PT1H</iwxxm:aggregationPeriod>
+    </iwxxm:AggregatedQuantity>
+  </iwxxm:quantity>
+  <iwxxm:lowerLimit>15.0</iwxxm:lowerLimit>
+</iwxxm:QuantityValueInRangeProbability>
+```
+
+Example 2 (stand-alone data entry):
+```xml
+<iwxxm:QuantityValueInRangeProbability>
+  <swe:label>Probability of 1 hour maximum wind speed exceeding 15.0 m/s</swe:label>
+  <swe:uom xlink:href="https://qudt.org/vocab/unit/UNITLESS" />
+  <swe:value>0.55</swe:value>
+  <iwxxm:quantity>
+    <iwxxm:AggregatedQuantity>
+      <swe:label>1h maximum wind speed</swe:label>
+      <swe:uom xlink:href="https://unitsofmeasure.org/ucum#m_s" code="m/s"/>
+      <iwxxm:baseQuantity>
+        <swe:Quantity definition="http://preferred.observable-property.registry/wind/10mWindSpeed">
+          <swe:label>10 m wind speed</swe:label>
+          <swe:uom xlink:href="https://unitsofmeasure.org/ucum#m_s" code="m/s"/>
+        </swe:Quantity>
+      </iwxxm:baseQuantity>
+      <iwxxm:aggregationFunction xlink:href="http://www.opengis.net/def/timeseries/InterpolationCode/MaxPrec"/>
+      <iwxxm:aggregationPeriod>PT1H</iwxxm:aggregationPeriod>
+    </iwxxm:AggregatedQuantity>
+  </iwxxm:quantity>
+  <iwxxm:lowerLimit>15.0</iwxxm:lowerLimit>
+</iwxxm:QuantityValueInRangeProbability>
+```
 
 ### AggregatedQuantity extends swe:Quantity
 
