@@ -260,21 +260,27 @@ Example:
 </iwxxm:AggregatedQuantity>
 ```
 
-### DerivedQuantity extends swe:Quantity
+### DerivedQuantity extends swe:Quantity (abstract)
 See [swe-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/IWXXM/swe-ext.xsd#L105-L127)
 
-A quantity (observable property with an optional measure value) which has been derived from one ore more other observable properties. This element of mostly an extension point for concrete derived quantities, but can also be used directly of the derivation is only described in text.
+A quantity (observable property with an optional measure value) which has been derived from one ore more other observable properties. This element is an abstract extension point for concrete derived quantities.
 
-### QualifiedQuantity extends swe:Quantity
+### QualifiedQuantity extends DerivedQuantity
 See [swe-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/IWXXM/swe-ext.xsd#L129-L151)
 
-A quantity (observable property with an optional measure value) which is a result of particular qualification, such as sub-setting or spatial offsetting.
+A quantity (observable property with an optional measure value) which is based on a more generic quantity, but a result of particular qualification of it, such as sub-setting or spatial offsetting.
 
 Example 1:
 ```xml
 <iwxxm:QualifiedQuantity definition="http://preferred.observable-property.registry/wind/10mTailWind">
   <swe:label>Tail wind for runway 04L at 10m</swe:label>
   <swe:uom xlink:href="https://unitsofmeasure.org/ucum#kn_i" code="kt" />
+  <iwxxm:baseQuantity>
+    <swe:Quantity definition="http://preferred.observable-property.registry/wind/windSpeed">
+      <swe:label>Wind speed</swe:label>
+      <swe:uom xlink:href="https://unitsofmeasure.org/ucum#kn_i" code="kt" />
+    </swe:Quantity>
+  </iwxxm:baseQuantity>
   <iwxxm:qualifier>
     <swe:Quantity definition="http://preferred.observable-property.registry/trueBearing">
       <swe:label>Direction (true bearing)</swe:label>
@@ -290,6 +296,12 @@ Example 2:
 <iwxxm:QualifiedQuantity definition="http://preferred.observable-property.registry/wind/100flWindSpeed">
   <swe:label>Wind speed at light level 100</swe:label>
   <swe:uom xlink:href="https://unitsofmeasure.org/ucum#M_s" code="m/s" />
+  <iwxxm:baseQuantity>
+    <swe:Quantity definition="http://preferred.observable-property.registry/wind/windSpeed">
+      <swe:label>Wind speed</swe:label>
+      <swe:uom xlink:href="https://unitsofmeasure.org/ucum#kn_i" code="kt" />
+    </swe:Quantity>
+  </iwxxm:baseQuantity>
   <iwxxm:qualifier>
     <swe:Quantity definition="http://preferred.observable-property.registry/flightLevel">
       <swe:label>Flight level</swe:label>
