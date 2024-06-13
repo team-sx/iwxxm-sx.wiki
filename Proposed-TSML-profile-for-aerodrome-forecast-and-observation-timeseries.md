@@ -145,6 +145,8 @@ The distribution of values for a described quantity is defined using a set of de
 * maximum (anySimpleType)
 * prediction intervals (upper and lower boundaries for any levels 0.0 - 1.0, anySimpleType)
 
+Optionally, the element also allows for describing the probability density function (PDF) or the cumulative distribution function (CDF) of the distribution explicitly using the ```probabilityDensityFunction``` and the ```cumulativeDistributionFunction``` sub-elements. No data model for these are defined however: any XML content for these elements is allowed by the schema.
+
 Example 1 (observable property definition, no value given):
 ```xml
 <iwxxm:QuantityProbabilityDistribution>
