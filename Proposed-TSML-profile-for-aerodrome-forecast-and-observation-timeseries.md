@@ -1,6 +1,6 @@
 # Profile of TSML 1.3 XML Schemas
 
-The proposed IWXXM profile of the OGC TimeseriesML 1.3 Standard XML Schemas only includes a subset of the TSML 1.3 elements and types. It also noes not import the O&M 2.0 schemas like the official TSML 1.3 schema does.
+The proposed IWXXM profile of the OGC TimeseriesML 1.3 Standard XML Schemas only includes a subset of the TSML 1.3 elements and types. It also does not import the O&M 2.0 schemas like the official TSML 1.3 schema does.
 
 The retained TSML 1.3 schema sections include:
 * timeseriesTVP.xsd (slightly modified, see below)
@@ -13,6 +13,8 @@ The following sections are NOT included:
 * collection.xsd
 
 ## Modifications on the TSML schema files
+All changes to the TSML schema files should be backwards-compatible, mostly relaxations of cardinalities and the replacements of the O&M elements.
+
 ### timeseriesTVP.xsd
 * ```TimeseriesTVP/defaultPointMetadata/PointMetadata``` multiplicity [Line 101](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesTVP.xsd#L101): Laxed multiplicity from ```1``` to ```1..n``` to allow for separate default point metadata for each of the record fields
 * ```TimeValuePair/metadata/PointMetadata``` multiplicity [Line 139](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesTVP.xsd#L139): Laxed multiplicity from ```1``` to ```1..n``` to allow for separate point metadata for each of the record fields
@@ -20,7 +22,7 @@ The following sections are NOT included:
 ### timeseriesMetadata.xsd
 * Removed import on O&M Schemas [Line 22](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L22)
 * Changed ```PointMetadata/relatedObservation``` from om:OM_ObservationPropertyType to gml:FeaturePropertyType [Line 95](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L95)
-* Changed ```PointMetadata/qualifier``` from swe:QuantityPropertyType to swe:AbstractSimpleComponentPropertyType to accomodate QuantityRanges [Line 106](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L106)
+* Changed ```PointMetadata/qualifier``` from swe:QuantityPropertyType to swe:AbstractSimpleComponentPropertyType to accommodate QuantityRanges [Line 106](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L106)
 * Changed the type of ```TimeseriesMetadata/parameter``` from om:NamedValuePropertyType to tsml:NamedValuePropertyType [Line 204](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L204)
 * Borrowed the NameValue from the O&M Schema to provide the content for the ```parameter``` [Line 221](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L221)
 
