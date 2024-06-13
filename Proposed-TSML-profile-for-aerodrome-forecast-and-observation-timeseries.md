@@ -131,6 +131,8 @@ Example:
 
 ## Extensions to SWE Common types and elements
 
+These are currently in the ```iwxxm``` namespace, but some of them could potentially be candidates for inclusion into the SWE Common XML Schemas, if a new version is released at some point.
+
 ### QuantityProbabilityDistribution extends swe:AbstractSimpleComponent
 See [swe-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/IWXXM/swe-ext.xsd#L15-L50)
 
@@ -242,13 +244,58 @@ See [swe-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e
 
 A quantity (observable property with an optional measure value) which has been derived from another observable property by temporal aggregation.
 
+Example:
+```xml
+<iwxxm:AggregatedQuantity>
+  <swe:label>1h maximum wind speed</swe:label>
+  <swe:uom xlink:href="https://unitsofmeasure.org/ucum#m_s" code="m/s"/>
+  <iwxxm:baseQuantity>
+    <swe:Quantity definition="http://preferred.observable-property.registry/wind/10mWindSpeed">
+      <swe:label>10 m wind speed</swe:label>
+      <swe:uom xlink:href="https://unitsofmeasure.org/ucum#m_s" code="m/s"/>
+    </swe:Quantity>
+  </iwxxm:baseQuantity>
+  <iwxxm:aggregationFunction xlink:href="http://www.opengis.net/def/timeseries/InterpolationCode/MaxPrec"/>
+  <iwxxm:aggregationPeriod>PT1H</iwxxm:aggregationPeriod>
+</iwxxm:AggregatedQuantity>
+```
+
 ### DerivedQuantity extends swe:Quantity
 See [swe-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/IWXXM/swe-ext.xsd#L105-L127)
 
-A quantity (observable property with an optional measure value) which has been derived from one ore more other observable properties.
+A quantity (observable property with an optional measure value) which has been derived from one ore more other observable properties. This element of mostly an extension point for concrete derived quantities, but can also be used directly of the derivation is only described in text.
 
 ### QualifiedQuantity extends swe:Quantity
 See [swe-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/IWXXM/swe-ext.xsd#L129-L151)
 
 A quantity (observable property with an optional measure value) which is a result of particular qualification, such as sub-setting or spatial offsetting.
 
+Example 1:
+```xml
+<iwxxm:QualifiedQuantity definition="http://preferred.observable-property.registry/wind/10mTailWind">
+  <swe:label>Tail wind for runway 04L at 10m</swe:label>
+  <swe:uom xlink:href="https://unitsofmeasure.org/ucum#kn_i" code="kt" />
+  <iwxxm:qualifier>
+    <swe:Quantity definition="http://preferred.observable-property.registry/trueBearing">
+      <swe:label>Direction (true bearing)</swe:label>
+      <swe:uom xlink:href="https://unitsofmeasure.org/ucum#deg" code="deg" />
+      <swe:value>47.423</swe:value>
+    </swe:Quantity>
+  </iwxxm:qualifier>
+</iwxxm:QualifiedQuantity>
+```
+
+Example 2:
+```xml
+<iwxxm:QualifiedQuantity definition="http://preferred.observable-property.registry/wind/100flWindSpeed">
+  <swe:label>Wind speed at light level 100</swe:label>
+  <swe:uom xlink:href="https://unitsofmeasure.org/ucum#M_s" code="m/s" />
+  <iwxxm:qualifier>
+    <swe:Quantity definition="http://preferred.observable-property.registry/flightLevel">
+      <swe:label>Flight level</swe:label>
+      <swe:uom xlink:href="https://qudt.org/vocab/unit/UNITLESS" />
+      <swe:value>100</swe:value>
+    </swe:Quantity>
+  </iwxxm:qualifier>
+</iwxxm:QualifiedQuantity>
+```
