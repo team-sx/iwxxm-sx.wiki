@@ -1,5 +1,7 @@
 # Profile of TSML 1.3 XML Schemas
 
+**NOTE: This page and the TSML profile is still work-in-progress, and is likely to change.**
+ 
 The proposed IWXXM profile of the OGC TimeseriesML 1.3 Standard XML Schemas only includes a subset of the TSML 1.3 elements and types. It also does not import the O&M 2.0 schemas like the official TSML 1.3 schema does.
 
 The retained TSML 1.3 schema sections include:
