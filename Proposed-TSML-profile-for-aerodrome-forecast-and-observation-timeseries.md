@@ -16,22 +16,22 @@ The following sections are NOT included:
 All changes to the TSML schema files should be backwards-compatible, mostly relaxations of cardinalities and the replacements of the O&M elements.
 
 ### timeseriesTVP.xsd
-* ```TimeseriesTVP/defaultPointMetadata/PointMetadata``` multiplicity [Line 101](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesTVP.xsd#L101): Laxed multiplicity from ```1``` to ```1..n``` to allow for separate default point metadata for each of the record fields
-* ```TimeValuePair/metadata/PointMetadata``` multiplicity [Line 139](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesTVP.xsd#L139): Laxed multiplicity from ```1``` to ```1..n``` to allow for separate point metadata for each of the record fields
+* ```TimeseriesTVP/defaultPointMetadata/PointMetadata``` multiplicity [Line 101](https://github.com/team-sx/iwxxm-sx/blob/44594207d8127e802deddc87eddd9c469c77d7a4/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesTVP.xsd#L101): Laxed multiplicity from ```1``` to ```1..n``` to allow for separate default point metadata for each of the record fields
+* ```TimeValuePair/metadata/PointMetadata``` multiplicity [Line 139](https://github.com/team-sx/iwxxm-sx/blob/44594207d8127e802deddc87eddd9c469c77d7a4/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesTVP.xsd#L139): Laxed multiplicity from ```1``` to ```1..n``` to allow for separate point metadata for each of the record fields
 
 ### timeseriesMetadata.xsd
-* Removed import on O&M Schemas [Line 22](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L22)
-* Changed ```PointMetadata/relatedObservation``` from om:OM_ObservationPropertyType to gml:FeaturePropertyType [Line 95](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L95)
-* Changed ```PointMetadata/qualifier``` from swe:QuantityPropertyType to swe:AbstractSimpleComponentPropertyType to accommodate QuantityRanges [Line 106](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L106)
-* Changed the type of ```TimeseriesMetadata/parameter``` from om:NamedValuePropertyType to tsml:NamedValuePropertyType [Line 204](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L204)
-* Borrowed the NameValue from the O&M Schema to provide the content for the ```parameter``` [Line 221](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L221)
+* Removed import on O&M Schemas [Line 22](https://github.com/team-sx/iwxxm-sx/blob/44594207d8127e802deddc87eddd9c469c77d7a4/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L22)
+* Changed ```PointMetadata/relatedObservation``` from om:OM_ObservationPropertyType to gml:FeaturePropertyType [Line 95](https://github.com/team-sx/iwxxm-sx/blob/44594207d8127e802deddc87eddd9c469c77d7a4/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L95)
+* Changed ```PointMetadata/qualifier``` from swe:QuantityPropertyType to swe:AbstractSimpleComponentPropertyType to accommodate QuantityRanges [Line 106](https://github.com/team-sx/iwxxm-sx/blob/44594207d8127e802deddc87eddd9c469c77d7a4/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L106)
+* Changed the type of ```TimeseriesMetadata/parameter``` from om:NamedValuePropertyType to tsml:NamedValuePropertyType [Line 204](https://github.com/team-sx/iwxxm-sx/blob/44594207d8127e802deddc87eddd9c469c77d7a4/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L204)
+* Borrowed the NameValue from the O&M Schema to provide the content for the ```parameter``` [Line 221](https://github.com/team-sx/iwxxm-sx/blob/44594207d8127e802deddc87eddd9c469c77d7a4/externalSchema/schemas.opengis.net/tsml-iwxxm/1.3/timeseriesMetadata.xsd#L221)
 
 ## Extensions of the TSML types and elements
 
 These are currently in the ```iwxxm``` namespace, but some of them could be candidates for inclusion into the TSML 2.0 XML Schemas.
 
 ### FieldSpecificPointMetadata extends tsml:PointMetadata
-See [tsml-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/IWXXM/tsml-ext.xsd#L16-L34)
+See [tsml-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/44594207d8127e802deddc87eddd9c469c77d7a4/IWXXM/tsml-ext.xsd#L16-L34)
 
 Provides a mechanism to describe tsml:PointMetadata for a single quantity/observable property item within a record of values by using the optional ```field``` and ```position``` attributes.
 
@@ -50,7 +50,7 @@ Example:
 ```
 
 ### LinkedTimeseriesTVP extends tsml:TimeseriesTVP
-See [tsml-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/IWXXM/tsml-ext.xsd#L36-L58)
+See [tsml-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/44594207d8127e802deddc87eddd9c469c77d7a4/IWXXM/tsml-ext.xsd#L36-L58)
 
 Provides a mechanism to link a tsml:TimeseriesTVP instance to the previous and the next part of a longer timeseries provided in parts using the optional ```nextPart``` and the ```previousPart``` elements.
 
@@ -76,7 +76,7 @@ Example:
 ```
 
 ### RecordTVP extends tsml:TimeValuePair
-See [tsml-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/IWXXM/tsml-ext.xsd#L60-L87)
+See [tsml-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/44594207d8127e802deddc87eddd9c469c77d7a4/IWXXM/tsml-ext.xsd#L60-L87)
 
 A TimeValuePair with the record-like value for each time step. Items in the record value are separated by a whitespace and each are of type ```sx:anySimpleType```.
 
@@ -89,7 +89,7 @@ Example:
 ```
 
 ### RangeRecordTVP extends tsml:TimeValuePair
-See [tsml-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/IWXXM/tsml-ext.xsd#L90-L119)
+See [tsml-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/44594207d8127e802deddc87eddd9c469c77d7a4/IWXXM/tsml-ext.xsd#L90-L119)
 
 A TimeValuePair with the record-like range (minimum-maximum) for each time step. Items in the ```minimum``` and ```maximum``` record value are separated by a whitespace and each are of type ```sx:anySimpleType```.
 
@@ -102,7 +102,7 @@ A TimeValuePair with the record-like range (minimum-maximum) for each time step.
 ```
 
 ### DistributionRecordTVP extends tsml:TimeValuePair
-See [tsml-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/IWXXM/tsml-ext.xsd#L121-L183)
+See [tsml-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/44594207d8127e802deddc87eddd9c469c77d7a4/IWXXM/tsml-ext.xsd#L121-L183)
 
 A TimeValuePair with the statistical distributions of values for record item and each time step. The distribution of values for a described quantity is defined using a set of descriptive statistics (each one is optional):
 * mean (list of double)
@@ -134,7 +134,7 @@ Example:
 These are currently in the ```iwxxm``` namespace, but some of them could potentially be candidates for inclusion into the SWE Common XML Schemas, if a new version is released at some point.
 
 ### QuantityProbabilityDistribution extends swe:AbstractSimpleComponent
-See [swe-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/IWXXM/swe-ext.xsd#L15-L50)
+See [swe-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/44594207d8127e802deddc87eddd9c469c77d7a4/IWXXM/swe-ext.xsd#L15-L50)
 
 Defines an observable property (with an optional value) for the statistical distribution of the value of  another observable property. This is a sibling level component with SWE Common elements Count, CountRange, Category, CategoryRange, Quantity, QuantityRange, Time, TimeRange, Boolean and Text.
 
@@ -186,7 +186,7 @@ Example 2 (stand-alone data entry):
 ```
 
 ### QuantityValueInRangeProbability extends swe:Quantity
-See [swe-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/IWXXM/swe-ext.xsd#L54-L78)
+See [swe-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/44594207d8127e802deddc87eddd9c469c77d7a4/IWXXM/swe-ext.xsd#L54-L78)
 
 An observable property (with an optional value) for a probability of the value of the given other observable property being falling in a given range. The range may also be given only with the lower or the upper limit, thus ranging to infinity (or to some context-dependent implicit limit, such as the absolute zero temperature -273,15 degC) on that side.
 
@@ -240,7 +240,7 @@ Example 2 (stand-alone data entry):
 ```
 
 ### AggregatedQuantity extends DerivedQuantity
-See [swe-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/IWXXM/swe-ext.xsd#L80-L103)
+See [swe-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/44594207d8127e802deddc87eddd9c469c77d7a4/IWXXM/swe-ext.xsd#L80-L103)
 
 A quantity (observable property with an optional measure value) which has been derived from another observable property by temporal aggregation.
 
@@ -261,12 +261,12 @@ Example:
 ```
 
 ### DerivedQuantity extends swe:Quantity (abstract)
-See [swe-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/IWXXM/swe-ext.xsd#L105-L127)
+See [swe-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/44594207d8127e802deddc87eddd9c469c77d7a4/IWXXM/swe-ext.xsd#L105-L127)
 
 A quantity (observable property with an optional measure value) which has been derived from one ore more other observable properties. This element is an abstract extension point for concrete derived quantities.
 
 ### QualifiedQuantity extends DerivedQuantity
-See [swe-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/9fea4fe8294b96f91cc8e7deef58b1d9b50c9518/IWXXM/swe-ext.xsd#L129-L151)
+See [swe-ext.xsd](https://github.com/team-sx/iwxxm-sx/blob/44594207d8127e802deddc87eddd9c469c77d7a4/IWXXM/swe-ext.xsd#L129-L151)
 
 A quantity (observable property with an optional measure value) which is based on a more generic quantity, but a result of particular qualification of it, such as sub-setting or spatial offsetting.
 
