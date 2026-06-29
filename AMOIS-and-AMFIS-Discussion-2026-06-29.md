@@ -23,7 +23,7 @@
             * the kind of specifications the information is conforming to (e.g. averaging period of wind)
             * the conditional parameters that should come together under certain conditions (e.g. surface cross-/head-wind)
             * whether predefined in PANS-MET or locally agreed arrangements are being applied and what they are (e.g. a higher frequency time step, surface wind gust exceeding locally agreed thresholds)
-2. A need to review iwxxm:MeteorologicalFeature taking into account of the above needs and the latest O, M and S, including how external schemas are being incorporated into IWXXM
+2. A need to review iwxxm:MeteorologicalFeature taking into account of the above needs and the latest O, M and S, including how external schemas are being incorporated into IWXXM (import or no import)
 
 ## Notes
 
