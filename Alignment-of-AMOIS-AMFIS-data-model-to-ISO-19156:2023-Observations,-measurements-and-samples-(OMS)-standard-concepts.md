@@ -76,7 +76,7 @@ The following class and attribute descriptions (notes, in *cursive*) have been c
 For the OMS AMFIS/AMOIS concept mapping the the following questions should be answered: Which IWXXM concept represents the following:
 * The aerodrome weather observation or forecast product or "report": a distict, identifiable information package containing a single aerodrome weather conditions observation or forecast for aviation? Is this the *MeteorologicalFeature* of the *MeteorologicalFeatureCollection*?
 * Description of the observable property (wind, temperature, runway state etc.)? Is this the "phenomenon" or described within the "phenomenon property"?
-* The feature-of-interest the property values of which are being observed or predicted (the vicinity of the aerodrome or the runway (or the runway surface) in the AMFIS/AMOIS case)? The `phenomenonGeometry` describes the location, but the identity information (aerodrome or runway name/identifier) is not clearly defined. 
+* The feature-of-interest property values of which are being observed or predicted (the vicinity of the aerodrome or the runway (or the runway surface) in the AMFIS/AMOIS case)? The `phenomenonGeometry` describes the location, but the identity information (aerodrome or runway name/identifier) is not clearly defined. 
 * The result(s) of the observation(s) (observed values for the observable properties of the feature-of-interest)?
 
 (To be continued)
