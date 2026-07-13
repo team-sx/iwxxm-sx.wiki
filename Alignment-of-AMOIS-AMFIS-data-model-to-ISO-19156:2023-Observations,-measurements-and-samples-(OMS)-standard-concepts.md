@@ -59,4 +59,24 @@ The intention in the example case is to describe which well was used for approxi
 
 In the aerodrome weather observation context one could use the OMS Sample schema concepts to model how the weather condictions of small surroundings of individual sensors (Samples) at various locations within or in proximity of the aerodrome are being used to sample the aerodrome-specific, collective weather conditions (Observation), and how these samples were taken (SamplingProcedure). However, the viewpoint would in this case be the act of sampling, for example to determine the suitablility of the Observations based on the properties of the Samples used, rather than exposing the observed properties and created observation results. The linking *Observation* instances using the `relatedObservation` association as descrive above is likely to be more useful for IWXXM than the OMS *Sample* concepts.
 
+## IWXXM Meteorological Feature
+
+To map the IWXXM Meteorological Feature concept with OMS some of the terms used in the Meteorological Feature UML model need to be clarified. 
+
+![Meteorological Feature and Collection (IWXXM v2025-2 release)](./images/IWXXM-Meteorological-Feature-and-Collection.png "Meteorological Feature and Collection (IWXXM v2025-2 release)")
+
+The following class and attribute descriptions (notes, in *cursive*) have been copied from the IWXXM UML model:
+ 
+* **MeteorologicalFeatureCollection**: *A collective for meteorological features*
+* **MeteorologicalFeature**: *Basic feature for describing a meteorological and related phenomenon*
+* **MeteorologicalFeature/phenomenon:MeteorologicalPhenomenon (codelist [MeteorologicalFeature](https://codes.wmo.int/iwxxm/MeteorologicalFeature))**: *The meteorological phenomenon mentioned in the report*. Based on the codelist values (jetstream, cloud, duststorm, cold front, atmospherics, airframe icing, radiation etc.) this seems more like the feature type classification than the description of the observable phenomenon.
+* **MeteorologicalFeature/phenomenonCategory:WMOCategoryCode (codelist)**: *The category of the meteorological phenomenon which is either weatherObservations or weatherForecasts*
+* **MeteorologicalFeature/phenomenonProperty:Any**: *Properties of the meteorological phenomenon. The actual featureType to be used in describing the properties shall be constraint by iwxxm:phenomenonCategory and iwxxm:phenomenon*.  
+
+For the OMS AMFIS/AMOIS concept mapping the the following questions should be answered: Which IWXXM concept represents the following:
+* The aerodrome weather observation or forecast product or "report": a distict, identifiable information package containing a single aerodrome weather conditions observation or forecast for aviation? Is this the *MeteorologicalFeature* of the *MeteorologicalFeatureCollection*?
+* Description of the observable property (wind, temperature, runway state etc.)? Is this the "phenomenon" or described within the "phenomenon property"?
+* The feature-of-interest the property values of which are being observed or predicted (the vicinity of the aerodrome or the runway (or the runway surface) in the AMFIS/AMOIS case)? The `phenomenonGeometry` describes the location, but the identity information (aerodrome or runway name/identifier) is not clearly defined. 
+* The result(s) of the observation(s) (observed values for the observable properties of the feature-of-interest)?
+
 (To be continued)
