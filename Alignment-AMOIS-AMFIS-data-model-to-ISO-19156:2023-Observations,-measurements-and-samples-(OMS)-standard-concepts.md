@@ -1,0 +1,3 @@
+The `MeteorologicalFeature` class of IWXXM was originated as a simplified version the Observation concept of the Observations and measurements (O&M, ISO 19156:2011) standard. The ISO 19165 Observation and Sample data models have been considerably revised in 19156:2023 version. This page discusses if and how to apply the OMS standard concepts into the future version of IWXXM MeteorologicalFeature class and XML Schemas to best support the aerodrome meteorological observations and forecasts (AMOIS/AMFIS) data models.
+
+(More details to be added) 
