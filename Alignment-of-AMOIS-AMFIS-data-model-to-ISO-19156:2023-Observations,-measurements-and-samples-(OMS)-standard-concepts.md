@@ -69,7 +69,7 @@ The following class and attribute descriptions (notes, in *cursive*) have been c
  
 * **MeteorologicalFeatureCollection**: *A collective for meteorological features*
 * **MeteorologicalFeature**: *Basic feature for describing a meteorological and related phenomenon*
-* **MeteorologicalFeature/phenomenon:MeteorologicalPhenomenon (codelist [MeteorologicalFeature](https://codes.wmo.int/iwxxm/MeteorologicalFeature))**: *The meteorological phenomenon mentioned in the report*. Based on the codelist values (jetstream, cloud, duststorm, cold front, atmospherics, airframe icing, radiation etc.) This seems more like the feature type classification than the description of the observable phenomenon. Or perhaps we should have additional codelist values in here like `AERODROME_RUNWAY_CONDITION`, `WIND_CONDITION`, `VISIBILITY`, `WEATHER_CONDITIONS` or just a single `AERODROME_AVIATION_WEATHER_CONDITIONS` etc.?
+* **MeteorologicalFeature/phenomenon:MeteorologicalPhenomenon (codelist [MeteorologicalFeature](https://codes.wmo.int/iwxxm/MeteorologicalFeature))**: *The meteorological phenomenon mentioned in the report*. Based on the codelist values (jetstream, cloud, duststorm, cold front, atmospherics, airframe icing, radiation etc.) This seems more like the feature type classification than the description of the observable phenomenon. Or perhaps we should have additional codelist values in here like `AERODROME_RUNWAY_CONDITION`, `WIND_CONDITION`, `VISIBILITY`, `WEATHER_CONDITIONS` etc. or just a single `AERODROME_AVIATION_WEATHER_CONDITIONS`?
 * **MeteorologicalFeature/phenomenonCategory:WMOCategoryCode (codelist)**: *The category of the meteorological phenomenon which is either weatherObservations or weatherForecasts*
 * **MeteorologicalFeature/phenomenonProperty:Any**: *Properties of the meteorological phenomenon. The actual featureType to be used in describing the properties shall be constraint by iwxxm:phenomenonCategory and iwxxm:phenomenon*.  
 
@@ -79,4 +79,41 @@ For the OMS AMFIS/AMOIS concept mapping the the following questions should be an
 * The feature-of-interest being observed or predicted (the vicinity of the aerodrome or the runway (or the runway surface) in the AMFIS/AMOIS case)? The `phenomenonGeometry` describes the location, but the identity information (aerodrome or runway name/identifier) is not clearly defined. 
 * The result(s) of the observation(s) (observed values for the observable properties of the feature-of-interest)?
 
-(To be continued)
+
+## Suggestions for selecting OMS concepts to include
+
+Introducing a selected set of OMS properties and terminology into IWXXM would have clear benefits in describing aerodrome weather information:
+
+* The **Observed property** is the particular aspect of the object (the **Feature-of-interest**) that is being captured or estimated by the **Observation** event. In the case of AMFIS/AMOIS these as aviation meteorological parameters such as wind speed and direction, temperature, visibility, the type of cloud cover etc. 
+
+* The airport vicinity, runway approach air volume or touch-down zone can be modelled as **Feature-of-interest**: the spatial object that has one or more of the **Observed properties**
+* The actual numeric or category values of the observation or forecast are modelled as the **Result** of the **Observation**
+
+The following OMS concepts already exist in IWXXM MeteorologicalFeatureCollection and MeteorologicalFeature:
+
+* The **Phenomenon time**. (OMS definition: *The time for which the result applies to the characteristic of the FeatureOfInterest being observed.*) In the AMFIS/AMOIS context this is the validity time of the forecast or the observation time of the observation.
+* The **Result time** (the *issueTime* in MeteorologicalFeatureCollection and MeteorologicalFeature). OMS definition: *The instant of time when the result of the Observation became available.* 
+
+The following OMS concepts may not be very important for the IWXXM aerodrome weather information users, as the trust in the authoritative data is implicit. The users do not need to make choices in selecting appropriate forecast or observation data based on *how* they were measured or predicted: they rely in the information systems used to convey the information as the authoritative, professional forecasters or realiable sensor systems have created it.
+
+* **Observing producedure**. OMS definition: *The ObservingProcedure is used by the Observation to determine the value of the ObservableProperty provided by the result*.
+* **Observer**. OMS definition: *Identifiable entity that can generate observations pertaining to an observable property by implementing a procedure. Note 1 to entry: An observer is an instance of a sensor, instrument, implementation of an algorithm or a being such as a person.*
+* **Host**. In OMS, a **Host** is temporal a grouping of related **Observers**. Examples include multi-sensor platform/system, or a survey campaign.
+
+## Introducing OMS concepts in the MeteorologicalFeature structure
+
+There are two basic options where in the stucture of the MeteorologicalFeature the new OMS concepts can be introduced:
+
+1. As attributes or associations of the MeteorologicalFeature class itself, or
+2. within the object provided as the value of the **phenomenonProperty** attribute of the MeteorologicalFeature.
+
+As the MeteorologicalFeature is intended to be very generic class in IWXXM, applicable to many kinds of meteorological or related phenomena, it may be risky to add new members there, if it's not clear that they would be widely useful outside AMFIS/AMOIS use cases. On the other hand having some of the OMS concepts described by the MeteorologicalFeature and others by the  AMFIS/AMOIS specific **phenomenonProperty** objects adds to the semantic complexity of the model from the OMS perspective. The initial idea to balance between these two leans on the former point, and keeps the structure of the MeteorologicalFeature as-is, adding the **featureOfInterest**, **observedProperty** and **result** attributes to the AMFIS & AMOIS specific objects. To keep the verbosity the XML messsages in control, the OMS cardinalities have been relaxed so that there can be more than one featureOfInterest, observedProperty and result in a single IWXXM aerodrome forecast or observation object. Additionally, the definitions of the WMO/ICAO harmonized aviation weather observed properties have been collected into a separate (out-of-band) catalog file which of only referenced from most of the AMFIS/AMOIS report files.
+
+Realistic examples of forecasts including the suggested OMS concepts have been prepared to illustrate the draft XML schemas:
+
+* A simple AMFIS forecast containing only surface wind information for brevity:[AerodromeWeatherForecast-record-Example.xml](https://github.com/spatineo/iwxxm-sx/blob/amf/IWXXM/examples/AerodromeWeatherForecast-record-Example.xml)
+* A comprehensive AMFIS forecast with most aerodrome-specific weather information as well as a few runway specific properties (crosswind and tailwinds at different heights): [iwxxm-tsml-example_efhk_forecast.xml](https://github.com/spatineo/iwxxm-sx/blob/amf/IWXXM/examples/iwxxm-tsml-example_efhk_forecast.xml)
+* A probability wind forecast with probability of exceedance of given threshold values: [AerodromeWeatherForecast-probability-thresholds-Example.xml](https://github.com/spatineo/iwxxm-sx/blob/amf/IWXXM/examples/AerodromeWeatherForecast-probability-thresholds-Example.xml)
+* A probability wind forecast with probability distributions (mean, and the 90% and 95% confidence interval boundaries) of the value of each observed property for each point in time: [AerodromeWeatherForecast-probability-distribution-p90-95-mean-Example.xml](https://github.com/spatineo/iwxxm-sx/blob/amf/IWXXM/examples/AerodromeWeatherForecast-probability-distribution-p90-95-mean-Example.xml).
+* The observable properties catalog file containg most of the properties used in the examples: [aerodrome-meteorological-observable-properties.xml](https://github.com/spatineo/iwxxm-sx/blob/amf/IWXXM/examples/aerodrome-meteorological-observable-properties.xml)
+
