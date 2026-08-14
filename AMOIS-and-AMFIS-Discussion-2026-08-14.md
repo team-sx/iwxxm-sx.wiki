@@ -2,7 +2,7 @@
 2026-Aug-14, 06:00-07:00 UTC, Webex
 
 ## Agenda (Draft)
-1. Ilkka has kindly provided XML schema drafts and examples for AMOIS/AMFIS at https://github.com/spatineo/iwxxm-sx/tree/amf.
+1. Ilkka has kindly provided updated XML schema drafts and examples for AMOIS/AMFIS at https://github.com/spatineo/iwxxm-sx/tree/amf.
 2. Choy has (lately) pushed the a cleaned up version of IWXXM 2025-2 to GitHub to serve as the new baseline of IWXXM-SX.
    * More work has to be done:
       * The Common package has types not relevant to IWXXM-SX and will be removed in due course.  Shall we move those SX only types to a new package to have a cleaner separation with legacy stuff?
