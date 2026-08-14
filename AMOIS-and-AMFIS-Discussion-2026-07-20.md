@@ -10,12 +10,15 @@
       1. _"Modelling observations with more that one observed property"_  I think this is interesting, but regarding the complexity...
 
 ## Notes
-
-## Actions
+1. [Ilkka's wiki page on OM&S](https://github.com/team-sx/iwxxm-sx/wiki/Alignment-of-AMOIS-AMFIS-data-model-to-ISO-19156:2023-Observations,-measurements-and-samples-(OMS)-standard-concepts) has provide valuable insight into aligning IWXXM with concepts of this OGC standard.  There are a few observations though:
+   1. OM&S is observation first and then it can provide an application of such observation.  IWXXM is the other way round; it provides information of a weather phenomenon of a certain coverage in which direct observation may or may not be possible.  Usually this information is "inferred" from some real measurements (e.g. TDZ wind is represented by wind measurements next to the runway at about 130m from the runway centre line).  Current the latter is not explicitly indicated but in IWXXM it may be able to be included as optional item to where the "inferred" information is coming from.
+   2. Such arrangement for IWXXM as well as it TAC predecessor is based on the consumers' requirement of "products" - they care about TDZ wind instead of its proxy.  Therefore it will be inconvenient for software to search and extract TDZ wind described deep in an OM&S representation.  Choy mentioned that IWXXM 2 or before was based on O&M and this design had created nested structure which is not easy to be consumed.
+   3. Applying OM&S concept inside out for IWXXM, i.e. providing properties and optionally make reference to their real observations, is interesting; it may involve mentioning relevant data multiple times.  Having said that, some concepts like SamplingProcedure in OM&S may be worth considering as this extra metadata gives the opportunity for the producer to provide data out of the standard provision (e.g. averaging period beyond 2 and 10 minutes).
 
 ## Next Meeting
+TBC
 
 ## Attendees
-* BL Choy
-* Dirk Zinkhan
-* Ilkka Rinne
+* BL Choy (HKO)
+* Dirk Zinkhan (DWD)
+* Ilkka Rinne (FMI)
