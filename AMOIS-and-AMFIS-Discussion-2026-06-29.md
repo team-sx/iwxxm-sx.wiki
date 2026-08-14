@@ -34,7 +34,9 @@
 Tentatively 20 Jul 2026
 
 ## Attendees
-* BL Choy
-* Dirk Zinkhan
-* Joonas Eklund
-* Ilkka Rinne
+* BL Choy (HKO)
+* Dirk Zinkhan (DWD)
+* Joonas Eklund (FMI)
+* Anu Lang (FMI)
+* Rauhala Mikko (FMI)
+* Ilkka Rinne (FMI)
