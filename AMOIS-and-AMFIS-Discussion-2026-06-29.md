@@ -1,7 +1,7 @@
 ## Details
 2026-Jun-29, 06:30-08:30 UTC, Webex
 
-## Agenda (Draft)
+## Agenda
 1. Outcomes of ICAO METP WG-MIE/14 and WG-MRAD/6 in 2026
    1. WG-MIE/14:
       * Raised the need to create namespaces for individual IWXXM packages - Examples of initial thoughts:
@@ -26,10 +26,12 @@
 2. A need to review iwxxm:MeteorologicalFeature taking into account of the above needs and the latest O, M and S, including how external schemas are being incorporated into IWXXM (import or no import)
 
 ## Notes
-
-## Actions
+1. The idea to have separate namespaces for each IWXXM package has its pros and cons.  We will need to examine the actual implementation before we can draw conclusions.
+2. In separate discussions some WG-MRAD/WG-MIE members indicated their wish to have each WxObject carry site-wise (for example a location near a runway end) information which can be observation or sensor data at the site and let the consumer pick the one most suitable for their operation (e.g. weather conditions at TDZ for landing).  They have expressed the concept behind but this arrangement deviates from existing Annex 3 and PANS-MET descriptions in which the provided information should be representative to a specified coverage like TDZ, aerodrome, etc. with other documents describing how to make observations and/or measurements representative to the coverage through siting and other arrangements.  While OM&S is focused on representation the observation, it has options to define a "product" with reference to the observation an OM&S instance carries.  Ilkka has created a [wiki page}(https://github.com/team-sx/iwxxm-sx/wiki/Alignment-of-AMOIS-AMFIS-data-model-to-ISO-19156:2023-Observations,-measurements-and-samples-(OMS)-standard-concepts) to give context to further discussion on which OM&S concepts could be useful to IWXXM
+3. Regarding WG-MRAD's intention not to provide METAR and TAF-like collection by extending iwxxm:MeteorologicalFeatureCollection, Joonas and Dirk pointed out this is coming from a pragmatic perspective.  While TAC METAR and TAF is expected to be taken out from SARPs, IWXXM METAR and TAF will persist for some time and it could be a waste of effort to migrate from IWXXM METAR and TAF to their equivalents in AMOIS and AMFIS.  They prefer to spend more time to explore the possibilities of AMOIS and AMFIS in which other forms of collection could be more useful.
 
 ## Next Meeting
+Tentatively 20 Jul 2026
 
 ## Attendees
 * BL Choy
