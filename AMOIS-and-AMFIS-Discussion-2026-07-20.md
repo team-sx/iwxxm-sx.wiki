@@ -1,7 +1,7 @@
 ## Details
 2026-Jul-20, 06:00-07:00 UTC, Webex
 
-## Agenda (Draft)
+## Agenda
 1. Alignment of IWXXM WxObject model with ISO 19156:2023 OMS standard concepts (see the [Wiki page prepared by Ilkka Rinne](https://github.com/team-sx/iwxxm-sx/wiki/Alignment-of-AMOIS-AMFIS-data-model-to-ISO-19156:2023-Observations,-measurements-and-samples-(OMS)-standard-concepts))
    * Questions by Choy:
       1. The intention of having the WxObject model is to have a generic container for meteorological (as well as some related but non-meteorological) information.  We may need to determine whether the concept of OMS is going to become the dominating concept of the model (like GML the vocabulary is centered on geospatial aspect of the subject to be described), which means all things being described or their observable outcomes can be measured directly.  
