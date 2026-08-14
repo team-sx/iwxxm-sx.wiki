@@ -37,9 +37,10 @@ Currently we have defined:
 
 3. We may probably need a new element at the same level as iwxxm:phenomenonProperty, etc. to described the observation(s) inferring the result described in iwxxm:phenomenonGeometry and iwxxm:phenomenonProperty.  The feature type can be another iwxxm:MeteorologicalFeature or based on (simplified) concepts from OS&M
 
-## Actions
+4. Ilkka brought up a point that the name of element iwxxm:phenomenonGeometry refers essentially to a spatial bounding box and is not suitable to be used with other spatial identifiers like aerodrome, runway zones, etc.  He mentioned the term Feature Of Interest (FOI) which has a broader scope could be considered.
 
 ## Next Meeting
+Not scheduled
 
 ## Attendees
 * BL Choy
