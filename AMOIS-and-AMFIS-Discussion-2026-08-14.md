@@ -35,7 +35,7 @@ Currently we have defined:
 
    Note: During early development of IWXXM when we were directly applying O&M, we have created an external package METCE which is suppose to be the tool box to be used in om:Procedure.  In "Property type" I incline to create an all-in-one measure specific feature type covering concepts on om:result, om:Procedure and so forth
 
-3. We may probably need a new element at the same level as iwxxm:phenomenonProperty, etc. to described inferred observations.  The feature type can be another iwxxm:MeteorologicalFeature or based on (simplified) concepts from OS&M
+3. We may probably need a new element at the same level as iwxxm:phenomenonProperty, etc. to described the observation(s) inferring the result described in iwxxm:phenomenonGeometry and iwxxm:phenomenonProperty.  The feature type can be another iwxxm:MeteorologicalFeature or based on (simplified) concepts from OS&M
 
 ## Actions
 
