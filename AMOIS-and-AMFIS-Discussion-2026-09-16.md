@@ -11,4 +11,6 @@
 30 Sep 2026
 
 ## Attendees
-* BL Choy
+* TT-AvData Members
+* WG-MIE Members
+* WG-MRAD Members
