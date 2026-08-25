@@ -5,6 +5,7 @@
 1. Review of the requirements in Internal Reference Document - AMOIS and AMFIS v1.0
 1. Issues to be resolved:
    1. The meaning of `iwxxm:PhenomenonGeometry` in a WxObject
+1. How to make contributions (schemas, sample instances, etc.)
 
 ## Notes
 1. Review of the requirements:
@@ -22,6 +23,9 @@
          <iwxxm:phenomenonProperty />
       </iwxxm:MeteorologicalFeature>
       ```
+1. Contributing to this GitHub repository
+   * Participants are welcomed to contribute to this GitHub repository with their views on schemas, sample instances, etc.
+   * TT-AvData has set up rules and workflows for contribution, and is summarised here.
 
 ## Next Meeting
 16 Sep 2026
