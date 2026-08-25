@@ -12,3 +12,5 @@
 
 ## Attendees
 * BL Choy
+* WG-MIE Members
+* WG-MRAD Members
