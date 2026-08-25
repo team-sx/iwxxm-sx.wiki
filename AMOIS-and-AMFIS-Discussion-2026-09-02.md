@@ -26,7 +26,16 @@
 ## Next Meeting
 16 Sep 2026
 
-## Attendees
-* TT-AvData Members
-* WG-MIE Members
-* WG-MRAD Members
+## Attendees from TT-AvData, WG-MIE and WG-MRAD
+* Dirk Zinkhan (DWD)
+* Svenja Koos (DWD)
+* Joonas Eklund (FMI)
+* Anu Lång (FMI)
+* Rauhala Mikko (FMI)
+* Ilkka Rinne (FMI)
+* Terhi Nikkanen (FMI)
+* Ashwin Naidu (BoM)
+* Patric Desgagnes (NavCan)
+* Tom Helms (FAA)
+* Michiko Ikeda (JMA)
+* BL Choy (HKO)
