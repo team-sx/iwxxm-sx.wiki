@@ -11,6 +11,17 @@
 1. The element `iwxxm:PhenomenonGeometry` in a WxObject
    * The original intention of iwxxm:PhenomenonGeometry is to describe the spatial coverage occupied by the phenomenon being mentioned in a WxObject.  This works well in SIGWX and VA.
    * But when we are talking about an observation or measurement we are usually referring to the sampling space instead of the spatial bound of the phenomenon.  This is further complicated when the observation or measurement within the sampling space is being used to infer the conditions in a larger space (e.g. an aerodrome represented by a coverage within 8km from the ARP).
+   * The following is once again the humble WxObject:
+      ```
+      <iwxxm:MeteorologicalFeature>
+         <gml:identifier ... />
+         <iwxxm:phenomenonCategory />
+         <iwxxm:phenomenonTime />
+         <iwxxm:phenomenon />
+         <iwxxm:phenomenonGeometry />
+         <iwxxm:phenomenonProperty />
+      </iwxxm:MeteorologicalFeature>
+      ```
 
 ## Next Meeting
 16 Sep 2026
