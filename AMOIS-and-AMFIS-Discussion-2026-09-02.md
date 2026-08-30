@@ -97,7 +97,7 @@
       </iwxxm:MeteorologicalFeature>
       ```
 1. Contributing to this GitHub repository
-   * Participants are welcomed to contribute to this GitHub repository with their views in particular on [sample instances](https://github.com/team-sx/iwxxm-sx/tree/main/IWXXM/examples) so that they can be used to confirm correctness of the generated schemas and schematron rules.
+   * Participants are welcomed to contribute to this GitHub repository with their views in particular on [sample instances](https://github.com/team-sx/iwxxm-sx/tree/main/IWXXM/examples) so that they can be used to confirm correctness of generated schemas and schematron rules.
    * TT-AvData has set up rules and workflows for contribution on its GitHub repositories.  They are borrowed for use on this GitHub repository and are summarised [here](https://github.com/team-sx/iwxxm-sx/wiki/Notes-to-Contributors).
 
 ## Next Meeting
