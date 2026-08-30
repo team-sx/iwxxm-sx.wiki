@@ -38,7 +38,7 @@
       </iwxxm:MeteorologicalFeature>
       ```
 1. Examples taking the above into account (conceptual, not actual representation):
-   * Wind at an aerodrome
+   * Wind at aerodrome VHHH
       ```
       <iwxxm:MeteorologicalFeature>
          <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
@@ -46,7 +46,7 @@
          <iwxxm:phenomenonProperty />
       </iwxxm:MeteorologicalFeature>
       ```
-   * Wind at TDZ of RWY25RA
+   * Wind at TDZ of RWY25RA of aerodrome VHHH
       ```
       <iwxxm:MeteorologicalFeature>
          <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
@@ -60,6 +60,29 @@
          <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
          <iwxxm:phenomenonRegionOfInterest>FIR-VHHK/SIERA</iwxxm:phenomenonRegionOfInterest>
          <iwxxm:phenomenonProperty />
+      </iwxxm:MeteorologicalFeature>
+      ```
+   * Wind at aerodrome VHHH inferred by sensor data
+      ```
+      <iwxxm:MeteorologicalFeature>
+         <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
+         <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH</iwxxm:phenomenonRegionOfInterest>
+         <iwxxm:phenomenonProperty>
+            <iwxxm:MeteorologicalFeature>
+               <gml:identifier ...>8a8deb37-2244-45fd-a6f9-8f79333de620</gml:identifier>
+               <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
+               <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH/Sensor1234</iwxxm:phenomenonRegionOfInterest>
+               <iwxxm:phenomenonProperty />
+            </iwxxm:MeteorologicalFeature>
+         <iwxxm:phenomenonProperty>
+      </iwxxm:MeteorologicalFeature>
+
+      - or if the sensor WxObject is an online resource identified by UUID 8a8deb37-2244-45fd-a6f9-8f79333de620 -
+
+      <iwxxm:MeteorologicalFeature>
+         <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
+         <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH</iwxxm:phenomenonRegionOfInterest>
+         <iwxxm:phenomenonProperty xlink:href="http://online-resource-of-features?object-reference=8a8deb37-2244-45fd-a6f9-8f79333de620" />
       </iwxxm:MeteorologicalFeature>
       ```
 1. Contributing to this GitHub repository
