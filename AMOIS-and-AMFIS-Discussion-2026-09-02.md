@@ -98,7 +98,7 @@
       ```
 1. Contributing to this GitHub repository
    * Participants are welcomed to contribute to this GitHub repository with their views on schemas, sample instances, etc.
-   * TT-AvData has set up rules and workflows for contribution, and are summarised [here](https://github.com/team-sx/iwxxm-sx/wiki/Workflows).
+   * TT-AvData has set up rules and workflows for contribution on its GitHub repositories.  They are borrowed for use on this GitHub repository and are summarised [here](https://github.com/team-sx/iwxxm-sx/wiki/Notes-to-Contributors).
 
 ## Next Meeting
 16 Sep 2026
