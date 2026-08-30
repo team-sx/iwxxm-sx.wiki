@@ -54,7 +54,7 @@
          <iwxxm:phenomenonProperty />
       </iwxxm:MeteorologicalFeature>
       ```
-   * Wind at waypoint SIERA of HKFIR (Note that this is different from what is mentioned in IRD in which waypoints are related to an aerodrome)
+   * Wind at waypoint SIERA of HKFIR (Note that this is different from what is mentioned in IRD in which waypoints are in association with an aerodrome)
       ```
       <iwxxm:MeteorologicalFeature>
          <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
