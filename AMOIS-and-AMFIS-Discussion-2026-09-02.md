@@ -4,7 +4,8 @@
 ## Agenda
 1. Review of the requirements in Internal Reference Document - AMOIS and AMFIS v1.0
 1. Issues to be resolved:
-   1. The meaning of `iwxxm:PhenomenonGeometry` in a WxObject
+   1. `iwxxm:PhenomenonGeometry` in WxObject adequately describes the boundary of a phenomenon, but it is not supposed to be used to describe a region of interest
+   1. In OM&S an observation can be attributed to a "product" (e.g. an anemometer next to the runway infers wind condition at TDZ over the runway).  In real life use only the wind condition at TDZ is important to the end users; it is the producer's responsibility to choose the best data source. 
 1. How to make contributions (schemas, sample instances, etc.)
 
 ## Notes
@@ -12,7 +13,7 @@
    * Need ordered descriptions of reference locations/coverages (e.g. Aerodrome -> RWY -> TDZ, Aerodrome -> significant point, etc.)
    * Need to resolve overlapping reference locations/coverages for wind at an aerodrome (coming from METAR) and wind at TDZ of a RWY at an aerodrome (coming from LRR).  Are the descriptions of reference locations/coverages good enough for filtering (need API examples for confirmation).
    * Need to confirm if descriptions of reference locations/coverages are generic proxies to sensor location and measuring volume, the former are expected to be used by default while the latter by advanced users.
-1. The element `iwxxm:PhenomenonGeometry` in a WxObject
+1. The need of a new element in place of `iwxxm:PhenomenonGeometry` to describe a region of interest:
    * The original intention of iwxxm:PhenomenonGeometry is to describe the spatial coverage occupied by the phenomenon being mentioned in a WxObject.  This works well in SIGWX and VA.
    * But when we are talking about an observation or measurement we are usually referring to the sampling space instead of the spatial bound of the phenomenon.  This is further complicated when the observation or measurement within the sampling space is being used to infer the conditions in a larger space (e.g. an aerodrome represented by a coverage within 8km from the ARP).
    * The following is once again the humble WxObject:
