@@ -68,6 +68,16 @@
          <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
          <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH</iwxxm:phenomenonRegionOfInterest>
          <iwxxm:phenomenonProperty>
+            ...
+            <iwxxm:dataSource>Sensor1234</iwxxm:dataSource>
+      </iwxxm:MeteorologicalFeature>
+
+      - or -
+
+      <iwxxm:MeteorologicalFeature>
+         <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
+         <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH</iwxxm:phenomenonRegionOfInterest>
+         <iwxxm:phenomenonProperty>
             <iwxxm:MeteorologicalFeature>
                <gml:identifier ...>8a8deb37-2244-45fd-a6f9-8f79333de620</gml:identifier>
                <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
