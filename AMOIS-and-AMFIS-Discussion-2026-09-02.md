@@ -5,7 +5,7 @@
 1. Review of the requirements in Internal Reference Document - AMOIS and AMFIS v1.0
 1. Issues to be resolved:
    1. `iwxxm:PhenomenonGeometry` in WxObject adequately describes the boundary of a phenomenon, but it is not supposed to be used to describe a region of interest
-   1. In OM&S an observation can be attributed to a "product" (e.g. an anemometer next to the runway infers wind condition at TDZ over the runway).  In real life use only the wind condition at TDZ is important to the end users; it is the producer's responsibility to choose the best data source. 
+   1. In OM&S an observation can be attributed to a "product" (e.g. an anemometer next to the runway infers wind condition at TDZ over the runway).  In real life use only the wind condition at TDZ is important to end users; it is the producer's responsibility to choose the best data source. 
 1. How to make contributions (schemas, sample instances, etc.)
 
 ## Notes
