@@ -9,6 +9,9 @@
 
 ## Notes
 1. Review of the requirements:
+   * Need ordered descriptions of reference locations/coverages (e.g. Aerodrome -> RWY -> TDZ, Aerodrome -> significant point, etc.)
+   * Need to resolve overlapping reference locations/coverages for wind at an aerodrome (coming from METAR) and wind at TDZ of a RWY at an aerodrome (coming from LRR).  Are the descriptions of reference locations/coverages good enough for filtering (need API examples for confirmation).
+   * Need to confirm if descriptions of reference locations/coverages are generic proxies to sensor location and measuring volume, the former are expected to be used by default while the latter by advanced users.
 1. The element `iwxxm:PhenomenonGeometry` in a WxObject
    * The original intention of iwxxm:PhenomenonGeometry is to describe the spatial coverage occupied by the phenomenon being mentioned in a WxObject.  This works well in SIGWX and VA.
    * But when we are talking about an observation or measurement we are usually referring to the sampling space instead of the spatial bound of the phenomenon.  This is further complicated when the observation or measurement within the sampling space is being used to infer the conditions in a larger space (e.g. an aerodrome represented by a coverage within 8km from the ARP).
@@ -20,6 +23,42 @@
          <iwxxm:phenomenonTime />
          <iwxxm:phenomenon />
          <iwxxm:phenomenonGeometry />
+         <iwxxm:phenomenonProperty />
+      </iwxxm:MeteorologicalFeature>
+      ```
+   * As suggested by Ilkka, a new "Region of Interest" element could be used to describe the sensor sampling space or the representative space it inferred:
+      ```
+      <iwxxm:MeteorologicalFeature>
+         <gml:identifier ... />
+         <iwxxm:phenomenonCategory />
+         <iwxxm:phenomenonTime />
+         <iwxxm:phenomenon />
+         <iwxxm:phenomenonRegionOfInterest />
+         <iwxxm:phenomenonProperty />
+      </iwxxm:MeteorologicalFeature>
+      ```
+1. Examples taking the above into account (conceptual, not actual representation):
+   * Wind at an aerodrome
+      ```
+      <iwxxm:MeteorologicalFeature>
+         <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
+         <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH</iwxxm:phenomenonRegionOfInterest>
+         <iwxxm:phenomenonProperty />
+      </iwxxm:MeteorologicalFeature>
+      ```
+   * Wind at TDZ of RWY25RA
+      ```
+      <iwxxm:MeteorologicalFeature>
+         <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
+         <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH/RWY25RA/TDZ</iwxxm:phenomenonRegionOfInterest>
+         <iwxxm:phenomenonProperty />
+      </iwxxm:MeteorologicalFeature>
+      ```
+   * Wind at waypoint SIERA of HKFIR (Note that this is different from what is mentioned in IRD in which waypoints are related to an aerodrome)
+      ```
+      <iwxxm:MeteorologicalFeature>
+         <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
+         <iwxxm:phenomenonRegionOfInterest>FIR-VHHK/SIERA</iwxxm:phenomenonRegionOfInterest>
          <iwxxm:phenomenonProperty />
       </iwxxm:MeteorologicalFeature>
       ```
