@@ -11,7 +11,7 @@ This page lists out thoughts regarding the design of IWXXM-SX.  There is no guar
       <iwxxm:phenomenonProperty />
    </iwxxm:MeteorologicalFeature>
    ```
-   With the introduction of a new "Region of Interest" element to describe (sensor) sampling or the representative space:
+   With the introduction of a new "Region of Interest" element to describe (sensor) sampling or representative space:
    ```
    <iwxxm:MeteorologicalFeature>
       <gml:identifier ... />
