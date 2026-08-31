@@ -16,7 +16,7 @@ This page lists out thoughts regarding the design of IWXXM-SX.  There is no guar
 
 ### Items under consideration
 
-* Keys to AIXM aeronautical objects to be used in `iwxxm:phenomenonRegionOfInterest`
+* Keys to AIXM aeronautical objects and WMO sensor objects to be used in `iwxxm:phenomenonRegionOfInterest`
    * Reference UML classes:
       * aixm:AirportHeliport (see [UML diagram](https://aixm.aero/sites/default/files/imce/AIXM511HTML/AIXM/Diagram_AirportHeliport.html))
       * aixm:Airspace (see [UML diagram](https://aixm.aero/sites/default/files/imce/AIXM511HTML/AIXM/Diagram_AirspaceFeature.html))
