@@ -21,7 +21,8 @@ This page lists out thoughts regarding the design of IWXXM-SX.  There is no guar
       * aixm:AirportHeliport (see [UML diagram](https://aixm.aero/sites/default/files/imce/AIXM511HTML/AIXM/Diagram_AirportHeliport.html))
       * aixm:Airspace (see [UML diagram](https://aixm.aero/sites/default/files/imce/AIXM511HTML/AIXM/Diagram_AirspaceFeature.html))
       * aixm:Runway (see [UML diagram](https://aixm.aero/sites/default/files/imce/AIXM511HTML/AIXM/Diagram_Runway.html))
-      * WMO WIGOS?
+      * WMO WIGOS Metadata Standard (see [document](https://library.wmo.int/records/item/55626-wigos-metadata-standard))
+      * WMO First Mile Data Guide (see [repository](https://github.com/wmo-im/first-mile-guide/tree/main))
 
 -----
 
