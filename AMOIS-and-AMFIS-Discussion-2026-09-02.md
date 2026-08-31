@@ -45,7 +45,7 @@
          <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
          <iwxxm:phenomenonRegionOfInterest>
             <iwxxm:phenomenonROICommonName>Aerodrome-VHHH</iwxxm:phenomenonROICommonName>
-            <iwxxm:phenomenonROIGeometry>8km</iwxxm:phenomenonROIGeometry>   <-- Geometry of ROI (Conditional)
+            <iwxxm:phenomenonROIGeometry>8km from ARP</iwxxm:phenomenonROIGeometry>   <-- Geometry of ROI (Conditional)
          </iwxxm:phenomenonRegionOfInterest>
          <iwxxm:phenomenonProperty />   <-- Actual observation data goes in here
       </iwxxm:MeteorologicalFeature>
