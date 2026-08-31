@@ -5,6 +5,7 @@
 1. Review of contributions (schemas, sample instances, etc.)
 1. Continue to review requirements in Internal Reference Document - AMOIS and AMFIS v1.1
 1. Issues to be resolved:
+1. Wrap up for WG-WHL
 
 ## Notes (for discussion at the meeting)
 
