@@ -38,7 +38,7 @@
          <iwxxm:phenomenonProperty />
       </iwxxm:MeteorologicalFeature>
       ```
-1. Examples taking the above into account (conceptual, not actual representation):
+1. Examples taking the above into account (conceptual, not actual representation).  The regions of interest are shown referenced by common/well-known names but optional geographical reference could (or 'should' in the case of winds aloft a waypoint?) be included:
    * Wind at aerodrome VHHH
       ```
       <iwxxm:MeteorologicalFeature>
