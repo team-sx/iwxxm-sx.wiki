@@ -2,9 +2,14 @@
 2026-Sep-30, 11:00-12:00 UTC, Webex
 
 ## Agenda
+1. Review of contributions (schemas, sample instances, etc.)
+1. Continue to review requirements in Internal Reference Document - AMOIS and AMFIS v1.1
+1. Issues to be resolved:
+
+## Notes (for discussion at the meeting)
 
 
-## Notes
+## Decision and Action
 
 
 ## Next Meeting
