@@ -14,6 +14,12 @@ This page lists out thoughts regarding the design of IWXXM-SX.  There is no guar
 
 -----
 
+### Items under consideration
+
+* Keys to AIXM aeronautical objects to be used in `iwxxm:phenomenonRegionOfInterest`
+
+-----
+
 ### Older thoughts to be incorporated
 
 * Regarding MET parameter representation:
