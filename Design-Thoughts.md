@@ -1,5 +1,32 @@
 This page lists out thoughts regarding the design of IWXXM-SX.  There is no guarantee that these thoughts will be implemented in the information model.
 
+* Enhancements to the humble WxObject:
+   ```
+   <iwxxm:MeteorologicalFeature>
+      <gml:identifier ... />
+      <iwxxm:phenomenonCategory />
+      <iwxxm:phenomenonTime />
+      <iwxxm:phenomenon />
+      <iwxxm:phenomenonGeometry />
+      <iwxxm:phenomenonProperty />
+   </iwxxm:MeteorologicalFeature>
+   ```
+   With the introduction of a new "Region of Interest" element to describe (sensor) sampling or the representative space:
+   ```
+   <iwxxm:MeteorologicalFeature>
+      <gml:identifier ... />
+      <iwxxm:phenomenonCategory />
+      <iwxxm:phenomenonTime />
+      <iwxxm:phenomenon />
+      <iwxxm:phenomenonRegionOfInterest />
+      <iwxxm:phenomenonProperty />
+   </iwxxm:MeteorologicalFeature>
+   ```
+
+-----
+
+### Older thoughts to be incorporated
+
 * Regarding MET parameter representation:
     * [ ] There is no known use case on user consolidation of primitive data (e.g. 120 1-second data used to calculate the 2-minute mean) (See [2024 Jan 23 discussion](https://github.com/team-sx/iwxxm-sx/wiki/Aerodrome-MET-Observation-and-Forecast-Discussion-2024-Jan-23))
     * [ ] Data points on a time series may have variable time intervals (See [2024 Jan 23 discussion](https://github.com/team-sx/iwxxm-sx/wiki/Aerodrome-MET-Observation-and-Forecast-Discussion-2024-Jan-23))
