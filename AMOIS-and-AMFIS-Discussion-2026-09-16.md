@@ -8,7 +8,10 @@
    1. Adopting OMS concepts in describing an observation (refering to [Ilkka's summary](https://github.com/team-sx/iwxxm-sx/wiki/Alignment-of-AMOIS-AMFIS-data-model-to-ISO-19156:2023-Observations,-measurements-and-samples-(OMS)-standard-concepts) again) as well as their adaption for forecast.
 
 ## Notes (for discussion at the meeting)
-
+1. Review of contributions:
+1. Review of the requirements:
+1. Adoption of OMS concepts:
+1. Adoption of other concepts:
 
 ## Decision and Action
 
