@@ -43,7 +43,10 @@
       ```
       <iwxxm:MeteorologicalFeature>
          <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
-         <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH</iwxxm:phenomenonRegionOfInterest>
+         <iwxxm:phenomenonRegionOfInterest>
+            <iwxxm:phenomenonROICommonName>Aerodrome-VHHH</iwxxm:phenomenonROICommonName>
+            <iwxxm:phenomenonROIGeometry>8km</iwxxm:phenomenonROIGeometry>   <-- Geometry of ROI (Conditional)
+         </iwxxm:phenomenonRegionOfInterest>
          <iwxxm:phenomenonProperty />   <-- Actual observation data goes in here
       </iwxxm:MeteorologicalFeature>
       ```
@@ -51,15 +54,19 @@
       ```
       <iwxxm:MeteorologicalFeature>
          <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
-         <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH/RWY25RA/TDZ</iwxxm:phenomenonRegionOfInterest>
+         <iwxxm:phenomenonRegionOfInterest>
+            <iwxxm:phenomenonROICommonName>Aerodrome-VHHH/RWY25RA/TDZ</iwxxm:phenomenonROICommonName>
+         </iwxxm:phenomenonRegionOfInterest>
          <iwxxm:phenomenonProperty />   <-- Actual observation data goes in here
       </iwxxm:MeteorologicalFeature>
       ```
-   * Wind at waypoint SIERA of HKFIR (Note that this is different from what is mentioned in IRD in which waypoints are in association with an aerodrome)
+   * Wind at waypoint SIERA of aerodrome VHHH TMA (waypoints of upper air routes should belong to FIR instead?)
       ```
       <iwxxm:MeteorologicalFeature>
          <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
-         <iwxxm:phenomenonRegionOfInterest>FIR-VHHK/SIERA</iwxxm:phenomenonRegionOfInterest>
+         <iwxxm:phenomenonRegionOfInterest>
+            <iwxxm:phenomenonROICommonName>Aerodrome-VHHK/TMA-SIERA</iwxxm:phenomenonROICommonName>
+         </iwxxm:phenomenonRegionOfInterest>
          <iwxxm:phenomenonProperty />   <-- Actual observation data goes in here
       </iwxxm:MeteorologicalFeature>
       ```
@@ -67,7 +74,9 @@
       ```
       <iwxxm:MeteorologicalFeature>
          <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
-         <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH</iwxxm:phenomenonRegionOfInterest>
+         <iwxxm:phenomenonRegionOfInterest>
+            <iwxxm:phenomenonROICommonName>Aerodrome-VHHH</iwxxm:phenomenonROICommonName>
+         </iwxxm:phenomenonRegionOfInterest>
          <iwxxm:phenomenonProperty>
             ...   <-- Actual observation data goes in here
             <iwxxm:dataSource>Sensor1234/8a8deb37-2244-45fd-a6f9-8f79333de620</iwxxm:dataSource>
@@ -77,7 +86,9 @@
 
       <iwxxm:MeteorologicalFeature>
          <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
-         <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH</iwxxm:phenomenonRegionOfInterest>
+         <iwxxm:phenomenonRegionOfInterest>
+            <iwxxm:phenomenonROICommonName>Aerodrome-VHHH</iwxxm:phenomenonROICommonName>
+         </iwxxm:phenomenonRegionOfInterest>
          <iwxxm:phenomenonProperty>
             <iwxxm:MeteorologicalFeature>
                <gml:identifier ...>8a8deb37-2244-45fd-a6f9-8f79333de620</gml:identifier>
@@ -92,7 +103,9 @@
 
       <iwxxm:MeteorologicalFeature>
          <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
-         <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH</iwxxm:phenomenonRegionOfInterest>
+         <iwxxm:phenomenonRegionOfInterest>
+            <iwxxm:phenomenonROICommonName>Aerodrome-VHHH</iwxxm:phenomenonROICommonName>
+         </iwxxm:phenomenonRegionOfInterest>
          <iwxxm:phenomenonProperty xlink:href="http://online-resource-of-features?object-reference=8a8deb37-2244-45fd-a6f9-8f79333de620" />
       </iwxxm:MeteorologicalFeature>
       ```
