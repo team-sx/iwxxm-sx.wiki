@@ -66,7 +66,7 @@
          <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
          <iwxxm:phenomenonRegionOfInterest>
             <iwxxm:phenomenonROICommonName>Aerodrome-VHHK/TMA-SIERA</iwxxm:phenomenonROICommonName>
-            <iwxxm:phenomenonROIGeometry>Location xxN xxxE</iwxxm:phenomenonROIGeometry>   <-- Geometry of ROI (Conditional)
+            <iwxxm:phenomenonROIGeometry>Point xxN xxxE</iwxxm:phenomenonROIGeometry>   <-- Geometry of ROI (Conditional)
          </iwxxm:phenomenonRegionOfInterest>
          <iwxxm:phenomenonProperty />   <-- Actual observation data goes in here
       </iwxxm:MeteorologicalFeature>
