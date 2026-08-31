@@ -7,7 +7,10 @@
 1. Issues to be resolved:
    1. Adopting OMS concepts in describing an observation (refering to [Ilkka's summary](https://github.com/team-sx/iwxxm-sx/wiki/Alignment-of-AMOIS-AMFIS-data-model-to-ISO-19156:2023-Observations,-measurements-and-samples-(OMS)-standard-concepts) again) as well as forecast.
 
-## Notes
+## Notes (for discussion at the meeting)
+
+
+## Decision and Action
 
 
 ## Next Meeting
