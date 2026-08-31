@@ -44,7 +44,7 @@
       <iwxxm:MeteorologicalFeature>
          <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
          <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH</iwxxm:phenomenonRegionOfInterest>
-         <iwxxm:phenomenonProperty />
+         <iwxxm:phenomenonProperty />   <-- Actual observation data goes in here
       </iwxxm:MeteorologicalFeature>
       ```
    * Wind at TDZ of RWY25RA of aerodrome VHHH
@@ -52,7 +52,7 @@
       <iwxxm:MeteorologicalFeature>
          <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
          <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH/RWY25RA/TDZ</iwxxm:phenomenonRegionOfInterest>
-         <iwxxm:phenomenonProperty />
+         <iwxxm:phenomenonProperty />   <-- Actual observation data goes in here
       </iwxxm:MeteorologicalFeature>
       ```
    * Wind at waypoint SIERA of HKFIR (Note that this is different from what is mentioned in IRD in which waypoints are in association with an aerodrome)
@@ -60,7 +60,7 @@
       <iwxxm:MeteorologicalFeature>
          <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
          <iwxxm:phenomenonRegionOfInterest>FIR-VHHK/SIERA</iwxxm:phenomenonRegionOfInterest>
-         <iwxxm:phenomenonProperty />
+         <iwxxm:phenomenonProperty />   <-- Actual observation data goes in here
       </iwxxm:MeteorologicalFeature>
       ```
    * Wind at aerodrome VHHH inferred by sensor data
@@ -69,8 +69,8 @@
          <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
          <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH</iwxxm:phenomenonRegionOfInterest>
          <iwxxm:phenomenonProperty>
-            ...
-            <iwxxm:dataSource>Sensor1234</iwxxm:dataSource>
+            ...   <-- Actual observation data goes in here
+            <iwxxm:dataSource>Sensor1234/8a8deb37-2244-45fd-a6f9-8f79333de620</iwxxm:dataSource>
       </iwxxm:MeteorologicalFeature>
 
       - or -
@@ -83,7 +83,7 @@
                <gml:identifier ...>8a8deb37-2244-45fd-a6f9-8f79333de620</gml:identifier>
                <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
                <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH/Sensor1234</iwxxm:phenomenonRegionOfInterest>
-               <iwxxm:phenomenonProperty />
+               <iwxxm:phenomenonProperty />   <-- Actual observation data goes in here
             </iwxxm:MeteorologicalFeature>
          <iwxxm:phenomenonProperty>
       </iwxxm:MeteorologicalFeature>
