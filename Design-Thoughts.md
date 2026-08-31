@@ -1,17 +1,6 @@
 This page lists out thoughts regarding the design of IWXXM-SX.  There is no guarantee that these thoughts will be implemented in the information model.
 
-* Enhancements to the humble WxObject:
-   ```
-   <iwxxm:MeteorologicalFeature>
-      <gml:identifier ... />
-      <iwxxm:phenomenonCategory />
-      <iwxxm:phenomenonTime />
-      <iwxxm:phenomenon />
-      <iwxxm:phenomenonGeometry />
-      <iwxxm:phenomenonProperty />
-   </iwxxm:MeteorologicalFeature>
-   ```
-   With the introduction of a new "Region of Interest" element to describe (sensor) sampling or representative space:
+* Enhancements to the humble WxObject with the introduction of a new "Region of Interest" element to describe (sensor) sampling or representative space:
    ```
    <iwxxm:MeteorologicalFeature>
       <gml:identifier ... />
