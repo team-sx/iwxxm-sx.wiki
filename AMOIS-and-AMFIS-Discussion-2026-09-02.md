@@ -8,7 +8,7 @@
    1. In OMS ([see Ilkka's excellent summary](https://github.com/team-sx/iwxxm-sx/wiki/Alignment-of-AMOIS-AMFIS-data-model-to-ISO-19156:2023-Observations,-measurements-and-samples-(OMS)-standard-concepts)) an observation can be attributed to a "product" (e.g. an anemometer next to the runway infers wind condition at TDZ over the runway).  In real life use only the wind condition at TDZ is important to end users; it is the producer's responsibility to choose the best data source. 
 1. How to make contributions (schemas, sample instances, etc.)
 
-## Notes
+## Notes (To be discussed at the meeting)
 1. Review of the requirements:
    * Need ordered descriptions of reference locations/coverages (e.g. Aerodrome -> RWY -> TDZ, Aerodrome -> significant point, etc.)
    * Need to resolve overlapping reference locations/coverages for wind at an aerodrome (coming from METAR) and wind at TDZ of a RWY at an aerodrome (coming from LRR).  Are the descriptions of reference locations/coverages good enough for filtering (need API examples for confirmation).
