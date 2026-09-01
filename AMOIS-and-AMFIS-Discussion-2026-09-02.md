@@ -114,7 +114,10 @@
 <img src="https://github.com/user-attachments/assets/2363a513-6714-491d-91cf-e61e46210da7" />
 <img src="https://github.com/user-attachments/assets/1e760b61-0f7c-46c9-8c5c-f46e73060792" />
 
-5. Contributing to this GitHub repository
+5. Other things worth considering:
+<img src="https://github.com/user-attachments/assets/3eebca81-eef7-4715-bbef-e994bddd6e78" />
+
+6. Contributing to this GitHub repository
    * Participants are welcomed to contribute to this GitHub repository with their views in particular on [sample instances](https://github.com/team-sx/iwxxm-sx/tree/main/IWXXM/examples) so that they can be used to confirm correctness of generated schemas and schematron rules.
    * TT-AvData has set up rules and workflows for contribution on its GitHub repositories.  They are borrowed for use on this GitHub repository and are summarised [here](https://github.com/team-sx/iwxxm-sx/wiki/Notes-to-Contributors).
 
