@@ -11,7 +11,28 @@ This page lists out thoughts regarding the design of IWXXM-SX.  There is no guar
       <iwxxm:phenomenonProperty />
    </iwxxm:MeteorologicalFeature>
    ```
-
+* `iwxxm:phenomenonRegionOfInterest` could have the following structure:
+   ```
+   <iwxxm:phenomenonRegionOfInterest>
+      <iwxxm:phenomenonROIType xlink:href:"http://codes.wmo.int/iwxxm/ROIType/Aerodrome" />   <-- Alternatively it could be of enumeration type
+      <iwxxm:phenomenonROICommonName>VHHH</iwxxm:phenomenonROICommonName>
+      <iwxxm:phenomenonROIGeometry />
+      <iwxxm:phenomenonROIReference>http://location-of-some-online-resources</iwxxm:phenomenonROIReference>
+      <iwxxm:phenomenonROISubtype>
+         <iwxxm:phenomenonROIType xlink:href:"http://codes.wmo.int/iwxxm/ROIType/Runway" />
+         <iwxxm:phenomenonROICommonName>RWY25</iwxxm:phenomenonROICommonName>
+         <iwxxm:phenomenonROIGeometry />
+         <iwxxm:phenomenonROIReference>http://location-of-some-online-resources</iwxxm:phenomenonROIReference>
+      </iwxxm:phenomenonROISubytpe>
+         <iwxxm:phenomenonROISubtype>
+            <iwxxm:phenomenonROIType xlink:href:"http://codes.wmo.int/iwxxm/ROIType/Runway_Section" />
+            <iwxxm:phenomenonROICommonName>TDZ</iwxxm:phenomenonROICommonName>
+            <iwxxm:phenomenonROIGeometry />
+            <iwxxm:phenomenonROIReference>http://location-of-some-online-resources</iwxxm:phenomenonROIReference>
+         </iwxxm:phenomenonROISubytpe>
+      </iwxxm:phenonemonROISubtype>
+   </iwxxm:phenomenonRegionOfInterest>
+   ```
 -----
 
 ### Items under consideration
