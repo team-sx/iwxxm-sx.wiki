@@ -110,7 +110,7 @@
          <iwxxm:phenomenonProperty xlink:href="http://online-resource-of-features?object-reference=8a8deb37-2244-45fd-a6f9-8f79333de620" />
       </iwxxm:MeteorologicalFeature>
       ```
-1. Checking against the requirements in IRD v1.1 (Note that the use of words "mandatory" and "optional" is unclear.  Better options like "mandatory for all occasions" (e.g. issue time), "mandatory for specific occasions" (e.g. location) and "supplementary" (e.g. Full name of an aerodrome):
+1. Checking against the requirements in IRD v1.1 (Note that the use of words "mandatory" and "optional" is unclear.  Better options like "mandatory for all occasions" (e.g. issue time), "mandatory for specific occasions" (e.g. location) and "supplementary" (e.g. Full name of an aerodrome)):
 <img src="https://github.com/user-attachments/assets/2363a513-6714-491d-91cf-e61e46210da7" />
 <img src="https://github.com/user-attachments/assets/1e760b61-0f7c-46c9-8c5c-f46e73060792" />
 
