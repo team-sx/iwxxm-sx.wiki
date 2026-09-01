@@ -121,7 +121,7 @@
 ## Decision and Action
 
 ## Next Meeting
-16 Sep 2026
+16 Sep 2026 12:00-13:00UTC
 
 ## Attendees from TT-AvData, WG-MIE and WG-MRAD
 * Dirk Zinkhan (DWD)
