@@ -110,7 +110,13 @@
          <iwxxm:phenomenonProperty xlink:href="http://online-resource-of-features?object-reference=8a8deb37-2244-45fd-a6f9-8f79333de620" />
       </iwxxm:MeteorologicalFeature>
       ```
-1. Contributing to this GitHub repository
+1. Checking against the requirements in IRD v1.1:
+
+| AMOIS | AMFIS |
+| :-: | :-: |
+| <img src="https://github.com/user-attachments/assets/d5a03887-e862-4f4b-8b87-2e8104f60132" /> | <img src="https://github.com/user-attachments/assets/f88cb574-fd70-4218-97c1-37cc1531e48c" /> |
+
+5. Contributing to this GitHub repository
    * Participants are welcomed to contribute to this GitHub repository with their views in particular on [sample instances](https://github.com/team-sx/iwxxm-sx/tree/main/IWXXM/examples) so that they can be used to confirm correctness of generated schemas and schematron rules.
    * TT-AvData has set up rules and workflows for contribution on its GitHub repositories.  They are borrowed for use on this GitHub repository and are summarised [here](https://github.com/team-sx/iwxxm-sx/wiki/Notes-to-Contributors).
 
