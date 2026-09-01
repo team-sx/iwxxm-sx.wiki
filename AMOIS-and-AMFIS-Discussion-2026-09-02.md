@@ -94,7 +94,7 @@
             <iwxxm:MeteorologicalFeature>
                <gml:identifier ...>8a8deb37-2244-45fd-a6f9-8f79333de620</gml:identifier>
                <iwxxm:phenomenon>Wind</iwxxm:phenomenon>
-               <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH/Sensor1234</iwxxm:phenomenonRegionOfInterest>
+               <iwxxm:phenomenonRegionOfInterest>Aerodrome-VHHH/Sensor-S1234</iwxxm:phenomenonRegionOfInterest>
                <iwxxm:phenomenonProperty />   <-- Actual observation data goes in here
             </iwxxm:MeteorologicalFeature>
          <iwxxm:phenomenonProperty>
