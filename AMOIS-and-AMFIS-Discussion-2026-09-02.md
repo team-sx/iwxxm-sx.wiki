@@ -111,8 +111,8 @@
       </iwxxm:MeteorologicalFeature>
       ```
 1. Checking against the requirements in IRD v1.1:
-<img src="https://github.com/user-attachments/assets/d5a03887-e862-4f4b-8b87-2e8104f60132" />
-<img src="https://github.com/user-attachments/assets/f88cb574-fd70-4218-97c1-37cc1531e48c" />
+<img src="https://github.com/user-attachments/assets/2363a513-6714-491d-91cf-e61e46210da7" />
+<img src="https://github.com/user-attachments/assets/1e760b61-0f7c-46c9-8c5c-f46e73060792" />
 
 5. Contributing to this GitHub repository
    * Participants are welcomed to contribute to this GitHub repository with their views in particular on [sample instances](https://github.com/team-sx/iwxxm-sx/tree/main/IWXXM/examples) so that they can be used to confirm correctness of generated schemas and schematron rules.
