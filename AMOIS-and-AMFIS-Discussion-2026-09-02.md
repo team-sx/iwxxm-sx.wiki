@@ -116,6 +116,7 @@
 
 5. Other things worth considering:
 <img src="https://github.com/user-attachments/assets/3eebca81-eef7-4715-bbef-e994bddd6e78" />
+<img src="https://github.com/user-attachments/assets/ccf8a962-d32d-46a4-8cc6-aaa2ad63a9cb" />
 
 6. Contributing to this GitHub repository
    * Participants are welcomed to contribute to this GitHub repository with their views in particular on [sample instances](https://github.com/team-sx/iwxxm-sx/tree/main/IWXXM/examples) so that they can be used to confirm correctness of generated schemas and schematron rules.
