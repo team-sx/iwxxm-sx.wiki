@@ -124,7 +124,7 @@
 
 ## Decision and Action
 1. Use of `iwxxm:phenomenonRegionOfInterest` to indicate an enclosed space (a) for an observation (sensor or human), (b) in which the meteorological condition within is inferred by an observation, and (c) for a forecast.
-1. The structure of common name used and it support for information service operations like filtering
+1. The structure of common name and its support for information service operations like filtering
 
 ## Next Meeting
 16 Sep 2026 12:00-13:00UTC
