@@ -33,6 +33,16 @@ This page lists out thoughts regarding the design of IWXXM-SX.  There is no guar
       </iwxxm:phenonemonROISubtype>
    </iwxxm:phenomenonRegionOfInterest>
    ```
+
+-----
+
+### Some thoughts from AMOIS and AMFIS
+
+* We can see the concept of ROI being applied in different aspects.  In an observation (sensor measurement or human observation) it is related to the measuring volume or observation range.  From a users' perspective it is the space he/she operates/occupies/is being affected.  For a forecast ROI could be a mixed of them, it can be a single point or a 3 dimensional space represented by grids/vector enclosures.
+* In AMOIS the use of a space with representative weather conditions inferred by observations within or nearby the space is no longer adopted.  Instead, AMOIS is effectively a cluster of observations for an aerodrome.  With suitable metadata (for example locations of observation ROI to be made available in AIPs) the users or their service providers should be able to correlate such observations with their operational ROIs.
+* This concept of a cluster of observations for a named location may be able to apply in other places like a remote location from an aerodrome.  All we need to do is to replace all aerodrome specific nomenclatures with those relevant to the remote location.  But this should be outside the scope of Aerodrome-MOIS.
+* To facilitate retrieval of observations for an aerodromes from an information service common names may be required for each of the sensors, as well as locations if their actual coordinates are not disclosed on AIP.  While these local common names should be controlled by States/local aerodrome authorities, they may need to comply with certain requirements in order to be able to use in APIs and MQs which should be included in the MET-SWIM implementation plan.
+
 -----
 
 ### Items under consideration
