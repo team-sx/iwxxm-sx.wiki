@@ -44,7 +44,7 @@ This page lists out thoughts regarding the design of IWXXM-SX.  There is no guar
 
 * This concept of a cluster of observations for a named location may be able to apply in other places like a remote location from an aerodrome.  All we need to do is to replace all aerodrome specific nomenclatures with those relevant to the remote location.  But this should be outside the scope of Aerodrome-MOIS.
 * There are two ways to retrieve observations from an information service: Use of common names (which is then more human friendly) and machine readable handles (like UUIDs which is not supposed to be handled by human).  The following is an interaction diagram of the latter:
-<img src="https://github.com/user-attachments/assets/7ee139c2-1390-40bc-8a77-8ee859f45f7e" />
+<img src="https://github.com/user-attachments/assets/98765ef5-9c4c-49ee-87ba-c9cef8461d99" />
 
 -----
 
