@@ -14,7 +14,7 @@ This page lists out thoughts regarding the design of IWXXM-SX.  There is no guar
 * `iwxxm:phenomenonRegionOfInterest` could have the following structure:
    ```
    <iwxxm:phenomenonRegionOfInterest>
-      <iwxxm:phenomenonROIDescription>Anemometer at RWY25 TDZ</iwxxm:phenomenonROIDescription>   <-- This is optional
+      <iwxxm:phenomenonROIDescription>Anemometer next to RWY25 TDZ</iwxxm:phenomenonROIDescription>   <-- This is optional
       <iwxxm:phenomenonROIGeometry />   <-- This is mandatory
       <iwxxm:phenomenonROIReference>http://location-of-some-online-resources</iwxxm:phenomenonROIReference>   <-- This is optional
    </iwxxm:phenomenonRegionOfInterest>
