@@ -1,5 +1,5 @@
 ## Details
-2026-Sep-16, 13:00-14:00 UTC, Webex
+2026-Sep-16, 11:00-12:00 UTC, Webex
 
 ## Agenda
 1. Review of contributions (schemas, sample instances, etc.)
