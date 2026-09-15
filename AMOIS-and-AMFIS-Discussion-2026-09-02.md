@@ -13,7 +13,7 @@
 
 ## Notes (Draft notes for comment)
 1. Review of the requirements:
-   * MRAD indicated that they **no longer wanted** to pursue with the concept on coverage representativeness:
+   * MRAD indicated that they **no longer** wanted to pursue with the concept on coverage representativeness:
      <img src="https://github.com/user-attachments/assets/6dc7c87e-fc89-4732-93d1-16356046ff45" width="75%"/>
 
    * Instead, they would like to expose observations made with reference to the location of the sensor/human observer (or may be the sensor measuring coverage/human observation range) and let the consumer side to determine which of them are providing the meteorological condition they need.
