@@ -3,6 +3,8 @@
 
 ## Agenda
 1. Review of contributions (schemas, sample instances, etc.)
+<img src="https://github.com/user-attachments/assets/0d33bb88-c8b7-4bc1-b525-2d502c1f74bb" />
+
 1. Continue to review requirements in Internal Reference Document - AMOIS and AMFIS v1.1
 1. Issues to be resolved:
    1. Adopting OMS concepts in describing an observation (refering to [Ilkka's summary](https://github.com/team-sx/iwxxm-sx/wiki/Alignment-of-AMOIS-AMFIS-data-model-to-ISO-19156:2023-Observations,-measurements-and-samples-(OMS)-standard-concepts) again) as well as their adaption for forecast.
