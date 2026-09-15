@@ -58,7 +58,7 @@
       </iwxxm:MeteorologicalFeature>
       ```
 1. While it will be the consumer to determine which sensor/human observations fits their needs, it is possible for the producer to provide hints to where a sensor/human observation is applicable.
-1. Reporting in this way, AMOIS is essentially a cluster of sensor/human observations.  Some participants indicated that they have a need to provide such a cluster at a different location and has provided a use case.  Participants considered it essential to relate this cluster with an associated aerodrome.
+1. Reporting in this way, AMOIS is essentially a cluster of sensor/human observations.  Some participants indicated that they have a need to provide such a cluster at a different location and [has provided a use case](https://github.com/team-sx/iwxxm-sx/discussions/34).  Participants considered it essential to relate this cluster with an associated aerodrome.
 1. Checking against the requirements in IRD v1.1 (Note that the use of words "mandatory" and "optional" is unclear.  Better options like "mandatory for all occasions" (e.g. issue time), "mandatory for specific occasions" (e.g. location) and "supplementary" (e.g. Full name of an aerodrome)):
 <img src="https://github.com/user-attachments/assets/2363a513-6714-491d-91cf-e61e46210da7" />
 <img src="https://github.com/user-attachments/assets/1e760b61-0f7c-46c9-8c5c-f46e73060792" />
