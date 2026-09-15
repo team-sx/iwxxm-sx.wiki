@@ -76,7 +76,7 @@
 1. The structure of common name and its support for information service operations like filtering
 
 ## Next Meeting
-16 Sep 2026 12:00-13:00UTC
+16 Sep 2026 11:00-12:00UTC
 
 ## Attendees from TT-AvData, WG-MIE and WG-MRAD
 * Dirk Zinkhan (DWD)
