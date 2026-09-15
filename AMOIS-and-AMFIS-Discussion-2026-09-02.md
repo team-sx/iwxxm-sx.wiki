@@ -79,15 +79,17 @@
 16 Sep 2026 11:00-12:00UTC
 
 ## Attendees from TT-AvData, WG-MIE and WG-MRAD
-* Dirk Zinkhan (DWD)
-* Svenja Koos (DWD)
-* Joonas Eklund (FMI)
-* Anu Lång (FMI)
-* Rauhala Mikko (FMI)
-* Ilkka Rinne (FMI)
-* Terhi Nikkanen (FMI)
-* Ashwin Naidu (BoM)
-* Patric Desgagnes (NAVCAN)
-* Tom Helms (FAA)
-* Michiko Ikeda (JMA)
-* BL Choy (HKO)
+| Name (Affiliation) | Attendance |
+| :-: | :-: |
+| Dirk Zinkhan (DWD) | X |
+| Svenja Koos (DWD) | X |
+| Joonas Eklund (FMI) | X |
+| Anu Lång (FMI) | X |
+| Rauhala Mikko (FMI) | X |
+| Ilkka Rinne (FMI) | X |
+| Terhi Nikkanen (FMI) | X |
+| Ashwin Naidu (BoM) | X |
+| Patric Desgagnes (NAVCAN) | X |
+| Tom Helms (FAA) | X |
+| Michiko Ikeda (JMA) | X |
+| BL Choy (HKO) | X |
