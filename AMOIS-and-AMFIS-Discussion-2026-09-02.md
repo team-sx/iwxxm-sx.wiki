@@ -16,7 +16,7 @@
    * MRAD indicated that they no longer wanted to pursue with the concept on coverage representativeness:
      <img src="https://github.com/user-attachments/assets/6dc7c87e-fc89-4732-93d1-16356046ff45" width="75%"/>
 
-   * Instead, they would like to expose observations made with reference to the location of the sensor (or may be the sensor measuring coverage) and let the consumer side to determine which sensor(s) is/are providing the meteorological condition to meet their needs.
+   * Instead, they would like to expose observations made with reference to the location of the sensor/human observer (or may be the sensor measuring coverage/human observation range) and let the consumer side to determine which of them are providing the meteorological condition they need.
 1. The need of a new element in place of `iwxxm:PhenomenonGeometry` to describe a region of interest:
    * The original intention of iwxxm:PhenomenonGeometry is to describe the spatial coverage occupied by the phenomenon being mentioned in a WxObject.  This works well in SIGWX and VA.
    * But when we are talking about an observation or measurement we are usually referring to the sampling space instead of the spatial bound of the phenomenon.  This is further complicated when the observation or measurement within the sampling space is being used to infer the conditions in a larger space (e.g. an aerodrome represented by a coverage within 8km from the ARP).
