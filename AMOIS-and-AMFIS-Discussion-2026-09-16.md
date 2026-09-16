@@ -20,7 +20,7 @@
    * There exist use cases where it is required to report a cluster of observations at a location at a significant distance from an aerodrome, but this cluster of observations are also related (but not so closely) to an aerodrome because _"flight crews make key operational decisions before continuing to one or more destination aerodromes"_
 1. Possible representation
 
-   <img src="https://github.com/user-attachments/assets/abfae594-b25a-44d8-a4e1-37cea3043f37" width="50%"/>
+   <img src="https://github.com/user-attachments/assets/abfae594-b25a-44d8-a4e1-37cea3043f37" width="75%"/>
 
    * Example 1: Wind observed near RWY09 TDZ
       ```
@@ -78,6 +78,11 @@
          <iwxxm:AeronauticalFeature>VHHH (Priority 3), VHHH-RWY09L-END, VHHH-RWY27R-TDZ</iwxxm:AeronauticalFeature>
       </iwxxm:MeteorologicalFeature>
       ```
+1. Discussion points:
+   * Need for a name/handle for the observation
+   * The way the aerodrome involved is referenced
+   * The need to mention a related aerodrome (Ashwin's wish)
+   * The need to give hints on applicable locations, and priority (if available)
 
 ## Notes (for discussion at the meeting)
 
