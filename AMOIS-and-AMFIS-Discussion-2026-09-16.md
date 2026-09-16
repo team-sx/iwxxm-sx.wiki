@@ -18,11 +18,66 @@
    * Consumers are expected to decide which of these observations are applicable to their use case, but hints on the locations an observation is applicable (e.g. TDZ) may be useful?
    * AMOIS for an aerodrome is essentially a cluster of observations made at or in the vicinity of (i.e. having a **close** relationship with) an aerodrome.  Ditto for AMFIS.
    * There exist use cases where it is required to report a cluster of observations at a location at a significant distance from an aerodrome, but this cluster of observations are also related (but not so closely) to an aerodrome because _"flight crews make key operational decisions before continuing to one or more destination aerodromes"_
-1. Respective representation requirements
+1. Possible representation
+
+   <img src="https://github.com/user-attachments/assets/abfae594-b25a-44d8-a4e1-37cea3043f37" width="50%"/>
+
+   * Example 1: Wind observed near RWY09 TDZ
+      ```
+      <iwxxm:MeteorologicalFeature>
+         <iwxxm:phenomenonRegionOfInterest>   
+            <iwxxm:phenomenonROICommonName />   <-- Name/handle of observation
+            <iwxxm:phenomenonROIGeometry />   <-- Location of observation/measuring coverage of observation
+         </iwxxm:phenomenonRegoinOfInterest>
+         <iwxxm:phenomenonProperty />   <-- Actual observation
+         <iwxxm:Reference />   <-- Reference aerodrome
+         <iwxxm:AeronauticalFeature />   <-- Hints on application aeronautical features like runway section, etc.
+      </iwxxm:MeteorologicalFeature>
+      ```
+   * Example 2: Ashwin's remote observation
+      ```
+      <iwxxm:MeteorologicalFeature>
+         <iwxxm:phenomenonRegionOfInterest>   
+            <iwxxm:phenomenonROICommonName />   <-- Name/handle of observation
+            <iwxxm:phenomenonROIGeometry />   <-- Location of observation/measuring coverage of observation
+         </iwxxm:phenomenonRegoinOfInterest>
+         <iwxxm:phenomenonProperty />   <-- Actual observation
+         <iwxxm:Reference />   <-- Reference location
+         <iwxxm:Related />   <-- Related aerodrome
+      </iwxxm:MeteorologicalFeature>
+      ```
 1. Checking with real-life example
 
    <img src="https://github.com/user-attachments/assets/0d33bb88-c8b7-4bc1-b525-2d502c1f74bb" width="75%"/>
-1. Adopting OMS concepts in describing an observation (refering to [Ilkka's summary](https://github.com/team-sx/iwxxm-sx/wiki/Alignment-of-AMOIS-AMFIS-data-model-to-ISO-19156:2023-Observations,-measurements-and-samples-(OMS)-standard-concepts) again) as well as their adaption for forecast.
+
+   * Example 3: Wind observed at the centre of the aerodrome
+      ```
+      <iwxxm:MeteorologicalFeature>
+         <iwxxm:phenomenonRegionOfInterest>   
+            <iwxxm:phenomenonROICommonName>R2C</iwxxm:phenomenonROICommonName>
+            <iwxxm:phenomenonROIGeometry>
+               <iwxxm:ElevatedPoint />
+            </iwxxm:phenomenonROIGeometry>
+         </iwxxm:phenomenonRegoinOfInterest>
+         <iwxxm:phenomenonProperty />   <-- Actual observation
+         <iwxxm:Reference>VHHH</iwxxm:Reference>
+         <iwxxm:AeronauticalFeature>VHHH, VHHH-RWY09C-MID, VHHH-RWY27C-MID</iwxxm:AeronauticalFeature>
+      </iwxxm:MeteorologicalFeature>
+      ```
+   * Example 4: Wind observed at the upper right hand corner of the aerodrome (also served as the third in the list of aerodromes for VHHH)
+      ```
+      <iwxxm:MeteorologicalFeature>
+         <iwxxm:phenomenonRegionOfInterest>   
+            <iwxxm:phenomenonROICommonName>R3E</iwxxm:phenomenonROICommonName>
+            <iwxxm:phenomenonROIGeometry>
+               <iwxxm:ElevatedPoint />
+            </iwxxm:phenomenonROIGeometry>
+         </iwxxm:phenomenonRegoinOfInterest>
+         <iwxxm:phenomenonProperty />   <-- Actual observation
+         <iwxxm:Reference>VHHH</iwxxm:Reference>
+         <iwxxm:AeronauticalFeature>VHHH (Priority 3), VHHH-RWY09L-END, VHHH-RWY27R-TDZ</iwxxm:AeronauticalFeature>
+      </iwxxm:MeteorologicalFeature>
+      ```
 
 ## Notes (for discussion at the meeting)
 
