@@ -18,7 +18,7 @@
    * Consumers are expected to decide which of these observations are applicable to their use case, but hints on the locations an observation is applicable (e.g. TDZ) may be useful?
    * AMOIS for an aerodrome is essentially a cluster of observations made at or in the vicinity of (i.e. having a **close** relationship with) an aerodrome.  Ditto for AMFIS.
    * There exist use cases where it is required to report a cluster of observations at a location at a significant distance from an aerodrome, but this cluster of observations are also related (but not so closely) to an aerodrome because _"flight crews make key operational decisions before continuing to one or more destination aerodromes"_
-1. Possible representation
+1. Possible representation (focus on the information, not the structure or naming)
 
    <img src="https://github.com/user-attachments/assets/abfae594-b25a-44d8-a4e1-37cea3043f37" width="75%"/>
 
