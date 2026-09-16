@@ -48,7 +48,7 @@
       ```
 1. Checking with real-life example
 
-   <img src="https://github.com/user-attachments/assets/0d33bb88-c8b7-4bc1-b525-2d502c1f74bb" width="75%"/>
+   <img src="https://github.com/user-attachments/assets/0d33bb88-c8b7-4bc1-b525-2d502c1f74bb" width="85%"/>
 
    * Example 3: Wind observed at the centre of the aerodrome
       ```
