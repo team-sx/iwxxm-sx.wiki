@@ -22,7 +22,7 @@
 
    <img src="https://github.com/user-attachments/assets/abfae594-b25a-44d8-a4e1-37cea3043f37" width="75%"/>
 
-   * Example 1: Wind observed near RWY09 TDZ
+   * Example 1: Wind observed near RWY09L TDZ
       ```
       <iwxxm:MeteorologicalFeature>
          <iwxxm:phenomenonRegionOfInterest>   
