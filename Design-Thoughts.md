@@ -22,11 +22,21 @@ This page lists out thoughts regarding the design of IWXXM-SX.  There is no guar
 
 -----
 
-### Some thoughts from AMOIS and AMFIS
+### Some thoughts on transition from METAR and TAF to AMOIS and AMFIS
 
-* We can see the concept of ROI being applied in different aspects.  In an observation (sensor measurement or human observation) it is related to the measuring volume (likely homogeneous and represented by a single set of parameters) or observation range (homogeneous or inhomogeneous, the latter example include prevailing visibility or weather observations (inhomogeneous property consolidated into a single parameter)).  A forecast ROI is pretty similar to an observation ROI, but it can be a single point or a 3 dimensional space represented by grids/vector enclosures.  From a users' perspective ROI is the space he/she operates/occupies/is being affected (e.g. TDZ, or 10 minutes of flying time in a moving aircraft).
-* In AMOIS the use of a space with representative weather conditions inferred by observations within or nearby the space is no longer adopted.  Instead, AMOIS is effectively a cluster of observations for an aerodrome.  With suitable metadata (for example locations of observation ROI to be made available in AIPs) the users or their service providers should be able to correlate such observations with their operational ROIs.
-<img src="https://github.com/user-attachments/assets/cdc4a2cb-b5dc-472b-b39c-919c29b9f63c" />
+* A METAR or TAF is a message with multiple meteorological parameters.  Metadata which is applicable across these parameters is being grouped together to form part of the message envelope:  
+
+| METAR/SPECI | TAF |
+| :-: | :-: |
+| <img src="https://github.com/user-attachments/assets/c3ea9abd-c11d-4bf8-8d87-f91025cc2aac" /> | <img src="https://github.com/user-attachments/assets/eecc1cfd-c748-46d3-a376-fe583cb67fc2" />|
+
+* In the new WxObject design, to make `iwxxm:MeteorologicalFeature` a standalone object that can be utilised without the `iwxxm:MeteorologicalFeatureCollection` envelope, the former has to carry crucial metadata which may also exist in the envelope to support independent exchange and consumption.
+
+* Under the context of AMOIS, the concept of providing inferred meteorological conditions to certain regions (e.g. aeronautical features like TDZ) is no longer applicable.  Instead, observations made by sensors and human observers will be provided and the Region Of Interest (ROI) will be the location of the observation or under certain circumstances the measuring volume.
+
+* For AMFIS, the ROI will continue to be aeronautical features.
+
+
 
 * This concept of a cluster of observations for a named location may be able to apply in other places like a remote location from an aerodrome.  All we need to do is to replace all aerodrome specific nomenclatures with those relevant to the remote location.  But this should be outside the scope of Aerodrome-MOIS.
 * There are two ways to retrieve observations from an information service: Use of common names (which is then more human friendly) and machine readable handles (like UUIDs which is not supposed to be handled by human).  The following is an interaction diagram of the latter:
