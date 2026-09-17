@@ -38,7 +38,7 @@ This page lists out thoughts regarding the design of IWXXM-SX.  There is no guar
 
 * For AMFIS, the ROI will continue to be aeronautical features.
 
-* Even though without an envelope, the name of an aerodrome still serve as a handle to all observations and forecasts made for the aerodrome.  This concept of a cluster of observations for a named aerodrome may be able to apply in other places like a remote location; all we need to do is to replace all aerodrome specific nomenclatures with those relevant to the remote location.
+* Even though without an envelope, the name of an aerodrome still serve as a handle to all observations and forecasts made for the aerodrome.  This concept of a cluster of observations for a named aerodrome may be able to apply in other places like a remote location; all we need to do is to replace all aerodrome specific nomenclatures with those relevant to the remote location.  While naming of aerodromes is handled by ICAO, the naming of remote locations is likely to be local and guidance on establishing a mechanism for discovering, managing and announcing may be required.
 
 * There are two ways to retrieve observations from an information service: Use of common names (which is then more human friendly) and machine readable handles (like UUIDs which is not supposed to be handled by human).  The following is an interaction diagram of the latter:
 <img src="https://github.com/user-attachments/assets/709bf3da-cb48-4452-a807-d237433cb15b" />
