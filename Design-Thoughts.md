@@ -34,6 +34,8 @@ This page lists out thoughts regarding the design of IWXXM-SX.  There is no guar
 
 * Under the context of AMOIS, the concept of providing inferred meteorological conditions to certain regions (e.g. aeronautical features like TDZ) is no longer applicable.  Instead, observations made by sensors and human observers will be provided and the Region Of Interest (ROI) will be the location of the observation or under certain circumstances the measuring volume.
 
+* While it is understood that the role of identifying which observation can be used as representative condition(s) within an aeronautical feature (e.g. TDZ) rest with the consumers, there are thoughts that the producers should have a better knowledge on this mapping.  Hints may be provided by producers on this mapping and if the mapping is not one-to-one the suggested priority of assignment.
+
 * For AMFIS, the ROI will continue to be aeronautical features.
 
 * Even though without an envelope, the name of an aerodrome still serve as a handle to all observations and forecasts made for the aerodrome.  This concept of a cluster of observations for a named aerodrome may be able to apply in other places like a remote location; all we need to do is to replace all aerodrome specific nomenclatures with those relevant to the remote location.
