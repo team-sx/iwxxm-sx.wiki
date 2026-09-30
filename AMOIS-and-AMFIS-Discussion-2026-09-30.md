@@ -13,11 +13,12 @@
       ```
       <iwxxm:MeteorologicalFeature>
          <gml:identifier ... />
-         <iwxxm:phenomenonCategory />
+         <iwxxm:phenomenonCategory>AMOIS</iwxxm:phenomenonCategory>   <-- This is the place to indicate the intention of the WxObject
          <iwxxm:phenomenonTime />
          <iwxxm:phenomenon />
          <iwxxm:phenomenonRegionOfInterest />
          <iwxxm:phenomenonProperty />
+         <iwxxm:Reference />
       </iwxxm:MeteorologicalFeature>
       ```      
    * Can observations make outside the aerodrome boundary (e.g. weather buoy) be regarded as part of the aerodrome observations?  
