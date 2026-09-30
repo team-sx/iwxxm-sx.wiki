@@ -11,7 +11,7 @@
    1. In OMS ([see Ilkka's excellent summary](https://github.com/team-sx/iwxxm-sx/wiki/Alignment-of-AMOIS-AMFIS-data-model-to-ISO-19156:2023-Observations,-measurements-and-samples-(OMS)-standard-concepts)) an observation can be attributed to a "product" (e.g. an anemometer next to the runway infers wind condition at TDZ over the runway).  In real life use only the wind condition at TDZ is important to end users; it is the producer's responsibility to choose the best data source. 
 1. How to make contributions (schemas, sample instances, etc.)
 
-## Notes (Draft notes for comment)
+## Notes
 1. Review of the requirements:
    * MRAD indicated that they **no longer** wanted to pursue with the concept on coverage representativeness:
      <img src="https://github.com/user-attachments/assets/6dc7c87e-fc89-4732-93d1-16356046ff45" width="75%"/>
@@ -81,6 +81,7 @@
 ## Attendees from TT-AvData, WG-MIE and WG-MRAD
 | Name (Affiliation) | Attendance |
 | :-: | :-: |
+| Rosalind Lapsley (EUROCONTROL) | X |
 | Dirk Zinkhan (DWD) | X |
 | Svenja Koos (DWD) | X |
 | Joonas Eklund (FMI) | X |
