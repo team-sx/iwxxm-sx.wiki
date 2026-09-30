@@ -84,7 +84,7 @@
    * The need to mention a related aerodrome (Ashwin's wish)
    * The need to give hints on applicable locations, and priority (if available)
 
-## Notes (for discussion at the meeting)
+## Notes (Draft)
 
 
 ## Decision and Action
@@ -97,18 +97,19 @@
 ## Attendees from TT-AvData, WG-MIE and WG-MRAD
 | Name (Affiliation) | Attendance |
 | :-: | :-: |
-| Dirk Zinkhan (DWD) |  |
+| Rosalind Lapsley (EUROCONTROL) | X |
+| Dirk Zinkhan (DWD) | X |
 | Svenja Koos (DWD) |  |
-| Joonas Eklund (FMI) |  |
+| Joonas Eklund (FMI) | X |
 | Anu Lång (FMI) |  |
 | Rauhala Mikko (FMI) |  |
-| Ilkka Rinne (FMI) |  |
+| Ilkka Rinne (FMI) | X |
 | Terhi Nikkanen (FMI) |  |
-| Ashwin Naidu (BoM) |  |
-| Patric Desgagnes (NAVCAN) |  |
-| Tom Helms (FAA) |  |
-| Michiko Ikeda (JMA) |  |
-| Jan Korosi (IBL) |  |
-| JJ Biel-Goebel (WISK) |  |
+| Ashwin Naidu (BoM) | X |
+| Patrick Desgagnes (NAVCAN) | X |
+| Tom Helms (FAA) | X |
+| Michiko Ikeda (JMA) | X |
+| Jan Korosi (IBL) | X |
+| JJ Biel-Goebel (WISK) | X |
 | Paul Hershberg (NOAA) |  |
 | BL Choy (HKO) | X |
