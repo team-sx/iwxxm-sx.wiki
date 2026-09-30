@@ -7,7 +7,7 @@
    * Forecast WxObject will indicate the target location/coverage of the forecast in ROI (an AIXM object)
    * Producers may give hints which target location/coverage (an AIXM object) an observation WxObject is applicable, and if a target location/coverage has more than one applicable WxObject its priority for application
    * All observation and forecast WxObjects will make reference to an aerodrome (an AIXM AirportHeliport object).  In other words AMOIS and AMFIS are effectively clusters of observation and forecast WxObjects of an aerodrome
-   * If the reference to an aerodrome can be relaxed (e.g. to a generic geospatial object), then it is possible to accommodate BoM and others' wish to use the same format for observations and forecasts made for a non-aeronautical location
+   * If the reference to an aerodrome can be relaxed (e.g. to a generic geospatial object), then it is possible to accommodate BoM and others' wish to use the same format for observations and forecasts made for a non-aeronautical location [This topic is beyond the scope of TT-AvData, but the technical approach to be taken will be shown below and hopefully it can shed some light for further discussions by other groups]
 2. Topics for discussion in this meeting:
    * For AMOIS and AMFIS a schematron rule will be used to mandate the reference to be an AIXM AirportHeliport object:
       ```
