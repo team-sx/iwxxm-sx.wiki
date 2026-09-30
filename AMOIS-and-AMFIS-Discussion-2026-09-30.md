@@ -30,7 +30,7 @@
          </sch:rule>
       </sch:pattern>
       ```
-   * Can observations make outside the "aerodrome boundary" (e.g. weather buoy) be regarded as part of the aerodrome observations?
+   * Can observations make outside the "aerodrome boundary" (this is not the boundary used in present and recent weather but used to discriminate whether an observation or a forecast should categorized as inside or out of an aerodrome) be regarded as part of the aerodrome observations?
 
       <img src="https://github.com/user-attachments/assets/c4d6c495-ae2c-471c-8af3-b56d5b5cc8d3" width="75%"/>
 
@@ -56,7 +56,7 @@
             </iwxxm:LinkableTimeseries>
          </iwxxm:phenomenonProperty
          ```
-       * Probability distribution (Data is stored in a table.  See [example](https://github.com/spatineo/iwxxm-sx/blob/amf/IWXXM/examples/AerodromeWeatherForecast-probability-distribution-p90-95-mean-Example.xml))
+       * Probability distribution (Data is stored in a table with additional attributes for individual row (record).  See [example](https://github.com/spatineo/iwxxm-sx/blob/amf/IWXXM/examples/AerodromeWeatherForecast-probability-distribution-p90-95-mean-Example.xml))
          ```
          <iwxxm:phenomenonProperty>
             <iwxxm:LinkableTimeseries>
@@ -73,6 +73,7 @@
                      <iwxxm:predictionIntervalBoundary level="0.90" type="upper">1.5 116 1.9</iwxxm:predictionIntervalBoundary>
                   </iwxxm:DistributionRecordTVP>
                </tsml:point>
+               ...
             </iwxxm:LinkableTimeseries>
          </iwxxm:phenomenonProperty
          ```
