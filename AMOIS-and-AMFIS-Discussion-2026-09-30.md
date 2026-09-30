@@ -7,22 +7,76 @@
    * Forecast WxObject will indicate the target location/coverage of the forecast in ROI (an AIXM object)
    * Producers may give hints which target location/coverage (an AIXM object) an observation WxObject is applicable, and if a target location/coverage has more than one applicable WxObject its priority for application
    * All observation and forecast WxObjects will make reference to an aerodrome (an AIXM AirportHeliport object).  In other words AMOIS and AMFIS are effectively clusters of observation and forecast WxObjects of an aerodrome
-   * If the reference to an aerodrome can be relaxed (e.g. to a generic geospatial object), then it is possible to accommodate BoM and others' wish to use the same format for observations and forecasts made for a non-aeronautical location [This topic is beyond the scope of TT-AvData, but the technical approach to be taken will be shown below and hopefully it can shed some light for further discussions by other groups]
+   * If the reference to an aerodrome can be relaxed (e.g. to a generic geospatial object), then it is possible to accommodate [BoM and others' wish](https://github.com/team-sx/iwxxm-sx/discussions/34) to use the same format for observations and forecasts made for a non-aeronautical location [This topic is beyond the scope of TT-AvData, but the technical approach to be taken will be shown below and hopefully it can shed some light for further discussions by other groups]
 2. Topics for discussion in this meeting:
-   * For AMOIS and AMFIS a schematron rule will be used to mandate the reference to be an AIXM AirportHeliport object:
+   * For AMOIS (as well as AMFIS) a schematron rule will be used to mandate the reference to be an AIXM AirportHeliport as well as other objects:
       ```
       <iwxxm:MeteorologicalFeature>
          <gml:identifier ... />
-         <iwxxm:phenomenonCategory>AMOIS</iwxxm:phenomenonCategory>   <-- This is the place to indicate the intention of the WxObject
+         <iwxxm:phenomenonCategory>AMOIS</iwxxm:phenomenonCategory>   <-- This is the place to indicate the kind of WxObject it is
          <iwxxm:phenomenonTime />
          <iwxxm:phenomenon />
          <iwxxm:phenomenonRegionOfInterest />
          <iwxxm:phenomenonProperty />
-         <iwxxm:Reference />
+         <iwxxm:Reference>
+            ... AIXM AirportHeliport object   <-- This is the place to indicate references to an aerodrome
+         </iwxxm:Reference>
       </iwxxm:MeteorologicalFeature>
-      ```      
-   * Can observations make outside the aerodrome boundary (e.g. weather buoy) be regarded as part of the aerodrome observations?  
- 
+      ```
+      ```
+      <sch:pattern ...>
+         <sch:rule ...>
+            <sch:assert />   <-- xpath to check whether "AMOIS" and AIXM AirportHeliport object coexist
+         </sch:rule>
+      </sch:pattern>
+      ```
+   * Can observations make outside the "aerodrome boundary" (e.g. weather buoy) be regarded as part of the aerodrome observations?
+
+      <img src="https://github.com/user-attachments/assets/c4d6c495-ae2c-471c-8af3-b56d5b5cc8d3" width="75%"/>
+
+   * Representing wind information:
+      * Single value
+         ```
+         <iwxxm:phenomenonProperty>
+            <iwxxm:windSpeed uom="m/s">4.0</iwxxm:windSpeed>
+            <iwxxm:windDirection uom="deg">240</iwxxm:windDirection>
+            <iwxxm:AggregatedQuantity />   <-- Details on aggregation (e.g. 10 minute mean wind)
+         </iwxxm:phenomenonProperty
+         ```
+       * Time series (Data is stored in a table.  See [example](https://github.com/spatineo/iwxxm-sx/blob/amf/IWXXM/examples/iwxxm-tsml-example_efhk_forecast.xml))
+         ```
+         <iwxxm:phenomenonProperty>
+            <iwxxm:LinkableTimeseries>
+               <tsml:defaultPointMetadata>
+                  <iwxxm:ValueRecord />   <-- Define the columns (fields) and rows (records)
+                  ...
+               </tsml:defaultPointMetadata>
+               <tsml:point><iwxxm:RecordTVP><iwxxm:value>11 200 16</iwxxm:value></iwxxm:RecordTVP></tsml:point>
+               ...
+            </iwxxm:LinkableTimeseries>
+         </iwxxm:phenomenonProperty
+         ```
+       * Probability distribution (Data is stored in a table.  See [example](https://github.com/spatineo/iwxxm-sx/blob/amf/IWXXM/examples/AerodromeWeatherForecast-probability-distribution-p90-95-mean-Example.xml))
+         ```
+         <iwxxm:phenomenonProperty>
+            <iwxxm:LinkableTimeseries>
+               <tsml:defaultPointMetadata>
+                  <iwxxm:ValueRecord />   <-- Define the columns (fields) and rows (records)
+                  ...
+               </tsml:defaultPointMetadata>
+               <tsml:point>
+                  <iwxxm:DistributionRecordTVP>
+                     <iwxxm:mean>1.1 105 1.5</iwxxm:mean>
+                     <iwxxm:predictionIntervalBoundary level="0.95" type="lower">1.0 90 1.2</iwxxm:predictionIntervalBoundary>
+                     <iwxxm:predictionIntervalBoundary level="0.95" type="upper">1.2 115 1.7</iwxxm:predictionIntervalBoundary>
+                     <iwxxm:predictionIntervalBoundary level="0.90" type="lower">0.9 87 1.0</iwxxm:predictionIntervalBoundary>
+                     <iwxxm:predictionIntervalBoundary level="0.90" type="upper">1.5 116 1.9</iwxxm:predictionIntervalBoundary>
+                  </iwxxm:DistributionRecordTVP>
+               </tsml:point>
+            </iwxxm:LinkableTimeseries>
+         </iwxxm:phenomenonProperty
+         ```
+
 ## Notes
 
 
