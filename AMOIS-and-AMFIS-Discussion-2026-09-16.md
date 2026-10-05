@@ -84,7 +84,7 @@
    * The need to mention a related aerodrome (Ashwin's wish)
    * The need to give hints on applicable locations, and priority (if available)
 
-## Notes (Draft for comment)
+## Notes
 * For AMOIS, participants noted that "Region of Interest" or ROI will now be the location/coverage where the observation is made, albeit they have reservation whether the phrase "Region Of Interest" is the most appropriate one to use.
 * For AMFIS, the ROI will continue to be the location/coverage where consumers want to know its weather conditions.
 * While the intention is to let the consumer choose the most suitable observations to infer the weather conditions at a target location/coverage, it may be useful for the producer to give hints to each observation applicable target locations/coverages which are most likely to be aeronautical features like TDZ.  Since participants have no reaction on this arrangement, we may want to continue its development to showcase its usefulness.
