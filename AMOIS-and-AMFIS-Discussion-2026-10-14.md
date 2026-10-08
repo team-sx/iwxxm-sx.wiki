@@ -4,7 +4,11 @@
 ## Agenda
 1. Recap of last discussion and outcome of WG-WHL/1:
 2. Topics for discussion in this meeting:
-   * Based on the Internal Reference Document, the following are the parameters and associated quantifiers (i.e. metadata) to be included in AMOIS and AMFIS:
+   * Based on the Internal Reference Document, the following are the parameters and associated quantifiers (i.e. metadata) to be included in AMOIS:
+      | Parameter | Quantifier | Anticipated FeatureType |
+      | :-: | :-: | :-: |
+      | Wind |  |  |
+   * AMFIS:
       | Parameter | Quantifier | Anticipated FeatureType |
       | :-: | :-: | :-: |
       | Wind |  |  |
