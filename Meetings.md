@@ -1,4 +1,5 @@
 This page contains draft agendas and notes of meetings for participants' comments and contributions.
+*   [2026-Sep-30](https://github.com/team-sx/iwxxm-sx/wiki/AMOIS-and-AMFIS-Discussion-2026-10-14): AMOIS and AMFIS Discussion 2026 Oct 14 (Agenda)
 *   [2026-Sep-30](https://github.com/team-sx/iwxxm-sx/wiki/AMOIS-and-AMFIS-Discussion-2026-09-30): AMOIS and AMFIS Discussion 2026 Sep 30 (Draft notes for comment)
 *   [2026-Sep-16](https://github.com/team-sx/iwxxm-sx/wiki/AMOIS-and-AMFIS-Discussion-2026-09-16): AMOIS and AMFIS Discussion 2026 Sep 16
 *   [2026-Sep-02](https://github.com/team-sx/iwxxm-sx/wiki/AMOIS-and-AMFIS-Discussion-2026-09-02): AMOIS and AMFIS Discussion 2026 Sep 02
