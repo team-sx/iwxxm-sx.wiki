@@ -85,7 +85,7 @@
 1. Wrap up for WG-WHL/1
 
 ## Next Meeting
-Not scheduled.
+2026-Oct-14, 11:00-12:00 UTC, Webex
 
 ## Attendees
 ## Attendees from TT-AvData, WG-MIE and WG-MRAD
