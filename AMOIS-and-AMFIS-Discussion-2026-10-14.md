@@ -1,0 +1,37 @@
+## Details
+2026-Oct-14, 11:00-12:00 UTC, Webex
+
+## Agenda
+1. Recap of last discussion:
+2. Topics for discussion in this meeting:
+
+## Notes
+
+
+## Decision and Action
+
+
+## Next Meeting
+2026-Oct-28, 11:00-12:00 UTC, Webex
+
+## Attendees
+## Attendees from TT-AvData, WG-MIE and WG-MRAD
+| Name (Affiliation) | Attendance |
+| :-: | :-: |
+| Rosalind Lapsley (EUROCONTROL) |  |
+| Dirk Zinkhan (DWD) |  |
+| Svenja Koos (DWD) |  |
+| Joonas Eklund (FMI) |  |
+| Anu Lång (FMI) |  |
+| Rauhala Mikko (FMI) |  |
+| Ilkka Rinne (FMI) |  |
+| Terhi Nikkanen (FMI) |  |
+| Ashwin Naidu (BoM) |  |
+| Patrick Desgagnes (NAVCAN) |  |
+| Becky Kotten (FAA) |  |
+| Tom Helms (FAA) |  |
+| Michiko Ikeda (JMA) |  |
+| Jan Korosi (IBL) |  |
+| JJ Biel-Goebel (WISK) |  |
+| Paul Hershberg (NOAA) |  |
+| BL Choy (HKO) |  |
