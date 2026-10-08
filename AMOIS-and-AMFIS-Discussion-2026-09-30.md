@@ -79,10 +79,14 @@
          ```
 
 ## Notes
-
+* It was considered that "ROI" could have a better replacement.
+* For clusters of aerodrome observation and forecast, there should not be a boundary defined in Annex 3/PANS-MET to decide whether they could be included in the clusters or not.  The producer should decide themselves.
+* Further discussions shall be made on reusing schemas for AMOIS and AMFIS in applications beyond their intended scopes, including the reporting of weather situations in locations away from an aerodrome.
+* Presenting multiple phenomena in a single WxObject, in the same way as the time series of a weather parameter, should reduce the size of the resulting IWXXM instance.  Having said that, this also violates the intention of using a WxObject to carry information of a single phenomena.
 
 ## Decision and Action
-1. Wrap up for WG-WHL/1
+1. A wrap up for WG-WHL/1 will be provided for presentation in the workshop session of WG-WHL/1.
+2. Further discussions and demonstrations will have to be made on (a) reuse of AMOIS/AMFIS containers and (b) presenting multiple phenomena in a single WxObject. 
 
 ## Next Meeting
 2026-Oct-14, 11:00-12:00 UTC, Webex
