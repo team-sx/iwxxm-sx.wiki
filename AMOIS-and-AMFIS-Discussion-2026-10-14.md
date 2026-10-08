@@ -2,7 +2,7 @@
 2026-Oct-14, 11:00-12:00 UTC, Webex
 
 ## Agenda
-1. Recap of last discussion:
+1. Recap of last discussion and outcome of WG-WHL/1:
 2. Topics for discussion in this meeting:
 
 ## Notes
