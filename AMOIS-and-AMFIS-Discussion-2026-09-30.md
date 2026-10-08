@@ -91,19 +91,20 @@ Not scheduled.
 ## Attendees from TT-AvData, WG-MIE and WG-MRAD
 | Name (Affiliation) | Attendance |
 | :-: | :-: |
-| Rosalind Lapsley (EUROCONTROL) |  |
-| Dirk Zinkhan (DWD) |  |
+| Rosalind Lapsley (EUROCONTROL) | X |
+| Dirk Zinkhan (DWD) | X |
 | Svenja Koos (DWD) |  |
-| Joonas Eklund (FMI) |  |
-| Anu Lång (FMI) |  |
+| Joonas Eklund (FMI) | X |
+| Anu Lång (FMI) | X |
 | Rauhala Mikko (FMI) |  |
-| Ilkka Rinne (FMI) |  |
-| Terhi Nikkanen (FMI) |  |
+| Ilkka Rinne (FMI) | X |
+| Terhi Nikkanen (FMI) | X |
 | Ashwin Naidu (BoM) |  |
 | Patrick Desgagnes (NAVCAN) |  |
-| Tom Helms (FAA) |  |
-| Michiko Ikeda (JMA) |  |
-| Jan Korosi (IBL) |  |
+| Becky Kotten (FAA) | X |
+| Tom Helms (FAA) | X |
+| Michiko Ikeda (JMA) | X |
+| Jan Korosi (IBL) | X |
 | JJ Biel-Goebel (WISK) |  |
 | Paul Hershberg (NOAA) |  |
-| BL Choy (HKO) |  |
+| BL Choy (HKO) | X |
