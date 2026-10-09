@@ -5,6 +5,7 @@
 1. Recap of last discussion and outcome of WG-WHL/1:
    * Issues regarding requirements resulting in dynamic element allocation (e.g. _"If minimum update rate of 1 hour or 30 minutes is used... a marked discontinuity is not necessary but may be reported based on local need."_)
 2. Topics for discussion in this meeting:
+   * Table driven form of IWXXM (see [#36](https://github.com/team-sx/iwxxm-sx/discussions/36))
    * Based on the Internal Reference Document, the following are the parameters and associated quantifiers (i.e. metadata) to be included in AMOIS:
       | Parameter | Quantifier | Anticipated FeatureType | Remark |
       | :-: | :-: | :-: | :-: |
