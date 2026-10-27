@@ -2,9 +2,8 @@
 2026-Nov-11, 11:00-12:00 UTC, Webex
 
 ## Agenda
-1. 
-2. Topics for discussion in this meeting:
-3. Based on the Internal Reference Document, the following are the parameters and associated quantifiers (i.e. metadata) to be included in
+1. Topics for discussion in this meeting:
+2. Based on the Internal Reference Document, the following are the parameters and associated quantifiers (i.e. metadata) to be included in
    * AMOIS:
       | Parameter | Quantifier | Anticipated FeatureType | Remark |
       | :-: | :-: | :-: | :-: |
