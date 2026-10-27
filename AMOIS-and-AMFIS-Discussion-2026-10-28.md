@@ -5,7 +5,7 @@
 1. [Slides](https://github.com/user-attachments/files/34029774/METP.WG.WHL.1.SP.xxxx.6.en.Workshop_on_AMOIS_AMFIS-Guidance_from_TT-AvData.pptx) presented at the workshop in WG-WHL/1.
 2. Topics for discussion in this meeting:
    * What are the keys used to retrieve "a cluster of WxObjects" for an aerodrome, and its implication to representing such cluster for a non-aerodrome location
-   * Table driven form of IWXXM (see [#36](https://github.com/team-sx/iwxxm-sx/discussions/36))
+   * Storage efficiency and table driven form of IWXXM (see [#36](https://github.com/team-sx/iwxxm-sx/discussions/36))
    * Issues regarding requirements resulting in dynamic element allocation (e.g. _"If minimum update rate of 1 hour or 30 minutes is used... a marked discontinuity is not necessary but may be reported based on local need."_)
 3. Based on the Internal Reference Document, the following are the parameters and associated quantifiers (i.e. metadata) to be included in
    * AMOIS:
