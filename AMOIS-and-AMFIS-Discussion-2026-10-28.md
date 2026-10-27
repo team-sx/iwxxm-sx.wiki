@@ -1,5 +1,5 @@
 ## Details
-2026-Oct-14, 11:00-12:00 UTC, Webex
+2026-Oct-28, 11:00-12:00 UTC, Webex
 
 ## Agenda
 1. Recap of last discussion and outcome of WG-WHL/1:
