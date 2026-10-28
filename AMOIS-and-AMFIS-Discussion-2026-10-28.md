@@ -23,13 +23,16 @@
       * AMOIS or AMFIS: iwxxm:MeteorologicalFeature/iwxxm:phenomenonCategory
       * Observation/forecast time: iwxxm:MeteorologicalFeature/iwxxm:phenomenonTime/gml:TimeInstant
       * (Optional) Phenomenon: iwxxm:MeteorologicalFeature/iwxxm:phenomenon/@xlink:href
+        <img src="https://github.com/user-attachments/assets/8293d06e-cd15-4edc-9771-d157a625c845" />
    * Comparing with [OGC API - Environmental Data Retrieval Standard 1.1.0](https://docs.ogc.org/is/19-086r6/19-086r6.html), [OGC API - Environmental Data Retrieval - Part 2: Publish-Subscribe Workflow Standard](https://docs.ogc.org/is/23-057r1/23-057r1.html) and [MetOcean Profile for OGC API - Environmental Data Retrieval (draft)](https://docs.ogc.org/DRAFTS/26-027.html), filtering could be effectively implemented except time in which a time period may be required to be provided in a query to capture observations which may then be taken at different times
+   * **Question:** How to conduct filtering with fine details (e.g. 10-minute mean Vs 2-minute mean, baseline forecast using change groups, etc.)
 3. For observations and forecasts provided at a non-aerodrome location, the following changes have to be made:
    * `iwxxm:referenceLocation` can no longer use `aixm:AirportHeliport`.  `iwxxm:ElevatedPoint` may be an option
    * `iwxxm:phenomenonCategory` can no longer use AMOIS and AMFIS.  May be we can allow users to define their own categories through extension?
    * `iwxxm:applicableAeronauticalFeature` is not applicable
-4. The examples on time series and probability distribution mentioned in the [last discussion](https://github.com/team-sx/iwxxm-sx/wiki/AMOIS-and-AMFIS-Discussion-2026-09-30) are effective representation in table driven form (i.e. variables and data points are separately described.  C.f. BUFR and GRIB).  It is fair enough if a phenomenon has multiple descriptors like wind (speed + direction).  But if we pack multiple phenomena into it then we are effectively creating a table driven collection.  Views are welcome.
-5. Is it necessary to indicate I am not going to provide marked discontinuity because I am updating at 30 minutes or 1 hour?
+4. The examples on time series and probability distribution mentioned in the [last discussion](https://github.com/team-sx/iwxxm-sx/wiki/AMOIS-and-AMFIS-Discussion-2026-09-30) are effective representation in table driven form (i.e. variables and data points are separately described.  C.f. BUFR and GRIB).  It is fair enough if a phenomenon has multiple descriptors like wind (speed + direction).
+   * **Question:** If we pack multiple phenomena into it then we are effectively creating a table driven collection?
+5. **Question:** Is it necessary to indicate I am not going to provide marked discontinuity because I am updating at 30 minutes or 1 hour?
 
 ## Decision and Action
 
