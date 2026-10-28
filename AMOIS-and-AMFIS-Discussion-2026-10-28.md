@@ -15,6 +15,12 @@
    * `iwxxm:phenomenonBaseTime` in original `iwxxm:MeteorologicalFeature` is not used (comments welcomed)
    * `iwxxm:phenomenonGeometry` in original `iwxxm:MeteorologicalFeature` is not used since it refers to the physical dimension of the phenomenon itself, not the observed/forecast coverage
 2. Sample [AMOIS](https://gist.github.com/blchoy/8ac90b1223614e4aeeca618cc43a531f) and [AMFIS](https://gist.github.com/blchoy/420ce5da19b1ccad3032c4560d53e75b) instances making reference to the [aerodrome layout](https://github.com/user-attachments/assets/0d33bb88-c8b7-4bc1-b525-2d502c1f74bb) in [Discussion on 2026-09-16](https://github.com/team-sx/iwxxm-sx/wiki/AMOIS-and-AMFIS-Discussion-2026-09-16)
+   * Schematron rules will be used to fix the structure of an instance (e.g. aixm:AirportHeliport shall be used in `<iwxxm:referenceLocation>`
+   * Once the structure has been fixed, the following key-value pairs can be used to identify observations and forecasts for an aerodrome:
+      * Aerodrome involved: iwxxm:MeteorologicalFeature/iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:locationIndicatorICAO
+      * AMOIS or AMFIS: iwxxm:MeteorologicalFeature/iwxxm:phenomenonCategory
+      * Observation/forecast time: iwxxm:MeteorologicalFeature/iwxxm:phenomenonTime/gml:TimeInstant
+      * Phenomenon: iwxxm:MeteorologicalFeature/iwxxm:phenomenon/@xlink:href
 
 ## Decision and Action
 
