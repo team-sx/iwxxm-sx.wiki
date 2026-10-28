@@ -29,6 +29,7 @@
    * `iwxxm:phenomenonCategory` can no longer use AMOIS and AMFIS.  May be we can allow users to define their own categories through extension?
    * `iwxxm:applicableAeronauticalFeature` is not applicable
 4. The examples on time series and probability distribution mentioned in the [last discussion](https://github.com/team-sx/iwxxm-sx/wiki/AMOIS-and-AMFIS-Discussion-2026-09-30) are effective representation in table driven form (i.e. variables and data points are separately described.  C.f. BUFR and GRIB).  It is fair enough if a phenomenon has multiple descriptors like wind (speed + direction).  But if we pack multiple phenomena into it then we are effectively creating a table driven collection.  Views are welcome.
+5. Is it necessary to indicate I am not going to provide marked discontinuity because I am updating at 30 minutes or 1 hour?
 
 ## Decision and Action
 
