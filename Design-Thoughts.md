@@ -1,23 +1,28 @@
 This page lists out thoughts regarding the design of IWXXM-SX.  There is no guarantee that these thoughts will be implemented in the information model.
 
-* Enhancements to the humble WxObject with the introduction of a new "Region of Interest" element to describe (sensor) sampling or representative space:
-   ```
+* Enhancements to the humble WxObject is as below:
+   ```diff
    <iwxxm:MeteorologicalFeature>
-      <gml:identifier ... />
-      <iwxxm:phenomenonCategory />
-      <iwxxm:phenomenonTime />
-      <iwxxm:phenomenon />
-      <iwxxm:phenomenonRegionOfInterest />
-      <iwxxm:phenomenonProperty />
+     <gml:identifier />
+     <iwxxm:originatingCentre />
+   + <iwxxm:referenceLocation />   <-- New
+   + <iwxxm:targetCoverage />   <-- New
+   - <iwxxm:phenomenonBaseTime>   <-- Not used
+     <iwxxm:phenomenonCategory />
+     <iwxxm:phenomenonTime />
+     <iwxxm:phenomenon />
+   - <iwxxm:phenomenonGeometry />   <-- Not used
+     <iwxxm:phenomenonProperty />
+   + <iwxxm:applicableAeronauticalFeature />   <-- New
    </iwxxm:MeteorologicalFeature>
    ```
-* `iwxxm:phenomenonRegionOfInterest` could have the following structure:
+* `iwxxm:targetCoverage` could have the following structure:
    ```
-   <iwxxm:phenomenonRegionOfInterest>
-      <iwxxm:phenomenonROICommonName>R2C</iwxxm:phenomenonROICommonName>   <-- This is optional
-      <iwxxm:phenomenonROIGeometry />   <-- This is mandatory
-      <iwxxm:phenomenonROIReference xlink:href="http://location-of-some-online-resources"/>   <-- This is optional
-   </iwxxm:phenomenonRegionOfInterest>
+   <iwxxm:targetCoverage>
+      <iwxxm:targetCoverageCommonName>R2C</iwxxm:targetCoverageCommonName>   <-- This is optional
+      <iwxxm:targetCoverageGeometry />   <-- This is mandatory
+      <iwxxm:targetCoverageReference xlink:href="http://location-of-some-online-resources"/>   <-- This is optional
+   </iwxxm:targetCoverage>
    ```
 
 -----
