@@ -27,6 +27,27 @@ This page lists out thoughts regarding the design of IWXXM-SX.  There is no guar
 
 -----
 
+### Key-value pairs can be used to identify observations and forecasts for an aerodrome:
+
+<img src="https://github.com/user-attachments/assets/8293d06e-cd15-4edc-9771-d157a625c845" width="75%"/>
+
+* Aerodrome involved: iwxxm:MeteorologicalFeature/iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:locationIndicatorICAO
+* AMOIS or AMFIS: iwxxm:MeteorologicalFeature/iwxxm:phenomenonCategory
+* Observation/forecast time: iwxxm:MeteorologicalFeature/iwxxm:phenomenonTime/gml:TimeInstant
+
+-----
+
+### Current understanding of MRADs' view regarding roles of producers, service providers and consumers
+
+* Producers are expected to produce per parameter data sets so that consumers can choose what they need
+* Producers are not expected to produce data files with multiple parameters in the same way as IWXXM METAR and TAF
+* Tier 1 service providers are supposed to provide retrieval services from the per parameter data sets to the consumer
+* Tier 2 service providers may process data in the data sets before dissemination.  If the output involves only consolidation of data from per parameter data sets and it requires to be transported in IWXXM the table driven form may be useful.  However there is no such requirement at the moment
+* The original intention for incorporating time series and probabilistic information is to facilitate the provision of hourly forecasts in AMFIS, albeit in some situations there may be a wish to also provide supplementary raw data time series for calculating the single 2-minute mean wind AMOIS report for example
+* As far as we know producers are not expected to produce a time series with past 2-minute mean wind reports
+
+-----
+
 ### Some thoughts on transition from METAR and TAF to AMOIS and AMFIS
 
 * A METAR or TAF is a message with multiple meteorological parameters.  Metadata which is applicable across these parameters is being grouped together to form part of the message envelope:  
