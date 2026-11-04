@@ -19,11 +19,12 @@
 2. Sample [AMOIS](https://gist.github.com/blchoy/8ac90b1223614e4aeeca618cc43a531f) and [AMFIS](https://gist.github.com/blchoy/420ce5da19b1ccad3032c4560d53e75b) instances making reference to the [aerodrome layout](https://github.com/user-attachments/assets/0d33bb88-c8b7-4bc1-b525-2d502c1f74bb) in [Discussion on 2026-09-16](https://github.com/team-sx/iwxxm-sx/wiki/AMOIS-and-AMFIS-Discussion-2026-09-16)
    * Schematron rules will be used to fix the structure of an instance (e.g. aixm:AirportHeliport shall be used in `<iwxxm:referenceLocation>`
    * Once the structure has been fixed, the following key-value pairs can be used to identify observations and forecasts for an aerodrome:
-      * Aerodrome involved: iwxxm:MeteorologicalFeature/iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:locationIndicatorICAO
-      * AMOIS or AMFIS: iwxxm:MeteorologicalFeature/iwxxm:phenomenonCategory
-      * Observation/forecast time: iwxxm:MeteorologicalFeature/iwxxm:phenomenonTime/gml:TimeInstant
-      * (Optional) Phenomenon: iwxxm:MeteorologicalFeature/iwxxm:phenomenon/@xlink:href
+      * Aerodrome involved: `iwxxm:MeteorologicalFeature/iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:locationIndicatorICAO`
+      * AMOIS or AMFIS: `iwxxm:MeteorologicalFeature/iwxxm:phenomenonCategory`
+      * Observation/forecast time: `iwxxm:MeteorologicalFeature/iwxxm:phenomenonTime/gml:TimeInstant`
+      * (Optional) Phenomenon: `iwxxm:MeteorologicalFeature/iwxxm:phenomenon/@xlink:href`
         <img src="https://github.com/user-attachments/assets/8293d06e-cd15-4edc-9771-d157a625c845" />
+   * [Post meeting note: I just noticed that the attributes `iwxxm:reportStatus` and `iwxxm:permissibleUsage` are only reside in `iwxxm:MeteorologicalFeatureCollection`.  Therefore there will be a need to also include these into `iwxxm:MeteorologicalFeature`]
    * Comparing with [OGC API - Environmental Data Retrieval Standard 1.1.0](https://docs.ogc.org/is/19-086r6/19-086r6.html), [OGC API - Environmental Data Retrieval - Part 2: Publish-Subscribe Workflow Standard](https://docs.ogc.org/is/23-057r1/23-057r1.html) and [MetOcean Profile for OGC API - Environmental Data Retrieval (draft)](https://docs.ogc.org/DRAFTS/26-027.html), filtering could be effectively implemented except time in which a time period may be required to be provided in a query to capture observations which may then be taken at different times
    * **Discussion 1:** MRAD's original thought was that when a query is submitted and time is not specified the API should return the latest objects, yet according to the EDR specifications it will return all available objects irrespective of time?  While the EDR specifications says it all, it might be worth mentioning retrieval examples in guidance to help users understand what can be expected in a retrieval
    * **Discussion 2:** There were discussions on whether there is a need for AMFIS to have baseline forecasts using change groups when we still have IWXXM TAF.  This is not the primary concern for schema design.  What needs to be clarify is whether we need to introduce metadata to discriminate these baseline forecasts from hourly forecasts in an API retrieval.  There is no harm to retrieve both though
