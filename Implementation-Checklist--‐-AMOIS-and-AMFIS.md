@@ -19,8 +19,7 @@ For each parameter being observed, or each sensor, the following information wil
 Each observation will include standard metadata as follows (The first 3 columns are copied from the document):
 | Metadata | Description | (M)andatory / (O)ptional | Key | Remark |
 | :- | :- | :-: | :- | :- |
-| Data Originator | Name of the authoritative source of information (the provider of the data) | M | `iwxxm:originatingCentre` |  |
-| Coordinates of the Observation - when necessary and not included in standard metadata | Reference point of sensor and for manually observed parameters, location of weather station, in coordinates (WGS-84; as for aerodrome location) | M | `iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:locationIndicatorICAO` |  |
+| Coordinates of the Observation - when necessary and not included in standard metadata | Reference point of sensor and for manually observed parameters, location of weather station, in coordinates (WGS-84; as for aerodrome location) | M | `iwxxm:targetCoverage/iwxxm:targetCoverageGeometry/iwxxm:ElevatedPoint` | Needs clarification on "when necessary and not included in standard metadata" |
 
 ## AMFIS
 Each full AMFIS dataset will include the following standard metadata (The first 3 columns are copied from the document):
