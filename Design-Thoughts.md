@@ -27,6 +27,13 @@ This page lists out thoughts regarding the design of IWXXM-SX.  There is no guar
 
 -----
 
+### Implementation checklists
+
+* [AMOIS](https://github.com/team-sx/iwxxm-sx/wiki/Implementation-Checklist-AMOIS) (Updated 10 Nov 2026)
+* [AMFIS](https://github.com/team-sx/iwxxm-sx/wiki/Implementation-Checklist-AMFIS) (Updated 10 Nov 2026)
+
+-----
+
 ### Key-value pairs can be used to identify observations and forecasts for an aerodrome:
 
 <img src="https://github.com/user-attachments/assets/8293d06e-cd15-4edc-9771-d157a625c845" width="75%"/>
