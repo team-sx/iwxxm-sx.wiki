@@ -5,7 +5,7 @@ Updated on 10 Nov 2026
 Internal Reference Document - AMOIS and AMFIS (Version 1.1.  Updated on 28 Aug 2026)
 
 ## AMOIS
-Each observation will include standard metadata as follows:
+Each observation will include standard metadata as follows (The first 3 columns are copied from the document):
 | Metadata | Description | (M)andatory / (O)ptional | Key | Remark |
 | :- | :- | :-: | :- | :- |
 | Data Originator | Name of the authoritative source of information (the provider of the data) | M | `iwxxm:originatingCentre` |  |
@@ -15,8 +15,15 @@ Each observation will include standard metadata as follows:
 | Full Official Aerodrome Name | Full official plain text name of aerodrome (published in ICAO Doc 7910) | O | `iwxxm:referenceLocation/aixm:AirportHeliport/../name` |  |
 | Issue Date and Time | Date (day, month, and year) and time (hour, minute, second in UTC) of publication of the information / data set | M | `iwxxm:phenomenonTime/gml:TimeInstant` |  |
 
+For each parameter being observed, or each sensor, the following information will be provided as metadata (The first 3 columns are copied from the document):
+Each observation will include standard metadata as follows (The first 3 columns are copied from the document):
+| Metadata | Description | (M)andatory / (O)ptional | Key | Remark |
+| :- | :- | :-: | :- | :- |
+| Data Originator | Name of the authoritative source of information (the provider of the data) | M | `iwxxm:originatingCentre` |  |
+| Coordinates of the Observation - when necessary and not included in standard metadata | Reference point of sensor and for manually observed parameters, location of weather station, in coordinates (WGS-84; as for aerodrome location) | M | `iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:locationIndicatorICAO` |  |
+
 ## AMFIS
-Each full AMFIS dataset will include the following standard metadata:
+Each full AMFIS dataset will include the following standard metadata (The first 3 columns are copied from the document):
 | Metadata | Description | (M)andatory / (O)ptional | Key | Remark |
 | :- | :- | :-: | :- | :- |
 | Data Originator | Name of the authoritative source of information (the provider of the data) | M | `iwxxm:originatingCentre` |  |
