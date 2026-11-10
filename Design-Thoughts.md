@@ -27,10 +27,9 @@ This page lists out thoughts regarding the design of IWXXM-SX.  There is no guar
 
 -----
 
-### Implementation checklists
+### Implementation
 
-* [AMOIS](https://github.com/team-sx/iwxxm-sx/wiki/Implementation-Checklist-AMOIS) (Updated 10 Nov 2026)
-* [AMFIS](https://github.com/team-sx/iwxxm-sx/wiki/Implementation-Checklist-AMFIS) (Updated 10 Nov 2026)
+* [Implementation Checklist - AMOIS and AMFIS](https://github.com/team-sx/iwxxm-sx/wiki/Implementation-Checklist--%E2%80%90-AMOIS-and-AMFIS) (Updated 10 Nov 2026)
 
 -----
 
