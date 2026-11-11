@@ -13,13 +13,19 @@ Each observation will include standard metadata as follows (The first 3 columns 
 | Aerodrome Location | Official reference point of aerodrome in coordinates, ARP (REF. AIP AD 2.2.1) | M | `iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:ARP/aixm:ElevatedPoint` |  |
 | Aerodrome Altitude | Official elevation of aerodrome in metres or feet (REF. AIP AD 2.2.3) | M | `iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:fieldElevation`<br>and<br>`iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:verticalDatum` |  |
 | Full Official Aerodrome Name | Full official plain text name of aerodrome (published in ICAO Doc 7910) | O | `iwxxm:referenceLocation/aixm:AirportHeliport/../name` |  |
-| Issue Date and Time | Date (day, month, and year) and time (hour, minute, second in UTC) of publication of the information / data set | M | `iwxxm:phenomenonTime/gml:TimeInstant` |  |
+| Issue Date and Time | Date (day, month, and year) and time (hour, minute, second in UTC) of publication of the information / data set | M | `iwxxm:issueTime/gml:TimeInstant` |  |
 
 For each parameter being observed, or each sensor, the following information will be provided as metadata (The first 3 columns are copied from the document):
-Each observation will include standard metadata as follows (The first 3 columns are copied from the document):
 | Metadata | Description | (M)andatory / (O)ptional | Key | Remark |
 | :- | :- | :-: | :- | :- |
-| Coordinates of the Observation - when necessary and not included in standard metadata | Reference point of sensor and for manually observed parameters, location of weather station, in coordinates (WGS-84; as for aerodrome location) | M | `iwxxm:targetCoverage/iwxxm:targetCoverageGeometry/iwxxm:ElevatedPoint` | Needs clarification on "when necessary and not included in standard metadata" |
+| Coordinates of the Observation - when necessary and not included in standard metadata | Reference point of sensor and for manually observed parameters, location of weather station, in coordinates (WGS-84; as for aerodrome location) | M | `iwxxm:targetCoverage/iwxxm:targetCoverageGeometry/iwxxm:ElevatedPoint` | This is the only place for coordinates of observation and "when necessary and not included in standard metadata" is irrelevant |
+| Sensor Altitude | Altitude of sensor for automatic observations in metres or feet. The same unit as with aerodrome elevation is to be used | O | `iwxxm:targetCoverage/iwxxm:targetCoverageGeometry/iwxxm:ElevatedPoint/iwxxm:elevation` | `iwxxm/ElevatedPoint/iwxxm:elevation` is a mandatory element and a nilReason is required to be included if it is not provided |
+| Local Name for the Observation or Sensor | Name of local sensor (i.e. RWY 27L TDZ and for any additional sensor sites e.g. well-known location name) | O | `iwxxm:targetCoverage/iwxxm:targetCoverageCommonName` |  |
+| Runway Identifier– when necessary | Identifier of the runway (e.g. RWY 27L and RWY 08R; for e.g. wind, visibility, RVR whenever sensors located along the runway) | M | `iwxxm:applicableAeronauticalFeature/aixm:RunwayDirection/aixm:designator` |  |
+| Runway Section – when necessary | Runway section (TDZ, MID, END, e.g. for wind, visibility, RVR whenever sensors located along the runway) | M | `iwxxm:applicableAeronauticalFeature/aixm:RunwayDirection/aixm:RunwayCentrelinePoint/aixm:role` | Code include START, ..., TDZ, MID, END, ... |
+| Observation Date and Time | Date (day, month, and year) and time (hour, minute, and second in UTC) of the observed meteorological information | M | `iwxxm:phenomenonTime/gml:TimeInstant` |  |
+| Information Source | Description on whether the element is observed manually (MANUAL) when there is human intervention; or automatically (AUTO), if the value is directly from a sensor, through AWOS system or other observation system without human intervention. | M |  | (To be included) |
+| Observation update rate | Time period (in minutes, hours, or seconds) until the next value is observed | M |  | (To be included) |
 
 ## AMFIS
 Each full AMFIS dataset will include the following standard metadata (The first 3 columns are copied from the document):
@@ -30,6 +36,6 @@ Each full AMFIS dataset will include the following standard metadata (The first 
 | Aerodrome Location | Official reference point of aerodrome in coordinates, ARP (REF. AIP AD 2.2.1) | M | `iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:ARP/aixm:ElevatedPoint` |  |
 | Aerodrome Altitude | Official elevation of aerodrome in metres or feet (REF. AIP AD 2.2.3) | M | `iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:fieldElevation`<br>and<br>`iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:verticalDatum` |  |
 | Full Official Aerodrome Name | Full official plain text name of aerodrome (published in ICAO Doc 7910) | O | `iwxxm:referenceLocation/aixm:AirportHeliport/../name` |  |
-| Runway Identifier | Identifier of the aerodrome runway | O |  | Conditional? (i.e. Mandatory in certain reports) |
-| Runway Section | Identifier of runway section (TDZ, MID, END) | O |  | Conditional? (i.e. Mandatory in certain reports) |
+| Runway Identifier | Identifier of the aerodrome runway | O | `iwxxm:applicableAeronauticalFeature/aixm:RunwayDirection/aixm:designator` | Conditional? (i.e. Mandatory in certain reports) |
+| Runway Section | Identifier of runway section (TDZ, MID, END) | O | `iwxxm:applicableAeronauticalFeature/aixm:RunwayDirection/aixm:RunwayCentrelinePoint/aixm:role` | Code include START, ..., TDZ, MID, END, ...<br>Conditional? (i.e. Mandatory in certain reports) |
 | Forecast Date and Time | Date (day, month, and year) and time (hour, minute, second in UTC) of publication of the information / data set | M | `iwxxm:phenomenonTime/gml:TimeInstant`<br>or<br>`iwxxm:phenomenonTime/gml:TimePeriod` | Need clarification on description whether gml:TimeInstant or gml:TimePeriod should be used |
