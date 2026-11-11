@@ -58,12 +58,12 @@
    | `iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:fieldElevation`<br>and<br>`iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:verticalDatum` | (d) Aerodrome Altitude | Official elevation of aerodrome in metres or feet (REF. AIP AD 2.2.3) | M |  |
    | `iwxxm:referenceLocation/aixm:AirportHeliport/../name` | (e) Full Official Aerodrome Name | Full official plain text name of aerodrome (published in ICAO Doc 7910) | O |  |
    | **`iwxxm:targetCoverage`** |  |  |  |  |
-   | `iwxxm:targetCoverage/aixm:RunwayDirection/aixm:designator` | (f) Runway Identifier | Identifier of the aerodrome runway | O |  |
-   | `iwxxm:targetCoverage/aixm:RunwayDirection/aixm:RunwayCentrelinePoint/aixm:role` | (g) Runway Section | Identifier of runway section (TDZ, MID, END) | O |  |
-   | `iwxxm:targetCoverage/iwxxm:targetCoverageGeometry/iwxxm:ElevatedPoint` |  | A point |  | Not in IRD |
-   | `iwxxm:targetCoverage/iwxxm:targetCoverageGeometry/iwxxm:ElevatedPoint/iwxxm:elevation` |  | A point |  | Not in IRD |
-   | `iwxxm:targetCoverage/iwxxm:targetCoverageGeometry/iwxxm:ElevatedSurface` |  | An area (e.g. aerodrome) |  | Not in IRD |
-   | `iwxxm:targetCoverage/iwxxm:targetCoverageGeometry/iwxxm:ElevatedSurface/iwxxm:elevation` |  | An area (e.g. aerodrome) |  | Not in IRD |
+   | `iwxxm:targetCoverage/aixm:RunwayDirection/aixm:designator` | (f) Runway Identifier | Identifier of the aerodrome runway | O | Mandatory?  A target is required for forecast |
+   | `iwxxm:targetCoverage/aixm:RunwayDirection/aixm:RunwayCentrelinePoint/aixm:role` | (g) Runway Section | Identifier of runway section (TDZ, MID, END) | O | Mandatory?  A target is required for forecast |
+   | `iwxxm:targetCoverage/iwxxm:targetCoverageGeometry/iwxxm:ElevatedPoint` |  | A point |  | Not in IRD<br>Mandatory?  A target is required for forecast |
+   | `iwxxm:targetCoverage/iwxxm:targetCoverageGeometry/iwxxm:ElevatedPoint/iwxxm:elevation` |  | A point |  | Not in IRD<br>Mandatory?  A target is required for forecast |
+   | `iwxxm:targetCoverage/iwxxm:targetCoverageGeometry/iwxxm:ElevatedSurface` |  | An area (e.g. aerodrome) |  | Not in IRD<br>Mandatory?  A target is required for forecast |
+   | `iwxxm:targetCoverage/iwxxm:targetCoverageGeometry/iwxxm:ElevatedSurface/iwxxm:elevation` |  | An area (e.g. aerodrome) |  | Not in IRD<br>Mandatory?  A target is required for forecast |
    | `iwxxm:targetCoverage/iwxxm:targetCoverageCommonName` |  |  |  | Not in IRD |
    | **`iwxxm:phenomenonCategory`** |  |  |  | Always AMFIS |
    | **`iwxxm:phenomenonTime`** |  |  |  |  |
