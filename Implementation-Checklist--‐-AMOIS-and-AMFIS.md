@@ -44,3 +44,11 @@ Each full AMFIS dataset will include the following standard metadata (The first 
 | Forecast Update Rate | The maximum time period until the next forecast data set will be available | M |  | (To be included) |
 | Forecast Time Step | The time period between each parameter (e.g. 30 minutes for 3-hour forecasts, or 60 minutes for forecasts longer than 3 hours) | M |  | (To be included) |
 | Horizontal Extent of Elements | The representativeness /minimum horizontal extent of the forecasted meteorological element | M |  | (To be included) |
+
+For each parameter being forecasted and made available outside of the full AMFIS dataset, the following information will be provided as metadata:
+| Metadata | Description | (M)andatory / (O)ptional | Key | Remark |
+| :- | :- | :-: | :- | :- |
+| Validity Date / Time | The period of validity of the content (valid until new value for the time step is published or the time step of the value has passed) | M |  | (To be included) |
+| Runway Identifier | Identifier of the aerodrome runway | O | `iwxxm:applicableAeronauticalFeature/aixm:RunwayDirection/aixm:designator` | Conditional? (i.e. Mandatory in certain reports) |
+| Runway Section | Identifier of runway section (TDZ, MID, END) | O | `iwxxm:applicableAeronauticalFeature/aixm:RunwayDirection/aixm:RunwayCentrelinePoint/aixm:role` | Code include START, ..., TDZ, MID, END, ...<br>Conditional? (i.e. Mandatory in certain reports) |
+| Ceiling threshold | If not adhering to the ICAO Annex 2 definition of ceiling, local threshold is defined | O |  | (To be included) |
