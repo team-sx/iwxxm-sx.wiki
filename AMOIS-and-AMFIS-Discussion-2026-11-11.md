@@ -46,6 +46,8 @@
 
    Remaining requirement items to handle: (13) Information Source and (14) Observation update rate
 
+   **Question 1:** As described in IRD _if the update rate is less than 30 minutes, some elements and requirements are not required_.  Do we need to indicate what is not required in the WxObject or let the user check against the document (e.g. AIP) themselves using (14) Observation update rate?
+
    ### AMFIS
    | IWXXM element | Metadata | Description | (M)andatory / (O)ptional | Remark |
    | :- | :- | :- | :- | :- |
