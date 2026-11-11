@@ -25,7 +25,9 @@ For each parameter being observed, or each sensor, the following information wil
 | (11) Runway Section – when necessary | Runway section (TDZ, MID, END, e.g. for wind, visibility, RVR whenever sensors located along the runway) | M | `iwxxm:applicableAeronauticalFeature/aixm:RunwayDirection/aixm:RunwayCentrelinePoint/aixm:role` | Code include START, ..., TDZ, MID, END, ... |
 | (12) Observation Date and Time | Date (day, month, and year) and time (hour, minute, and second in UTC) of the observed meteorological information | M | `iwxxm:phenomenonTime/gml:TimeInstant` |  |
 | (13) Information Source | Description on whether the element is observed manually (MANUAL) when there is human intervention; or automatically (AUTO), if the value is directly from a sensor, through AWOS system or other observation system without human intervention. | M |  | (To be included) |
-| (14) Observation update rate | Time period (in minutes, hours, or seconds) until the next value is observed | M |  | (To be included) |
+| (14) Observation update rate (Note 1) | Time period (in minutes, hours, or seconds) until the next value is observed | M |  | (To be included) |
+
+* Note 1: The minimum update rate is 1 hour (or 30 minutes, based on current national METAR reporting practise), but other update rates are allowed as optional. The expected update rate of each parameter is to be included in the metadata and the SWIM Service Overview.  If the update rate is less than 30 minutes, some elements and requirements are not required. This is stated in each of the parameter descriptions.  To allow flexibility and provide consistency with current practises, any other update criteria based on local aerodrome operating minima, as agreed between the MET Service Provider and operators concerned, may be included in the AMOIS update criteria.
 
 ## AMFIS
 Each full AMFIS dataset will include the following standard metadata (The first 3 columns are copied from the document):
