@@ -24,7 +24,7 @@
    | IWXXM element | Metadata | Description | (M)andatory / (O)ptional | Remark |
    | :- | :- | :- | :- | :- |
    | **`iwxxm:issueTime`** |  |  |  |  |
-   | `iwxxm:issueTime/gml:TimeInstant` | (6) Issue Date and Time | Date (day, month, and year) and time (hour, minute, second in UTC) of publication of the information / data set | M |
+   | `iwxxm:issueTime/gml:TimeInstant` | (6) Issue Date and Time | Date (day, month, and year) and time (hour, minute, second in UTC) of publication of the information / data set | M |  |
    | **`iwxxm:originatingCentre`** | (1) Data Originator | Name of the authoritative source of information (the provider of the data) | M |  |
    | **`iwxxm:referenceLocation`** |  |  |  |  |
    | `iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:locationIndicatorICAO` | (2) Aerodrome Identifier | Aerodrome identifier ICAO code (published in ICAO Doc 7910) | M |  |
@@ -44,6 +44,33 @@
    | `iwxxm:applicableAeronauticalFeature/aixm:RunwayDirection/aixm:designator` | (10) Runway Identifier– when necessary | Identifier of the runway (e.g. RWY 27L and RWY 08R; for e.g. wind, visibility, RVR whenever sensors located along the runway) | M |  |
    | `iwxxm:applicableAeronauticalFeature/aixm:RunwayDirection/aixm:RunwayCentrelinePoint/aixm:role` | (11) Runway Section – when necessary | Runway section (TDZ, MID, END, e.g. for wind, visibility, RVR whenever sensors located along the runway) | M |  |
 
+   Remaining requirement items to handle: (13) Information Source and (14) Observation update rate
+
+   ### AMFIS
+   | IWXXM element | Metadata | Description | (M)andatory / (O)ptional | Remark |
+   | :- | :- | :- | :- | :- |
+   | **`iwxxm:issueTime`** | (h) Forecast Date and Time | Date (day, month, and year) and time (hour, minute, second in UTC) of publication of the information / data set | M |  |
+   | `iwxxm:issueTime/gml:TimeInstant` | (i) Forecast Date and Time | Date (day, month, and year) and time (hour, minute, second in UTC) of publication of the information / data set | M |  |
+   | **`iwxxm:originatingCentre`** | (a) Data Originator | Name of the authoritative source of information (the provider of the data) | M |  |
+   | **`iwxxm:referenceLocation`** |  |  |  |  |
+   | `iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:locationIndicatorICAO` | (b) Aerodrome Identifier | Aerodrome identifier ICAO code (published in ICAO Doc 7910) | M |  |
+   | `iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:ARP/aixm:ElevatedPoint` | (c) Aerodrome Location | Official reference point of aerodrome in coordinates, ARP (REF. AIP AD 2.2.1) | M |  |
+   | `iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:fieldElevation`<br>and<br>`iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:verticalDatum` | (d) Aerodrome Altitude | Official elevation of aerodrome in metres or feet (REF. AIP AD 2.2.3) | M |  |
+   | `iwxxm:referenceLocation/aixm:AirportHeliport/../name` | (e) Full Official Aerodrome Name | Full official plain text name of aerodrome (published in ICAO Doc 7910) | O |  |
+   | **`iwxxm:targetCoverage`** |  |  |  |  |
+   | `iwxxm:targetCoverage/aixm:RunwayDirection/aixm:designator` | (f) Runway Identifier | Identifier of the aerodrome runway | O |  |
+   | `iwxxm:targetCoverage/aixm:RunwayDirection/aixm:RunwayCentrelinePoint/aixm:role` | (g) Runway Section | Identifier of runway section (TDZ, MID, END) | O |  |
+   | `iwxxm:targetCoverage/iwxxm:targetCoverageGeometry/iwxxm:ElevatedPoint` |  | A point |  | Not in IRD |
+   | `iwxxm:targetCoverage/iwxxm:targetCoverageGeometry/iwxxm:ElevatedPoint/iwxxm:elevation` |  | A point |  | Not in IRD |
+   | `iwxxm:targetCoverage/iwxxm:targetCoverageGeometry/iwxxm:ElevatedSurface` |  | An area (e.g. aerodrome) |  | Not in IRD |
+   | `iwxxm:targetCoverage/iwxxm:targetCoverageGeometry/iwxxm:ElevatedSurface/iwxxm:elevation` |  | An area (e.g. aerodrome) |  | Not in IRD |
+   | `iwxxm:targetCoverage/iwxxm:targetCoverageCommonName` |  |  |  | Not in IRD |
+   | **`iwxxm:phenomenonCategory`** |  |  |  | Always AMFIS |
+   | **`iwxxm:phenomenonTime`** |  |  |  |  |
+   | **`iwxxm:phenomenon`** |  |  |  |  |
+   | **`iwxxm:phenomenonProperty`** |  |  |  |  |
+
+   Remaining requirement items to handle: (i) Validity Date / Time, (j) Forecast Horizon, (k) Forecast Update Rate, (l) Forecast Time Step, (m) Horizontal Extent of Elements and (q) Ceiling threshold
 
 ## Notes
 
