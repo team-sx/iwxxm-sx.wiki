@@ -36,8 +36,8 @@ Each full AMFIS dataset will include the following standard metadata (The first 
 | Aerodrome Location | Official reference point of aerodrome in coordinates, ARP (REF. AIP AD 2.2.1) | M | `iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:ARP/aixm:ElevatedPoint` |  |
 | Aerodrome Altitude | Official elevation of aerodrome in metres or feet (REF. AIP AD 2.2.3) | M | `iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:fieldElevation`<br>and<br>`iwxxm:referenceLocation/aixm:AirportHeliport/../aixm:verticalDatum` |  |
 | Full Official Aerodrome Name | Full official plain text name of aerodrome (published in ICAO Doc 7910) | O | `iwxxm:referenceLocation/aixm:AirportHeliport/../name` |  |
-| Runway Identifier | Identifier of the aerodrome runway | O | `iwxxm:applicableAeronauticalFeature/aixm:RunwayDirection/aixm:designator` | Conditional? (i.e. Mandatory in certain reports) |
-| Runway Section | Identifier of runway section (TDZ, MID, END) | O | `iwxxm:applicableAeronauticalFeature/aixm:RunwayDirection/aixm:RunwayCentrelinePoint/aixm:role` | Code include START, ..., TDZ, MID, END, ...<br>Conditional? (i.e. Mandatory in certain reports) |
+| Runway Identifier | Identifier of the aerodrome runway | O | `iwxxm:targetCoverage/aixm:RunwayDirection/aixm:designator` | Conditional? (i.e. Mandatory in certain reports) |
+| Runway Section | Identifier of runway section (TDZ, MID, END) | O | `iwxxm:targetCoverage/aixm:RunwayDirection/aixm:RunwayCentrelinePoint/aixm:role` | Code include START, ..., TDZ, MID, END, ...<br>Conditional? (i.e. Mandatory in certain reports) |
 | Forecast Date and Time | Date (day, month, and year) and time (hour, minute, second in UTC) of publication of the information / data set | M | `iwxxm:issueTime/gml:TimeInstant` |  |
 | Validity Date / Time | The period of validity of the content (valid until new value for the time step is published or the time step of the value has passed) | M |  | (To be included) |
 | Forecast Horizon | The time period of the last forecast time step available at the issue time (e.g. 24h, 30h) | M | `iwxxm:phenomenonTime/gml:TimeInstant` |  |
