@@ -2,7 +2,7 @@
 2026-Nov-11, 11:00-12:00 UTC, Webex
 
 ## Agenda
-1. Comparing the latest instance with the requirements in the Internal Reference Document:
+1. Comparing the latest instance with the [requirements in the Internal Reference Document](https://github.com/team-sx/iwxxm-sx/wiki/Implementation-Checklist--%E2%80%90-AMOIS-and-AMFIS):
    ```diff
    <iwxxm:MeteorologicalFeature>
      <gml:identifier />
