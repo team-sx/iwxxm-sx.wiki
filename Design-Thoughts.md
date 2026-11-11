@@ -4,6 +4,7 @@ This page lists out thoughts regarding the design of IWXXM-SX.  There is no guar
    ```diff
    <iwxxm:MeteorologicalFeature>
      <gml:identifier />
+     <iwxxm:issueTime />
      <iwxxm:originatingCentre />
    + <iwxxm:referenceLocation />   <-- New
    + <iwxxm:targetCoverage />   <-- New
