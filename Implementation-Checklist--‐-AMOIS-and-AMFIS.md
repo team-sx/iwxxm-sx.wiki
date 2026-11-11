@@ -43,7 +43,7 @@ Each full AMFIS dataset will include the following standard metadata (The first 
 | (j) Forecast Horizon | The time period of the last forecast time step available at the issue time (e.g. 24h, 30h) | M |  | (To be included) |
 | (k) Forecast Update Rate | The maximum time period until the next forecast data set will be available | M |  | (To be included) |
 | (l) Forecast Time Step | The time period between each parameter (e.g. 30 minutes for 3-hour forecasts, or 60 minutes for forecasts longer than 3 hours) | M |  | (To be included) |
-| (m) Horizontal Extent of Elements | The representativeness /minimum horizontal extent of the forecasted meteorological element | M |  | (To be included) |
+| (m) Horizontal Extent of Elements | The representativeness /minimum horizontal extent of the forecasted meteorological element | M |  | Covered in `iwxxm:targetCoverage`? |
 
 For each parameter being forecasted and made available outside of the full AMFIS dataset, the following information will be provided as metadata:
 | Metadata | Description | (M)andatory / (O)ptional | Key | Remark |
