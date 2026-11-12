@@ -1,6 +1,6 @@
 This page contains draft agendas and notes of meetings for participants' comments and contributions.
 *   [2026-Nov-25](https://github.com/team-sx/iwxxm-sx/wiki/AMOIS-and-AMFIS-Discussion-2026-11-25): AMOIS and AMFIS Discussion 2026 Nov 25 (Agenda)
-*   [2026-Nov-xx](https://github.com/team-sx/iwxxm-sx/wiki/AMOIS-and-AMFIS-Side-Discussion-2026-11-xx): AMOIS and AMFIS Side Discussion 2026 Nov xx (Agenda)
+*   [2026-Nov-xx](https://github.com/team-sx/iwxxm-sx/wiki/Non%E2%80%90Aerodrome-Remote-Location-Observations-and-Forecast-Information-Service-Discussion-2026-11-xx): Non-Aerodrome/Remote Location Observations and Forecast Information Service Discussion 2026 Nov xx (Agenda)
 *   [2026-Nov-11](https://github.com/team-sx/iwxxm-sx/wiki/AMOIS-and-AMFIS-Discussion-2026-11-11): AMOIS and AMFIS Discussion 2026 Nov 11 (Draft notes for comment)
 *   [2026-Oct-28](https://github.com/team-sx/iwxxm-sx/wiki/AMOIS-and-AMFIS-Discussion-2026-10-28): AMOIS and AMFIS Discussion 2026 Oct 28
 *   [2026-Sep-30](https://github.com/team-sx/iwxxm-sx/wiki/AMOIS-and-AMFIS-Discussion-2026-09-30): AMOIS and AMFIS Discussion 2026 Sep 30
